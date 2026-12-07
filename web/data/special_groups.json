@@ -1001,5 +1001,100 @@
         "note": "Hải Tuyền (EX-HN11, giữa hệ đới lưỡi): Huyệt cuối của Thập Tam Quỷ theo Tôn Tư Mạc (Quỷ Phong); khai khiếu, tỉnh thần"
       }
     ]
+  },
+  {
+    "id": "ma_dan_duong",
+    "name": "Mã Đan Dương Thiên Tinh Thập Nhị Huyệt (12 Huyệt Tinh Hoa)",
+    "subtitle": "12 huyệt tinh hoa lâm sàng",
+    "verse": "Tam Lý, Nội Đình, Khúc Trì, Hợp Cốc - Ủy Trung, Thừa Sơn, Thái Xung, Côn Lôn - Hoàn Khiêu, Dương Lăng, Thông Lý, Liệt Khuyết",
+    "description": "12 huyệt vị lâm sàng tinh túy nhất do danh y Mã Đan Dương (đời Kim) tuyển chọn trong 'Thiên Tinh Thập Nhị Huyệt Trị Tạp Bệnh Ca', bao quát hầu hết các chứng đau nhức, nội khoa và cấp cứu thường gặp.",
+    "subgroups": [
+      {
+        "name": "Nhóm Thủ Bộ (4 Huyệt Ở Tay)",
+        "points": [
+          "LI4",
+          "LI11",
+          "LU7",
+          "HT5"
+        ],
+        "note": "Hợp Cốc, Khúc Trì (đầu mặt, nhiệt chứng); Liệt Khuyết (cổ gáy, phế); Thông Lý (tim mạch, ngôn ngữ)"
+      },
+      {
+        "name": "Nhóm Túc Dương Minh & Thái Dương (5 Huyệt)",
+        "points": [
+          "ST36",
+          "ST44",
+          "BL40",
+          "BL57",
+          "BL60"
+        ],
+        "note": "Túc Tam Lý, Nội Đình (tiêu hóa, thanh nhiệt); Ủy Trung, Thừa Sơn, Côn Lôn (đau lưng, tọa cốt, chuột rút)"
+      },
+      {
+        "name": "Nhóm Can – Đởm Hạ Chi (3 Huyệt)",
+        "points": [
+          "GB30",
+          "GB34",
+          "LR3"
+        ],
+        "note": "Hoàn Khiêu, Dương Lăng Tuyền (thần kinh tọa, gân cơ); Thái Xung (sơ can, bình can, hạ áp)"
+      }
+    ]
+  },
+  {
+    "id": "tu_quan_tu_hoa",
+    "name": "Tứ Quan & Tứ Hoa Huyệt (2 Cặp Phối Huyệt Kinh Điển)",
+    "subtitle": "Khai uất trấn thống & Đại bổ hư lao",
+    "verse": "Khai Tứ Quan tầm Hợp Cốc, Thái Xung - Cứu Tứ Hoa dụng Cách Du, Đởm Du",
+    "description": "Hai tổ hợp phối huyệt kinh điển bậc nhất trong lâm sàng: Tứ Quan (2 Hợp Cốc + 2 Thái Xung) chuyên sơ thông khí huyết toàn thân; Tứ Hoa (2 Cách Du + 2 Đởm Du) chuyên đại bổ âm huyết, trị hư lao suy nhược.",
+    "subgroups": [
+      {
+        "name": "Tứ Quan Huyệt (Khai Tứ Quan — 4 Huyệt)",
+        "points": [
+          "LI4",
+          "LR3"
+        ],
+        "note": "Hợp Cốc (chủ Khí, Dương) phối Thái Xung (chủ Huyết, Âm): Khai uất, bình can tức phong, giảm đau toàn thân, giảm stress"
+      },
+      {
+        "name": "Tứ Hoa Huyệt (Cứu Tứ Hoa — 4 Huyệt)",
+        "points": [
+          "BL17",
+          "BL19"
+        ],
+        "note": "Cách Du (Huyết hội) phối Đởm Du: Chuyên cứu ngải trị hư lao, thiếu máu, gầy yếu, suy nhược cơ thể mạn tính"
+      }
+    ]
+  },
+  {
+    "id": "thien_du_thap_huyet",
+    "name": "Thiên Dũ Thập Huyệt (10 Cửa Sổ Trời Vùng Cổ)",
+    "subtitle": "Thông khí đầu mặt & thân mình",
+    "verse": "Nhân Nghênh, Phù Đột, Thiên Dũ, Thiên Trụ, Thiên Phủ - Phong Phủ, Thiên Song, Thiên Dung, Thiên Đột, Thiên Trì",
+    "description": "10 huyệt nằm quanh vùng cổ họng và cửa ngõ lên đầu mặt (Linh Khu - Căn Kết & Hàn Nhiệt Bệnh), được ví như '10 khung cửa sổ' điều tiết dòng khí huyết giữa thân mình và não bộ, trị ngũ quan, hầu họng và khí nghịch.",
+    "subgroups": [
+      {
+        "name": "Cửa Sổ Trước & Bên Cổ (5 Huyệt)",
+        "points": [
+          "ST9",
+          "LI18",
+          "SI16",
+          "SI17",
+          "CV22"
+        ],
+        "note": "Nhân Nghênh, Phù Đột, Thiên Song, Thiên Dung, Thiên Đột: Trị đau họng, mất tiếng, bướu cổ, tăng huyết áp, khó thở"
+      },
+      {
+        "name": "Cửa Sổ Sau Gáy & Cửa Ngõ Tạng Phủ (5 Huyệt)",
+        "points": [
+          "TE16",
+          "BL10",
+          "GV16",
+          "LU3",
+          "PC1"
+        ],
+        "note": "Thiên Dũ, Thiên Trụ, Phong Phủ (thông não, ù tai, đau đầu); Thiên Phủ, Thiên Trì (thanh phế khí nghịch, tức ngực)"
+      }
+    ]
   }
 ]

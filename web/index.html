@@ -137,8 +137,8 @@
       document.documentElement.classList.add('pwa-standalone');
     }
   </script>
-  <script type="module" crossorigin src="/assets/index-CGRTTg94.js?v=master_z70"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z48">
+  <script type="module" crossorigin src="/assets/index-CGRTTg94.js?v=master_z71"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z71">
 
   <!-- UI-UX Professional Upgrades -->
   <style>
@@ -989,6 +989,7 @@
           <button class="tab-btn active" data-tab="tabMeridians">14 Kinh Lạc</button>
           <button class="tab-btn" data-tab="tabRegions">Theo Vùng</button>
           <button class="tab-btn" data-tab="tabSpecial">Huyệt Đặc Hiệu</button>
+          <button class="tab-btn" data-tab="tabFunctional">Công Năng</button>
           <button class="tab-btn" data-tab="tabSymptoms">Trị Bệnh Học</button>
           <button class="tab-btn" data-tab="tabAcupoints">Tất Cả Huyệt</button>
         </div>
@@ -1017,16 +1018,25 @@
           </div>
         </div>
 
-        <!-- Tab 2: Special Acupoints Groups (Ngũ Du, Lục Tổng, Bát Hội, Mộ, Khích, Du, Bát Mạch...) -->
+        <!-- Tab 2: Special Acupoints Groups (14 Nhóm Huyệt Đặc Hiệu Kinh Điển) -->
         <div class="tab-content" id="tabSpecial">
           <div class="special-intro">
-            Khám phá <strong>các nhóm huyệt vị kinh điển</strong> trong Châm Cứu: Lục Tổng, Bát Hội, Ngũ Du, Huyệt Mộ,
-            Huyệt Khích, Du ở lưng, Bát Mạch...
+            Khám phá <strong>14 nhóm huyệt vị kinh điển</strong> trong Châm Cứu: Lục Tổng, Bát Hội, Ngũ Du, Mộ – Du, Khích, Hạ Hợp, Hồi Dương Cửu Châm, 13 Quỷ Huyệt, Mã Đan Dương, Tứ Quan – Tứ Hoa, Thiên Dũ Thập Huyệt...
           </div>
           <div class="special-chips-bar" id="specialChipsBar">
             <!-- Populated by JS: filter chips -->
           </div>
           <div class="special-groups-list" id="specialGroupsList">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Tab 3: Functional Acupoints Groups (Phân nhóm theo Công Năng YHCT) -->
+        <div class="tab-content" id="tabFunctional">
+          <div class="special-intro">
+            Phân nhóm huyệt theo <strong>Công năng điều trị YHCT</strong> (tư duy "Huyệt như Thuốc"), phân cấp rõ <strong>Chủ lực</strong> – <strong>Hỗ trợ chính</strong> – <strong>Phối hợp bổ trợ</strong>:
+          </div>
+          <div class="functional-groups-list" id="functionalGroupsList">
             <!-- Populated by JS -->
           </div>
         </div>
