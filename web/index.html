@@ -138,7 +138,7 @@
     }
   </script>
   <script type="module" crossorigin src="/assets/index-CGRTTg94.js?v=master_z72"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z71">
+  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z73">
 
   <!-- UI-UX Professional Upgrades -->
   <style>
@@ -947,6 +947,51 @@
         </div>
       </div>
 
+      <!-- Unified Compact 3D Controls Bar (Top Header - Maximizes 3D Viewport) -->
+      <div class="header-3d-controls camera-presets" id="cameraPresetsBar" aria-label="Điều khiển góc nhìn và hiển thị 3D">
+        <button class="hud-btn view-cycler-btn" id="btnCycleCameraView"
+          title="Chạm/Nhấp để xoay 90° lần lượt: Trước ➔ Trái ➔ Sau ➔ Phải">
+          <span class="hud-icon" id="viewCycleIcon">👁️</span>
+          <span id="viewCycleText">Mặt trước</span>
+          <span class="view-turn-arrow">↷</span>
+        </button>
+        <button class="hud-btn view-reset-btn" id="btnResetCameraView" title="Đặt lại góc nhìn bao quát toàn thân">
+          <span class="hud-icon">↺</span>
+          <span>Toàn thân</span>
+        </button>
+
+        <div class="hud-divider"></div>
+
+        <button class="hud-btn label-cycle-btn master-acu-cycle-btn" id="btnCycleLabelMode"
+          title="Chế độ hiển thị Kinh & Huyệt: Click để xoay vòng Tên Việt ➔ Mã & Tên ➔ Chỉ Điểm ➔ Ẩn Kinh/Huyệt">
+          <span class="hud-icon" id="cycleLabelIcon">🏷️</span>
+          <span id="cycleLabelText">Tên Việt</span>
+        </button>
+
+        <button class="hud-btn hud-flow-btn active" id="btnToggleFlow" title="Bật/Tắt hiệu ứng dòng kinh khí vận hành">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+          <span>Khí lưu</span>
+        </button>
+
+        <div class="hud-divider desktop-only-control"></div>
+
+        <button class="hud-btn icon-only desktop-only-control" id="btnZoomIn"
+          title="Phóng to gần hơn (Chuột/Trackpad)">
+          <span class="hud-icon">➕</span>
+        </button>
+        <button class="hud-btn icon-only desktop-only-control" id="btnZoomOut"
+          title="Thu nhỏ xa hơn (Chuột/Trackpad)">
+          <span class="hud-icon">➖</span>
+        </button>
+        <button class="hud-btn desktop-only-control" id="btnTogglePanMode"
+          title="Chuyển chế độ kéo: Xoay ⬌ Dịch chuyển">
+          <span class="hud-icon" id="panModeIcon">✥</span>
+          <span id="panModeText">Dịch chuyển</span>
+        </button>
+      </div>
+
       <!-- View Controls & Quick Toggles -->
       <div class="header-tools">
         <button type="button" class="btn-header-help" id="btnHeaderHelp" title="Hướng dẫn sử dụng & Câu hỏi thường gặp (Q&A)">
@@ -1088,54 +1133,6 @@
           <span class="fab-icon">🔬</span>
           <span class="fab-text">Bóc tách</span>
         </button>
-
-        <!-- Floating Camera & Display HUD Controls (Nhóm Góc nhìn + Ẩn/Hiện Huyệt + Khí Lưu) -->
-        <div class="viewport-camera-hud camera-presets" id="cameraPresetsBar">
-          <span class="hud-pill-title">Góc nhìn:</span>
-          <button class="hud-btn view-cycler-btn" id="btnCycleCameraView"
-            title="Chạm/Nhấp để xoay 90° lần lượt: Trước ➔ Trái ➔ Sau ➔ Phải">
-            <span class="hud-icon" id="viewCycleIcon">👁️</span>
-            <span id="viewCycleText">Mặt trước</span>
-            <span class="view-turn-arrow">↷</span>
-          </button>
-          <button class="hud-btn view-reset-btn" id="btnResetCameraView" title="Đặt lại góc nhìn bao quát toàn thân">
-            <span class="hud-icon">↺</span>
-            <span>Toàn thân</span>
-          </button>
-
-          <div class="hud-divider"></div>
-
-          <!-- Cụm Ẩn/Hiện Kinh & Huyệt và Khí lưu cùng nhóm Góc nhìn -->
-          <button class="hud-btn label-cycle-btn master-acu-cycle-btn" id="btnCycleLabelMode"
-            title="Chế độ hiển thị Kinh & Huyệt: Click để xoay vòng Tên Việt ➔ Mã & Tên ➔ Chỉ Điểm ➔ Ẩn Kinh/Huyệt">
-            <span class="hud-icon" id="cycleLabelIcon">🏷️</span>
-            <span id="cycleLabelText">Tên Việt</span>
-          </button>
-
-          <button class="hud-btn hud-flow-btn active" id="btnToggleFlow" title="Bật/Tắt hiệu ứng dòng kinh khí vận hành">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-            </svg>
-            <span>Khí lưu</span>
-          </button>
-
-          <div class="hud-divider desktop-only-control"></div>
-
-          <!-- Quick Zoom & Pan Controls (Dành cho chuột/trackpad máy tính, tự ẩn trên màn hình cảm ứng) -->
-          <button class="hud-btn icon-only desktop-only-control" id="btnZoomIn"
-            title="Phóng to gần hơn (Chuột/Trackpad)">
-            <span class="hud-icon">➕</span>
-          </button>
-          <button class="hud-btn icon-only desktop-only-control" id="btnZoomOut"
-            title="Thu nhỏ xa hơn (Chuột/Trackpad)">
-            <span class="hud-icon">➖</span>
-          </button>
-          <button class="hud-btn desktop-only-control" id="btnTogglePanMode"
-            title="Chuyển chế độ kéo: Xoay ⬌ Dịch chuyển">
-            <span class="hud-icon" id="panModeIcon">✥</span>
-            <span id="panModeText">Dịch chuyển</span>
-          </button>
-        </div>
 
         <!-- Loading Overlay -->
         <div class="viewport-loader" id="viewportLoader">
