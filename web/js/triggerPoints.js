@@ -77,12 +77,16 @@ export function exitTriggerMode() {
   activeTpId = null;
   const api = window.__newAtlasApi;
   if (api && savedTpState) {
-    const skinMat = api.getSkinMat();
-    if (skinMat) {
-      skinMat.opacity = savedTpState.skinOpacity;
-      skinMat.transparent = savedTpState.skinTransparent;
-      skinMat.depthWrite = savedTpState.skinDepthWrite;
-      skinMat.needsUpdate = true;
+    const skin = api.getSkin();
+    if (skin) {
+      skin.traverse((o) => {
+        if (o.isMesh && o.material) {
+          o.material.opacity = savedTpState.skinOpacity;
+          o.material.transparent = savedTpState.skinTransparent;
+          o.material.depthWrite = savedTpState.skinDepthWrite;
+          o.material.needsUpdate = true;
+        }
+      });
     }
     const muscles = api.getMuscles();
     if (muscles) {
@@ -119,41 +123,41 @@ async function activateTriggerPoint(tp) {
   snapshotTpState(api);
   activeTpId = tp.id;
 
-  const skinMat = api.getSkinMat();
-  if (skinMat) {
-    skinMat.transparent = true;
-    skinMat.opacity = 0.14;
-    skinMat.depthWrite = false;
-    skinMat.needsUpdate = true;
+  const skin = api.getSkin();
+  if (skin) {
+    skin.visible = true;
+    skin.traverse((o) => {
+      if (o.isMesh && o.material) {
+        o.material.transparent = true;
+        o.material.opacity = 0.12;
+        o.material.depthWrite = false;
+        o.material.needsUpdate = true;
+      }
+    });
   }
   const skel = api.getSkeleton();
   if (skel) skel.visible = true;
 
   const muscles = api.getMuscles();
-  const hitCol = api.makeColor('#ef4444');
-  const ghostCol = api.makeColor('#475569');
+  const hitCol = api.makeColor('#ff3b30');
+  const hitEmissive = api.makeColor('#ff2d55');
   if (muscles) {
     muscles.visible = true;
     muscles.traverse((obj) => {
       if (!obj.isMesh || !obj.material) return;
       const key = normMeshKey(obj.name);
-      obj.visible = true;
       if (key === tp.muscle) {
+        obj.visible = true;
         obj.material.color.copy(hitCol);
-        if (obj.material.emissive) obj.material.emissive.copy(hitCol);
-        obj.material.emissiveIntensity = 0.55;
-        obj.material.opacity = 0.98;
+        if (obj.material.emissive) obj.material.emissive.copy(hitEmissive);
+        obj.material.emissiveIntensity = 0.92;
+        obj.material.opacity = 1;
         obj.material.transparent = false;
         obj.material.depthWrite = true;
+        obj.material.needsUpdate = true;
       } else {
-        obj.material.color.copy(ghostCol);
-        if (obj.material.emissive) obj.material.emissive.setHex(0x000000);
-        obj.material.emissiveIntensity = 0;
-        obj.material.opacity = 0.06;
-        obj.material.transparent = true;
-        obj.material.depthWrite = false;
+        obj.visible = false;
       }
-      obj.material.needsUpdate = true;
     });
   }
 

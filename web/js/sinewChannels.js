@@ -69,12 +69,16 @@ export function exitSinewMode() {
   activeMuscleKey = null;
   const api = window.__newAtlasApi;
   if (api && savedSceneState) {
-    const skinMat = api.getSkinMat();
-    if (skinMat) {
-      skinMat.opacity = savedSceneState.skinOpacity;
-      skinMat.transparent = savedSceneState.skinTransparent;
-      skinMat.depthWrite = savedSceneState.skinDepthWrite;
-      skinMat.needsUpdate = true;
+    const skin = api.getSkin();
+    if (skin) {
+      skin.traverse((o) => {
+        if (o.isMesh && o.material) {
+          o.material.opacity = savedSceneState.skinOpacity;
+          o.material.transparent = savedSceneState.skinTransparent;
+          o.material.depthWrite = savedSceneState.skinDepthWrite;
+          o.material.needsUpdate = true;
+        }
+      });
     }
     const muscles = api.getMuscles();
     if (muscles) {
@@ -170,12 +174,17 @@ async function activateSinew(sinew) {
   activeSinewId = sinew.id;
   activeMuscleKey = null;
 
-  const skinMat = api.getSkinMat();
-  if (skinMat) {
-    skinMat.transparent = true;
-    skinMat.opacity = 0.14;
-    skinMat.depthWrite = false;
-    skinMat.needsUpdate = true;
+  const skin = api.getSkin();
+  if (skin) {
+    skin.visible = true;
+    skin.traverse((o) => {
+      if (o.isMesh && o.material) {
+        o.material.transparent = true;
+        o.material.opacity = 0.12;
+        o.material.depthWrite = false;
+        o.material.needsUpdate = true;
+      }
+    });
   }
   const skel = api.getSkeleton();
   if (skel) skel.visible = true;
