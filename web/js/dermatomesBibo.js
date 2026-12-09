@@ -1,6 +1,6 @@
 /**
  * 12 BÌ BỘ (十二皮部) & 14 TIẾT ĐOẠN THẦN KINH DA (DERMATOMES) 3D — NewAtlas / yhoc3d
- * Tô màu trực tiếp lên bề mặt da 3D (human-learning.glb) bằng Vertex Colors — 0 KB model thêm, 60fps
+ * Tô màu trực tiếp lên bề mặt da 3D (human-learning.glb) bằng Vertex Colors + Normal-Aware Filtering — 0 KB model thêm, 60fps
  */
 
 let biboList = [];
@@ -11,7 +11,7 @@ let savedSkinProps = null;
 
 async function ensureDermData() {
   if (biboList.length > 0) return;
-  const res = await fetch('/data/dermatomes_bibo.json?v=master_z83');
+  const res = await fetch('/data/dermatomes_bibo.json?v=master_z84');
   if (res.ok) {
     const json = await res.json();
     biboList = json.bibo || [];
@@ -38,7 +38,8 @@ function snapshotSkin(api) {
     vertexColors: !!m.material.vertexColors,
     opacity: m.material.opacity ?? 1,
     transparent: !!m.material.transparent,
-    depthWrite: m.material.depthWrite !== false
+    depthWrite: m.material.depthWrite !== false,
+    roughness: m.material.roughness
   }));
 }
 
@@ -52,12 +53,31 @@ export function exitDermatomeMode() {
       st.mesh.material.opacity = st.opacity;
       st.mesh.material.transparent = st.transparent;
       st.mesh.material.depthWrite = st.depthWrite;
+      if (typeof st.roughness === 'number') st.mesh.material.roughness = st.roughness;
       st.mesh.material.needsUpdate = true;
     });
   }
   savedSkinProps = null;
   const banner = document.getElementById('dermActiveBanner');
   if (banner) banner.style.display = 'none';
+}
+
+function smoothstep(edge0, edge1, x) {
+  const t = Math.max(0, Math.min(1, (x - edge0) / (edge1 - edge0)));
+  return t * t * (3 - 2 * t);
+}
+
+function distToSegment(px, py, pz, ax, ay, az, bx, by, bz) {
+  const abx = bx - ax, aby = by - ay, abz = bz - az;
+  const apx = px - ax, apy = py - ay, apz = pz - az;
+  const abLen2 = abx * abx + aby * aby + abz * abz;
+  let t = abLen2 > 1e-8 ? (apx * abx + apy * aby + apz * abz) / abLen2 : 0;
+  if (t < 0) t = 0;
+  else if (t > 1) t = 1;
+  const cx = ax + abx * t - px;
+  const cy = ay + aby * t - py;
+  const cz = az + abz * t - pz;
+  return Math.sqrt(cx * cx + cy * cy + cz * cz);
 }
 
 function paintSkinVertices(api, hexColor, testFn) {
@@ -69,25 +89,37 @@ function paintSkinVertices(api, hexColor, testFn) {
   const skin = api.getSkin();
   if (skin) skin.visible = true;
 
-  const baseCol = api.makeColor('#9aa5b4');
-  const hiCol = api.makeColor(hexColor || '#38bdf8');
+  // Nền da trung tính tối ấm (#47433f) giúp mọi vùng màu (xanh dương, cyan, vàng, cam, đỏ, tím) bật sáng rõ nét như bản đồ giải phẫu chuẩn!
+  const baseCol = api.makeColor('#47433f');
+  const hiCol = api.makeColor(hexColor || '#00d4ff');
   const meshes = getSkinMeshes(api);
 
   meshes.forEach((mesh) => {
     mesh.updateMatrixWorld(true);
     const pos = mesh.geometry.attributes.position;
     if (!pos) return;
+    const norm = mesh.geometry.attributes.normal;
     const count = pos.count;
     const colors = new Float32Array(count * 3);
-    const mw = mesh.matrixWorld;
-    const e = mw.elements;
+    const e = mesh.matrixWorld.elements;
 
     for (let i = 0; i < count; i++) {
       const lx = pos.getX(i), ly = pos.getY(i), lz = pos.getZ(i);
       const wx = e[0] * lx + e[4] * ly + e[8] * lz + e[12];
       const wy = e[1] * lx + e[5] * ly + e[9] * lz + e[13];
       const wz = e[2] * lx + e[6] * ly + e[10] * lz + e[14];
-      const w = testFn(wx, wy, wz); // 0..1 blend weight
+
+      let wnx = 0, wny = 0, wnz = 0;
+      if (norm) {
+        const nx = norm.getX(i), ny = norm.getY(i), nz = norm.getZ(i);
+        wnx = e[0] * nx + e[4] * ny + e[8] * nz;
+        wny = e[1] * nx + e[5] * ny + e[9] * nz;
+        wnz = e[2] * nx + e[6] * ny + e[10] * nz;
+        const nLen = Math.sqrt(wnx * wnx + wny * wny + wnz * wnz) || 1;
+        wnx /= nLen; wny /= nLen; wnz /= nLen;
+      }
+
+      const w = testFn(wx, wy, wz, wnx, wny, wnz); // 0..1 blend weight
       const k = i * 3;
       colors[k]     = baseCol.r + (hiCol.r - baseCol.r) * w;
       colors[k + 1] = baseCol.g + (hiCol.g - baseCol.g) * w;
@@ -100,6 +132,7 @@ function paintSkinVertices(api, hexColor, testFn) {
     mesh.material.transparent = false;
     mesh.material.opacity = 1;
     mesh.material.depthWrite = true;
+    if (typeof mesh.material.roughness === 'number') mesh.material.roughness = 0.72;
     mesh.material.needsUpdate = true;
   });
 }
@@ -110,21 +143,32 @@ function activateBibo(item) {
   const pts = (api.getAcupoints() || []).filter((p) => p.channel_id === item.channel_id);
   const coords = pts.map((p) => [Math.abs(p.position.x), p.position.y, p.position.z]);
 
+  // Nối các huyệt liên tiếp cùng kinh (< 0.24m) thành dải liên tục thay vì chấm rời rạc
+  const segs = [];
+  for (let i = 0; i < coords.length - 1; i++) {
+    const a = coords[i], b = coords[i + 1];
+    const dx = a[0] - b[0], dy = a[1] - b[1], dz = a[2] - b[2];
+    if (dx * dx + dy * dy + dz * dz < 0.24 * 0.24) {
+      segs.push([a[0], a[1], a[2], b[0], b[1], b[2]]);
+    }
+  }
+
   paintSkinVertices(api, item.color, (wx, wy, wz) => {
     const ax = Math.abs(wx);
-    let minD2 = 999;
-    for (let i = 0; i < coords.length; i++) {
-      const dx = ax - coords[i][0];
-      const dy = wy - coords[i][1];
-      const dz = wz - coords[i][2];
-      const d2 = dx * dx + dy * dy + dz * dz;
-      if (d2 < minD2) minD2 = d2;
+    let minD = 999;
+    for (let i = 0; i < segs.length; i++) {
+      const s = segs[i];
+      const d = distToSegment(ax, wy, wz, s[0], s[1], s[2], s[3], s[4], s[5]);
+      if (d < minD) minD = d;
     }
-    const r = wy < 0.14 || ax > 0.25 ? 0.038 : 0.062;
-    const d = Math.sqrt(minD2);
-    if (d >= r) return 0;
-    const t = 1 - d / r;
-    return Math.min(1, t * t * 1.65);
+    for (let i = 0; i < coords.length; i++) {
+      const dx = ax - coords[i][0], dy = wy - coords[i][1], dz = wz - coords[i][2];
+      const d = Math.sqrt(dx * dx + dy * dy + dz * dz);
+      if (d < minD) minD = d;
+    }
+    const r = (wy < 0.14 || ax > 0.23) ? 0.036 : 0.056;
+    if (minD >= r) return 0;
+    return smoothstep(0, 0.42, 1 - minD / r);
   });
 
   activeId = item.id;
@@ -140,17 +184,47 @@ function activateBibo(item) {
 function activateDermatome(item) {
   const api = window.__newAtlasApi;
   if (!api) return;
-  const b = item.box;
-  const feather = 0.018;
+  const z = item.zone;
 
-  paintSkinVertices(api, item.color, (wx, wy, wz) => {
+  paintSkinVertices(api, item.color, (wx, wy, wz, wnx, wny, wnz) => {
     const ax = Math.abs(wx);
-    const dx = Math.max(b.minX - ax, 0, ax - b.maxX);
-    const dy = Math.max(b.minY - wy, 0, wy - b.maxY);
-    const dz = Math.max(b.minZ - wz, 0, wz - b.maxZ);
-    const d = Math.sqrt(dx * dx + dy * dy + dz * dz);
-    if (d >= feather) return 0;
-    return 1 - d / feather;
+    const outX = wx >= 0 ? wnx : -wnx;
+
+    if (z.minX !== undefined && ax < z.minX - 0.015) return 0;
+    if (z.maxX !== undefined && ax > z.maxX + 0.015) return 0;
+    if (z.minY !== undefined && wy < z.minY - 0.015) return 0;
+    if (z.maxY !== undefined && wy > z.maxY + 0.015) return 0;
+
+    let mask = 1;
+    if (z.minX !== undefined) mask *= smoothstep(z.minX - 0.015, z.minX + 0.012, ax);
+    if (z.maxX !== undefined) mask *= smoothstep(z.maxX + 0.015, z.maxX - 0.012, ax);
+    if (z.minY !== undefined) mask *= smoothstep(z.minY - 0.015, z.minY + 0.012, wy);
+    if (z.maxY !== undefined) mask *= smoothstep(z.maxY + 0.015, z.maxY - 0.012, wy);
+    if (z.minOutX !== undefined) mask *= smoothstep(z.minOutX - 0.18, z.minOutX + 0.15, outX);
+    if (z.minNz !== undefined) mask *= smoothstep(z.minNz - 0.18, z.minNz + 0.15, wnz);
+    if (z.maxNz !== undefined) mask *= smoothstep(z.maxNz + 0.18, z.maxNz - 0.15, wnz);
+    if (mask <= 0.001) return 0;
+
+    let w = 0;
+    if (z.type === 'band') {
+      const yCenter = z.yBase + (z.zSlope || 0) * wz;
+      const dy = Math.abs(wy - yCenter);
+      const feather = 0.018;
+      if (dy < z.halfH + feather) {
+        w = smoothstep(z.halfH + feather, z.halfH - 0.008, dy);
+      }
+    } else if (z.type === 'segments') {
+      const segs = z.segs || [];
+      for (let i = 0; i < segs.length; i++) {
+        const [a, b, r] = segs[i];
+        const d = distToSegment(ax, wy, wz, a[0], a[1], a[2], b[0], b[1], b[2]);
+        if (d < r) {
+          const sw = smoothstep(0, 0.36, 1 - d / r);
+          if (sw > w) w = sw;
+        }
+      }
+    }
+    return w * mask;
   });
 
   activeId = item.id;
@@ -191,7 +265,7 @@ export async function renderDermatomeTab() {
 
     const titleHtml = subMode === 'bibo'
       ? `${item.name_vi} <span class="sinew-cn">${item.name_cn}</span>`
-      : `<span class="derm-root-pill" style="background:${item.color};">${item.root}</span> ${item.region}`;
+      : `<span class="derm-root-pill" style="background:${item.color};color:#0f172a;">${item.root}</span> ${item.region}`;
 
     const subHtml = subMode === 'bibo' ? `${item.classic_name} • ${item.zone_desc.slice(0, 56)}...` : item.disc;
 
