@@ -1,0 +1,807 @@
+{
+  "bibo": [
+    {
+      "id": "bibo_BL",
+      "channel_id": "BL",
+      "name_vi": "Túc Thái Dương Bì Bộ",
+      "name_cn": "足太阳皮部",
+      "classic_name": "Quan Xu (关枢)",
+      "color": "#38bdf8",
+      "zone_desc": "Toàn bộ vùng da mặt sau lưng, gáy chẩm, mông, mặt sau đùi – bắp chân đến bờ ngoài bàn chân.",
+      "clinical": "Cảm phong hàn (sợ lạnh gai rét lưng), Zona thần kinh dọc lưng, đau rát da vùng thắt lưng – mông – chân sau.",
+      "therapy": "Giác hơi, cạo gió (quát sa) dọc 2 tuyến lưng Bàng Quang, cứu ấm BL12–BL13–BL23.",
+      "camera": {
+        "target": [
+          0,
+          0.95,
+          0
+        ],
+        "pos": [
+          0,
+          1.05,
+          -2.7
+        ]
+      },
+      "free_trial": true
+    },
+    {
+      "id": "bibo_GB",
+      "channel_id": "GB",
+      "name_vi": "Túc Thiếu Dương Bì Bộ",
+      "name_cn": "足少阳皮部",
+      "classic_name": "Xu Trì (枢持)",
+      "color": "#34d399",
+      "zone_desc": "Vùng da mặt bên cơ thể: thái dương, cổ bên, mạng sườn hông, mặt ngoài đùi – cẳng chân đến ngón chân 4.",
+      "clinical": "Zona mạng sườn (hay gặp nhất!), đau rát da mặt ngoài đùi (viêm TK bì đùi ngoài), ngứa chàm mặt bên.",
+      "therapy": "Mai hoa châm gõ nhẹ, chích lể viền Zona, phối hợp GB34, GB31, TE5.",
+      "camera": {
+        "target": [
+          0,
+          0.95,
+          0
+        ],
+        "pos": [
+          2.7,
+          1.02,
+          0.3
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_ST",
+      "channel_id": "ST",
+      "name_vi": "Túc Dương Minh Bì Bộ",
+      "name_cn": "足阳明皮部",
+      "classic_name": "Hại Phỉ (害蜚)",
+      "color": "#facc15",
+      "zone_desc": "Vùng da mặt trước cơ thể: má, cổ trước, ngực trước, bụng trước, mặt trước đùi – cẳng chân tới mu ngón 2.",
+      "clinical": "Mụn trứng cá vùng má/trán (Vị nhiệt), tê bì mặt trước đùi/cẳng chân, dị cảm vùng bụng trước.",
+      "therapy": "Cứu ngải vùng bụng (ST25, CV12), gõ mai hoa châm dọc ST36–ST41.",
+      "camera": {
+        "target": [
+          0,
+          0.95,
+          0
+        ],
+        "pos": [
+          0,
+          1.02,
+          2.7
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_SP",
+      "channel_id": "SP",
+      "name_vi": "Túc Thái Âm Bì Bộ",
+      "name_cn": "足太阴皮部",
+      "classic_name": "Quan Trập (关蛰)",
+      "color": "#fb923c",
+      "zone_desc": "Vùng da mặt trong bàn chân, mặt trong cẳng chân – đùi trong, bụng bên và ngực bên.",
+      "clinical": "Chàm ướt (thấp chẩn), phù nề ấn lõm cẳng chân trong, mề đay, dị cảm da mặt trong chân.",
+      "therapy": "Cứu ấm SP6, SP9, SP10; xoa bóp dẫn lưu bạch huyết mặt trong chi dưới.",
+      "camera": {
+        "target": [
+          0,
+          0.82,
+          0
+        ],
+        "pos": [
+          -0.7,
+          0.9,
+          2.4
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_KI",
+      "channel_id": "KI",
+      "name_vi": "Túc Thiếu Âm Bì Bộ",
+      "name_cn": "足少阴皮部",
+      "classic_name": "Xu Nho (枢儒)",
+      "color": "#f472b6",
+      "zone_desc": "Vùng da gan bàn chân, sau mắt cá trong, mặt sau trong cẳng chân – đùi và dọc cạnh đường giữa bụng ngực.",
+      "clinical": "Nóng rát gan bàn chân (ngũ tâm phiền nhiệt), lạnh buốt chi dưới, nứt gót chân, sạm da vùng mắt.",
+      "therapy": "Ngâm chân thảo dược ấm, xoa sát Dũng Tuyền (KI1), cứu ấm KI3–CV4.",
+      "camera": {
+        "target": [
+          0,
+          0.82,
+          0
+        ],
+        "pos": [
+          -0.7,
+          0.9,
+          -2.4
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_LR",
+      "channel_id": "LR",
+      "name_vi": "Túc Quyết Âm Bì Bộ",
+      "name_cn": "足厥阴皮部",
+      "classic_name": "Hại Quát (害括)",
+      "color": "#a3e635",
+      "zone_desc": "Vùng da mu ngón chân cái, trước mắt cá trong, mặt trong cẳng chân – đùi trong, vùng bẹn sinh dục và hạ sườn.",
+      "clinical": "Ngứa vùng bẹn/sinh dục ngoài, Zona vùng bẹn – hạ sườn, nám má (Can uất huyết ứ).",
+      "therapy": "Sơ Can giải uất (LR3, LR14), chích lể giải nhiệt vùng hạ sườn.",
+      "camera": {
+        "target": [
+          0,
+          0.75,
+          0
+        ],
+        "pos": [
+          -0.5,
+          0.85,
+          2.3
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_SI",
+      "channel_id": "SI",
+      "name_vi": "Thủ Thái Dương Bì Bộ",
+      "name_cn": "手太阳皮部",
+      "classic_name": "Quan Xu (关枢)",
+      "color": "#f43f5e",
+      "zone_desc": "Vùng da bờ trụ ngón út, bờ sau trong cẳng tay – cánh tay, vùng xương bả vai và cạnh cổ – gò má.",
+      "clinical": "Tê bì ngón 4–5 (chèn ép thần kinh trụ / rễ C8), đau rát da vùng bả vai – sau vai.",
+      "therapy": "Giác hơi vùng bả vai (SI11), gõ mai hoa châm bờ trụ tay.",
+      "camera": {
+        "target": [
+          0.16,
+          1.22,
+          0
+        ],
+        "pos": [
+          0.9,
+          1.28,
+          -1.85
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_TE",
+      "channel_id": "TE",
+      "name_vi": "Thủ Thiếu Dương Bì Bộ",
+      "name_cn": "手少阳皮部",
+      "classic_name": "Xu Trì (枢持)",
+      "color": "#fb923c",
+      "zone_desc": "Vùng da mu ngón áp út, giữa mặt sau cẳng tay – cánh tay, sau vai, cổ bên và quanh vành tai.",
+      "clinical": "Zona vùng tai (Hội chứng Ramsay Hunt!), đau rát mặt sau cánh tay, chàm sau tai.",
+      "therapy": "Cạo gió nhẹ vùng vai cổ (TE15–GB21), phối hợp TE5, TE17.",
+      "camera": {
+        "target": [
+          0.18,
+          1.22,
+          0
+        ],
+        "pos": [
+          1.65,
+          1.28,
+          -1.15
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_LI",
+      "channel_id": "LI",
+      "name_vi": "Thủ Dương Minh Bì Bộ",
+      "name_cn": "手阳明皮部",
+      "classic_name": "Hại Phỉ (害蜚)",
+      "color": "#eab308",
+      "zone_desc": "Vùng da ngón trỏ, bờ quay mặt sau cẳng tay – cánh tay, cơ delta, cổ trước bên tới cánh mũi.",
+      "clinical": "Mề đay, viêm da dị ứng cánh tay, tê bì ngón cái–trỏ (rễ C6), mụn vùng quanh mũi miệng.",
+      "therapy": "Châm tả LI11 (Khúc Trì), LI4 (Hợp Cốc) thanh nhiệt lương huyết giải độc da.",
+      "camera": {
+        "target": [
+          0.2,
+          1.18,
+          0
+        ],
+        "pos": [
+          1.85,
+          1.25,
+          0.65
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_LU",
+      "channel_id": "LU",
+      "name_vi": "Thủ Thái Âm Bì Bộ",
+      "name_cn": "手太阴皮部",
+      "classic_name": "Quan Trập (关蛰)",
+      "color": "#60a5fa",
+      "zone_desc": "Vùng da ngón cái, bờ quay mặt trước cẳng tay – cánh tay và vùng ngực trên dưới xương đòn.",
+      "clinical": "Da khô dễ dị ứng (Phế chủ bì mao), cảm mạo phong hàn, tê bờ quay cẳng tay – ngón cái.",
+      "therapy": "Ôn cứu LU7, LU9, cạo gió nhẹ vùng ngực trên – cẳng tay trước.",
+      "camera": {
+        "target": [
+          0.16,
+          1.18,
+          0
+        ],
+        "pos": [
+          0.65,
+          1.24,
+          1.85
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_PC",
+      "channel_id": "PC",
+      "name_vi": "Thủ Quyết Âm Bì Bộ",
+      "name_cn": "手厥阴皮部",
+      "classic_name": "Hại Quát (害括)",
+      "color": "#e879f9",
+      "zone_desc": "Vùng da lòng bàn tay, ngón giữa, chính giữa mặt trước cẳng tay – cánh tay và thành ngực trước.",
+      "clinical": "Tê bì lòng bàn tay & 3 ngón giữa (hội chứng ống cổ tay — TK giữa), đổ mồ hôi lòng bàn tay.",
+      "therapy": "Xoa bóp giải áp cổ tay (PC7, PC6), châm cứu PC6 + PC8.",
+      "camera": {
+        "target": [
+          0.16,
+          1.18,
+          0
+        ],
+        "pos": [
+          0.55,
+          1.22,
+          1.85
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "bibo_HT",
+      "channel_id": "HT",
+      "name_vi": "Thủ Thiếu Âm Bì Bộ",
+      "name_cn": "手少阴皮部",
+      "classic_name": "Xu Nho (枢儒)",
+      "color": "#ef4444",
+      "zone_desc": "Vùng da bờ trong ngón út, mặt trước trong cẳng tay – cánh tay và vùng hố nách.",
+      "clinical": "Tê đau mặt trong cánh tay lan ngón út (rễ T1 / đau thắt ngực lan tay trái!), nóng rát lòng bàn tay.",
+      "therapy": "Xoa bấm nhẹ HT7, HT3; lưu ý loại trừ bệnh mạch vành khi đau lan tay trái!",
+      "camera": {
+        "target": [
+          0.16,
+          1.18,
+          0
+        ],
+        "pos": [
+          0.45,
+          1.22,
+          1.85
+        ]
+      },
+      "free_trial": false
+    }
+  ],
+  "dermatomes": [
+    {
+      "id": "derm_C4",
+      "root": "C4",
+      "region": "Cổ – Vai trên",
+      "color": "#38bdf8",
+      "disc": "Thoát vị C3–C4",
+      "territory": "Vùng nền cổ, bờ trên cơ thang và vùng trên xương đòn (như khăn choàng vai).",
+      "motor_reflex": "Cơ hoành (phụ), cơ thang trên; không có phản xạ gân đặc hiệu.",
+      "tcm_map": "Tương ứng vùng GB21 (Kiên Tỉnh), SI15, ST12 — Kinh Đởm & Tiểu Trường.",
+      "points": [
+        "GB21",
+        "SI15",
+        "ST12"
+      ],
+      "box": {
+        "minX": 0.0,
+        "maxX": 0.22,
+        "minY": 1.35,
+        "maxY": 1.52,
+        "minZ": -0.15,
+        "maxZ": 0.15
+      },
+      "camera": {
+        "target": [
+          0,
+          1.42,
+          0
+        ],
+        "pos": [
+          0.4,
+          1.46,
+          1.55
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_C5",
+      "root": "C5",
+      "region": "Mặt ngoài Vai & Cánh tay trên",
+      "color": "#22d3ee",
+      "disc": "Thoát vị C4–C5",
+      "territory": "Vùng cơ delta (bả vai ngoài) xuống mặt ngoài cánh tay trên đến khuỷu.",
+      "motor_reflex": "Yếu giạng vai (cơ delta) & gập khuỷu (nhị đầu); giảm phản xạ gân cơ nhị đầu.",
+      "tcm_map": "Tương ứng vùng LI15 (Kiên Ngung), LI14 (Tý Nhu) — Kinh Đại Trường.",
+      "points": [
+        "LI15",
+        "LI14",
+        "LU5"
+      ],
+      "box": {
+        "minX": 0.16,
+        "maxX": 0.34,
+        "minY": 1.08,
+        "maxY": 1.44,
+        "minZ": -0.08,
+        "maxZ": 0.1
+      },
+      "camera": {
+        "target": [
+          0.22,
+          1.26,
+          0
+        ],
+        "pos": [
+          1.55,
+          1.28,
+          0.65
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_C6",
+      "root": "C6",
+      "region": "Bờ quay Cẳng tay & Ngón cái",
+      "color": "#34d399",
+      "disc": "Thoát vị C5–C6 (rất hay gặp!)",
+      "territory": "Bờ ngoài (bờ quay) cẳng tay xuống ô mô cái, ngón cái và ngón trỏ.",
+      "motor_reflex": "Yếu duỗi cổ tay & gập khuỷu; giảm phản xạ trâm quay.",
+      "tcm_map": "Tương ứng Kinh Phế (LU5–LU11) & Kinh Đại Trường (LI4–LI11).",
+      "points": [
+        "LI11",
+        "LI10",
+        "LU7",
+        "LI4"
+      ],
+      "box": {
+        "minX": 0.23,
+        "maxX": 0.42,
+        "minY": 0.7,
+        "maxY": 1.12,
+        "minZ": -0.03,
+        "maxZ": 0.12
+      },
+      "camera": {
+        "target": [
+          0.28,
+          0.92,
+          0
+        ],
+        "pos": [
+          1.25,
+          0.98,
+          1.25
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_C7",
+      "root": "C7",
+      "region": "Mặt sau Cẳng tay & Ngón giữa",
+      "color": "#a3e635",
+      "disc": "Thoát vị C6–C7 (hay gặp nhất ở cổ!)",
+      "territory": "Giữa mặt sau cánh tay – cẳng tay xuống ngón trỏ, ngón giữa và ngón áp út.",
+      "motor_reflex": "Yếu duỗi khuỷu (cơ tam đầu) & gấp cổ tay; giảm phản xạ gân cơ tam đầu.",
+      "tcm_map": "Tương ứng Kinh Tam Tiêu (TE5–TE10) & Kinh Tâm Bào (PC6–PC9).",
+      "points": [
+        "TE10",
+        "TE5",
+        "PC6",
+        "PC8"
+      ],
+      "box": {
+        "minX": 0.21,
+        "maxX": 0.38,
+        "minY": 0.66,
+        "maxY": 1.1,
+        "minZ": -0.1,
+        "maxZ": 0.04
+      },
+      "camera": {
+        "target": [
+          0.26,
+          0.9,
+          0
+        ],
+        "pos": [
+          1.35,
+          0.95,
+          -1.25
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_C8",
+      "root": "C8",
+      "region": "Bờ trụ Cẳng tay & Ngón út",
+      "color": "#facc15",
+      "disc": "Thoát vị C7–T1",
+      "territory": "Bờ trong (bờ trụ) cẳng tay xuống bờ trong bàn tay, ngón áp út và ngón út.",
+      "motor_reflex": "Yếu lực nắm bàn tay & cơ gian cốt; không có phản xạ gân đặc hiệu.",
+      "tcm_map": "Tương ứng Kinh Tiểu Trường (SI3–SI8) & Kinh Tâm (HT3–HT9).",
+      "points": [
+        "SI8",
+        "SI3",
+        "HT7",
+        "HT3"
+      ],
+      "box": {
+        "minX": 0.17,
+        "maxX": 0.31,
+        "minY": 0.68,
+        "maxY": 1.1,
+        "minZ": -0.09,
+        "maxZ": 0.06
+      },
+      "camera": {
+        "target": [
+          0.24,
+          0.9,
+          0
+        ],
+        "pos": [
+          0.65,
+          0.95,
+          -1.45
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_T4",
+      "root": "T4",
+      "region": "Đai Ngực ngang Núm vú",
+      "color": "#fb923c",
+      "disc": "Đốt sống ngực T4",
+      "territory": "Dải da vòng quanh lồng ngực đi ngang qua hai núm vú (mốc định vị tổn thương tủy ngực trên).",
+      "motor_reflex": "Các cơ gian sườn vùng ngực giữa.",
+      "tcm_map": "Tương ứng CV17 (Đản Trung), ST17 (Nhũ Trung), BL14–BL15 (Quyết Âm Du, Tâm Du).",
+      "points": [
+        "CV17",
+        "ST17",
+        "BL15"
+      ],
+      "box": {
+        "minX": 0.0,
+        "maxX": 0.19,
+        "minY": 1.24,
+        "maxY": 1.33,
+        "minZ": -0.18,
+        "maxZ": 0.18
+      },
+      "camera": {
+        "target": [
+          0,
+          1.28,
+          0
+        ],
+        "pos": [
+          0,
+          1.3,
+          1.65
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_T10",
+      "root": "T10",
+      "region": "Đai Bụng ngang Rốn",
+      "color": "#f97316",
+      "disc": "Đốt sống ngực T10",
+      "territory": "Dải da vòng quanh bụng đi ngang chính giữa rốn (mốc định vị tủy ngực dưới & Zona vùng bụng).",
+      "motor_reflex": "Cơ thẳng bụng & cơ chéo bụng; phản xạ da bụng giữa.",
+      "tcm_map": "Tương ứng CV8 (Thần Khuyết), ST25 (Thiên Khu), GB26 (Đới Mạch), BL19–BL20.",
+      "points": [
+        "CV8",
+        "ST25",
+        "GB26",
+        "BL19"
+      ],
+      "box": {
+        "minX": 0.0,
+        "maxX": 0.17,
+        "minY": 1.0,
+        "maxY": 1.09,
+        "minZ": -0.18,
+        "maxZ": 0.18
+      },
+      "camera": {
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "pos": [
+          0,
+          1.08,
+          1.65
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_L1",
+      "root": "L1",
+      "region": "Vùng Bẹn & Hông trên",
+      "color": "#ec4899",
+      "disc": "Đốt sống T12–L1",
+      "territory": "Dải da từ thắt lưng trên vòng ra trước xuống nếp bẹn và vùng trên khớp mu.",
+      "motor_reflex": "Cơ thắt lưng chậu (phụ); phản xạ da bìu.",
+      "tcm_map": "Tương ứng BL22 (Tam Tiêu Du), GB27–GB28, ST30 (Khí Xung), SP12.",
+      "points": [
+        "BL22",
+        "GB27",
+        "ST30"
+      ],
+      "box": {
+        "minX": 0.0,
+        "maxX": 0.18,
+        "minY": 0.84,
+        "maxY": 0.96,
+        "minZ": -0.16,
+        "maxZ": 0.16
+      },
+      "camera": {
+        "target": [
+          0,
+          0.9,
+          0
+        ],
+        "pos": [
+          0.35,
+          0.95,
+          1.65
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_L2",
+      "root": "L2",
+      "region": "Mặt trước trên Đùi",
+      "color": "#e879f9",
+      "disc": "Thoát vị L1–L2",
+      "territory": "Mặt trước và trước trong 1/3 trên – giữa đùi.",
+      "motor_reflex": "Yếu gập hông (cơ thắt lưng chậu) & khép đùi.",
+      "tcm_map": "Tương ứng BL23 (Thận Du), ST31 (Bễ Quan), LR10–LR11.",
+      "points": [
+        "BL23",
+        "ST31",
+        "SP11"
+      ],
+      "box": {
+        "minX": 0.01,
+        "maxX": 0.19,
+        "minY": 0.66,
+        "maxY": 0.85,
+        "minZ": -0.04,
+        "maxZ": 0.14
+      },
+      "camera": {
+        "target": [
+          0.08,
+          0.75,
+          0
+        ],
+        "pos": [
+          0.25,
+          0.78,
+          1.75
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_L3",
+      "root": "L3",
+      "region": "Mặt trước dưới Đùi & Gối trong",
+      "color": "#c084fc",
+      "disc": "Thoát vị L2–L3",
+      "territory": "Mặt trước dưới đùi chạy chéo vào mặt trong khớp gối.",
+      "motor_reflex": "Yếu duỗi gối (cơ tứ đầu đùi); giảm phản xạ gân bánh chè.",
+      "tcm_map": "Tương ứng ST32–ST34 (Phục Thố, Lương Khâu), SP10 (Huyết Hải), LR8.",
+      "points": [
+        "ST32",
+        "ST34",
+        "SP10"
+      ],
+      "box": {
+        "minX": 0.01,
+        "maxX": 0.17,
+        "minY": 0.44,
+        "maxY": 0.67,
+        "minZ": -0.04,
+        "maxZ": 0.12
+      },
+      "camera": {
+        "target": [
+          0.08,
+          0.56,
+          0
+        ],
+        "pos": [
+          0.2,
+          0.6,
+          1.75
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_L4",
+      "root": "L4",
+      "region": "Mặt trong Cẳng chân & Mắt cá trong",
+      "color": "#818cf8",
+      "disc": "Thoát vị L3–L4",
+      "territory": "Từ mặt trước gối chạy dọc bờ trước trong cẳng chân xuống mắt cá trong và bờ trong ngón cái.",
+      "motor_reflex": "Yếu gấp mu bàn chân (cơ chày trước — bước chân lết); giảm phản xạ gân bánh chè.",
+      "tcm_map": "Tương ứng BL25 (Đại Trường Du), SP9 (Âm Lăng Tuyền), SP6 (Tam Âm Giao), LR4.",
+      "points": [
+        "BL25",
+        "SP9",
+        "SP6",
+        "LR4"
+      ],
+      "box": {
+        "minX": 0.01,
+        "maxX": 0.11,
+        "minY": 0.02,
+        "maxY": 0.45,
+        "minZ": -0.05,
+        "maxZ": 0.14
+      },
+      "camera": {
+        "target": [
+          0.06,
+          0.28,
+          0
+        ],
+        "pos": [
+          -0.35,
+          0.35,
+          1.65
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_L5",
+      "root": "L5",
+      "region": "Mặt ngoài Cẳng chân & Mu bàn chân (TK Tọa L5)",
+      "color": "#ef4444",
+      "disc": "Thoát vị L4–L5 (HAY GẶP NHẤT!)",
+      "territory": "Mặt ngoài cẳng chân lan xuống mu bàn chân đến ngón cái, ngón 2 và ngón 3.",
+      "motor_reflex": "Yếu duỗi ngón chân cái (cơ duỗi ngón cái dài) & đi bằng gót chân khó!",
+      "tcm_map": "Tương ứng Kinh Đởm & Kinh Vị: GB30 (Hoàn Khiêu), GB34 (Dương Lăng Tuyền), GB39, ST36, ST41, LR3.",
+      "points": [
+        "GB30",
+        "GB34",
+        "GB39",
+        "ST36",
+        "ST41"
+      ],
+      "box": {
+        "minX": 0.08,
+        "maxX": 0.18,
+        "minY": 0.01,
+        "maxY": 0.46,
+        "minZ": -0.05,
+        "maxZ": 0.16
+      },
+      "camera": {
+        "target": [
+          0.09,
+          0.28,
+          0
+        ],
+        "pos": [
+          1.45,
+          0.35,
+          0.65
+        ]
+      },
+      "free_trial": true
+    },
+    {
+      "id": "derm_S1",
+      "root": "S1",
+      "region": "Mặt sau Cẳng chân, Gót & Bờ ngoài Bàn chân (TK Tọa S1)",
+      "color": "#f43f5e",
+      "disc": "Thoát vị L5–S1 (HAY GẶP NHẤT!)",
+      "territory": "Mặt sau đùi – bắp chân lan xuống gót chân, gan bàn chân và bờ ngoài ngón út.",
+      "motor_reflex": "Yếu gấp gan bàn chân (không kiễng gót được!); giảm/mất phản xạ gân gót (Achilles).",
+      "tcm_map": "Tương ứng Kinh Bàng Quang: BL25, BL54, BL36, BL40 (Ủy Trung), BL57 (Thừa Sơn), BL60 (Côn Lôn), KI1.",
+      "points": [
+        "BL54",
+        "BL40",
+        "BL57",
+        "BL60",
+        "KI1"
+      ],
+      "box": {
+        "minX": 0.02,
+        "maxX": 0.16,
+        "minY": 0.0,
+        "maxY": 0.78,
+        "minZ": -0.16,
+        "maxZ": -0.03
+      },
+      "camera": {
+        "target": [
+          0.08,
+          0.38,
+          0
+        ],
+        "pos": [
+          0.35,
+          0.45,
+          -1.85
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_S2",
+      "root": "S2",
+      "region": "Mặt sau trong Đùi & Vùng Yên Ngựa",
+      "color": "#fb7185",
+      "disc": "Chèn ép chùm đuôi ngựa / S2",
+      "territory": "Dải da dọc mặt sau trong đùi, khoeo trong và vùng quanh hậu môn – đáy chậu.",
+      "motor_reflex": "Cơ vòng bàng quang/hậu môn — CẢNH BÁO CẤP CỨU nếu kèm bí tiểu/tê vùng yên ngựa!",
+      "tcm_map": "Tương ứng BL32–BL35 (Thứ Liêu – Hội Dương), GV1 (Trường Cường), KI10.",
+      "points": [
+        "BL32",
+        "BL35",
+        "KI10"
+      ],
+      "box": {
+        "minX": 0.0,
+        "maxX": 0.1,
+        "minY": 0.4,
+        "maxY": 0.88,
+        "minZ": -0.16,
+        "maxZ": -0.02
+      },
+      "camera": {
+        "target": [
+          0.04,
+          0.64,
+          0
+        ],
+        "pos": [
+          0.0,
+          0.68,
+          -1.75
+        ]
+      },
+      "free_trial": false
+    }
+  ]
+}

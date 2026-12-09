@@ -122,6 +122,7 @@ function showPointsOn3D(pointsList, bannerLabel) {
   if (!api || !pointsList.length) return;
   if (typeof window.__exitSinewMode === 'function') window.__exitSinewMode();
   if (typeof window.__exitTriggerMode === 'function') window.__exitTriggerMode();
+  if (typeof window.__exitDermMode === "function") window.__exitDermMode();
 
   clearDsMarkers();
   const scene = api.getScene();

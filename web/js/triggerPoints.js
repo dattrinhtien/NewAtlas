@@ -117,6 +117,7 @@ async function activateTriggerPoint(tp) {
   if (!api) return;
   if (typeof window.__exitSinewMode === 'function') window.__exitSinewMode();
   if (typeof window.__exitDongshiMode === "function") window.__exitDongshiMode();
+  if (typeof window.__exitDermMode === "function") window.__exitDermMode();
 
   const loaded = await api.loadMuscles();
   if (!loaded) return;

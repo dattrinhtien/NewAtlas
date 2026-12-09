@@ -304,3 +304,8 @@
 .ds-code-pill{display:inline-flex;align-items:center;justify-content:center;padding:2px 6px;border-radius:6px;background:rgba(168,85,247,.22);border:1px solid rgba(192,132,252,.45);color:#e9d5ff;font-size:10.5px;font-weight:800;flex-shrink:0;margin-top:2px}
 .ds-3d-label{position:absolute;top:0;left:0;z-index:25;pointer-events:none;display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:999px;background:rgba(15,23,42,.92);border:1.5px solid #c084fc;color:#f8fafc;font-size:11.5px;font-weight:700;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.6),0 0 12px rgba(168,85,247,.38);will-change:transform}
 .ds-3d-code{background:#9333ea;color:#fff;padding:1px 5px;border-radius:4px;font-size:10px;font-weight:800}
+/* === Module 12 Bì Bộ & 14 Dermatomes 3D (master_z83) === */
+.derm-mode-switch{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px}
+.derm-mode-btn{padding:7px 8px;border-radius:8px;border:1px solid rgba(148,163,184,.28);background:rgba(15,23,42,.7);color:#cbd5e1;font-size:11px;font-weight:700;cursor:pointer;transition:all .15s ease}
+.derm-mode-btn.active{background:linear-gradient(135deg,#0284c7,#0d9488);border-color:#38bdf8;color:#fff;box-shadow:0 2px 10px rgba(14,165,233,.32)}
+.derm-root-pill{display:inline-block;padding:1px 6px;border-radius:4px;color:#0f172a;font-size:10.5px;font-weight:900;margin-right:4px}

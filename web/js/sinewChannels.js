@@ -168,6 +168,7 @@ async function activateSinew(sinew) {
   if (!api) return;
   if (typeof window.__exitTriggerMode === "function") window.__exitTriggerMode();
   if (typeof window.__exitDongshiMode === "function") window.__exitDongshiMode();
+  if (typeof window.__exitDermMode === "function") window.__exitDermMode();
   const loaded = await api.loadMuscles();
   if (!loaded) return;
 
