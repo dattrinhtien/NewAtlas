@@ -269,3 +269,25 @@
 .sinew-muscle-chip{padding:4px 8px;border-radius:999px;font-size:10.8px;font-weight:600;background:rgba(255,255,255,.06);border:1px solid rgba(148,163,184,.28);color:#e2e8f0;cursor:pointer;transition:all .15s ease}
 .sinew-muscle-chip:hover{background:rgba(56,189,248,.22);border-color:#38bdf8;color:#fff}
 .sinew-muscle-chip.active{background:#f59e0b;border-color:#fbbf24;color:#0f172a;font-weight:800;box-shadow:0 0 10px rgba(245,158,11,.5)}
+/* === Module 60 Trigger Points & Referred Pain 3D (master_z78) === */
+.tp-search-box{margin-bottom:7px}
+.tp-search-box input{width:100%;padding:7px 10px;border-radius:8px;border:1px solid rgba(148,163,184,.28);background:rgba(15,23,42,.75);color:#f8fafc;font-size:11.5px;outline:none}
+.tp-search-box input:focus{border-color:#ef4444;box-shadow:0 0 0 2px rgba(239,68,68,.2)}
+.tp-region-bar{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px}
+.tp-filter-chip{padding:4px 8px;border-radius:999px;font-size:10.5px;font-weight:700;background:rgba(255,255,255,.05);border:1px solid rgba(148,163,184,.24);color:#cbd5e1;cursor:pointer;transition:all .15s ease}
+.tp-filter-chip:hover{border-color:#f87171;color:#fff}
+.tp-filter-chip.active{background:linear-gradient(135deg,#ef4444,#dc2626);border-color:#f87171;color:#fff}
+.tp-active-banner{background:rgba(239,68,68,.18)!important;border-color:rgba(248,113,113,.55)!important;color:#fee2e2!important}
+.tp-card{border-left:3px solid #ef4444!important}
+.tp-dot-icon{font-size:15px;line-height:1;margin-top:2px;flex-shrink:0}
+.tp-meta-row{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+.tp-meta-pill{font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px}
+.tp-meta-pill.muscle{background:rgba(239,68,68,.16);border:1px solid rgba(248,113,113,.4);color:#fca5a5}
+.tp-meta-pill.sinew{background:rgba(14,165,233,.14);border:1px solid rgba(56,189,248,.35);color:#7dd3fc}
+.tp-points-wrap{display:flex;flex-wrap:wrap;gap:5px}
+.tp-point-btn{padding:4px 8px;border-radius:999px;font-size:10.8px;font-weight:700;cursor:pointer;transition:all .15s ease}
+.tp-point-btn.anchor{background:rgba(239,68,68,.24);border:1px solid #f87171;color:#fecaca}
+.tp-point-btn.anchor:hover{background:#ef4444;color:#fff}
+.tp-point-btn.referred{background:rgba(251,146,60,.16);border:1px solid rgba(251,146,60,.45);color:#fed7aa}
+.tp-point-btn.referred:hover{background:#f97316;color:#fff}
+.tp-empty-state{padding:16px 10px;text-align:center;font-size:12px;color:#94a3b8}

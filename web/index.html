@@ -137,8 +137,8 @@
       document.documentElement.classList.add('pwa-standalone');
     }
   </script>
-  <script type="module" crossorigin src="/assets/index-CGRTTg94.js?v=master_z77"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z77">
+  <script type="module" crossorigin src="/assets/index-CGRTTg94.js?v=master_z78"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z78">
 
   <!-- UI-UX Professional Upgrades -->
   <style>
@@ -1033,6 +1033,7 @@
         <div class="sidebar-tabs">
           <button class="tab-btn active" data-tab="tabMeridians">14 Kinh Lạc</button>
           <button class="tab-btn" data-tab="tabSinews">12 Kinh Cân</button>
+          <button class="tab-btn" data-tab="tabTriggers">Điểm Đau</button>
           <button class="tab-btn" data-tab="tabRegions">Theo Vùng</button>
           <button class="tab-btn" data-tab="tabSpecial">Huyệt Đặc Hiệu</button>
           <button class="tab-btn" data-tab="tabFunctional">Công Năng</button>
@@ -1063,6 +1064,22 @@
           <div class="sinew-channels-list" id="sinewChannelsList">
             <!-- Populated by /js/sinewChannels.js -->
           </div>
+        </div>
+
+        <!-- Tab 1C: 60 Trigger Points & Vùng Đau Lan 3D -->
+        <div class="tab-content" id="tabTriggers">
+          <div class="special-intro">
+            Bản đồ <strong>60 Trigger Points (Điểm kích phát đau)</strong> theo <em>Travell &amp; Simons</em>: thắp sáng bó cơ 3D thật, hiện <strong>vùng đau lan</strong> &amp; đối chiếu 1-1 sang <strong>Huyệt YHCT</strong>:
+          </div>
+          <div class="tp-search-box">
+            <input type="text" id="triggerSearchInput" placeholder="🔍 Tìm triệu chứng đau (đau vai, thần kinh tọa, đau đầu, gót chân...)" autocomplete="off" />
+          </div>
+          <div class="tp-region-bar" id="triggerRegionBar"></div>
+          <div class="sinew-active-banner tp-active-banner" id="triggerActiveBanner" style="display:none;">
+            <span id="triggerActiveBannerText">Đang xem Trigger Point</span>
+            <button type="button" id="btnExitTriggerMode" class="btn-exit-sinew">✕ Thoát</button>
+          </div>
+          <div class="sinew-channels-list" id="triggerPointsList"></div>
         </div>
 
         <!-- Tab Region: Theo Vùng Giải Phẫu Cơ Thể -->
@@ -2948,7 +2965,8 @@
     });
   </script>
 
-  <script type="module" src="/js/sinewChannels.js?v=master_z77"></script>
+  <script type="module" src="/js/sinewChannels.js?v=master_z78"></script>
+  <script type="module" src="/js/triggerPoints.js?v=master_z78"></script>
 </body>
 
 </html>

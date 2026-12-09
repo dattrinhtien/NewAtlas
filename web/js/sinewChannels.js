@@ -162,6 +162,7 @@ function renderKnotMarkers(api, sinew) {
 async function activateSinew(sinew) {
   const api = window.__newAtlasApi;
   if (!api) return;
+  if (typeof window.__exitTriggerMode === "function") window.__exitTriggerMode();
   const loaded = await api.loadMuscles();
   if (!loaded) return;
 

@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "tp_trap_upper",
+    "region": "head_neck",
+    "muscle": "trapezius",
+    "muscle_vi": "Cơ thang",
+    "muscle_lat": "Musculus trapezius",
+    "name_vi": "TrP1 Cơ thang bó trên (Kiên Tỉnh)",
+    "anchor_point": "GB21",
+    "referred_points": [
+      "GB20",
+      "GB8",
+      "ST6",
+      "TE23"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau lan dọc cạnh sau cổ lên sau tai, thái dương hình dấu hỏi (?) và góc hàm — nguyên nhân số 1 gây đau đầu căng cơ.",
+    "causes": "Ngồi máy tính rụt vai, nghe điện thoại kẹp vai, căng thẳng kéo dài, lạnh vai gáy.",
+    "clinical_tip": "Trùng huyệt GB21 (Kiên Tỉnh). Nắn bóp gọng kìm (pincer grasp) giải cơ; châm nông/xiên hướng ra sau, TUYỆT ĐỐI không châm sâu thẳng xuống đỉnh phổi!",
+    "free_trial": true
+  },
+  {
+    "id": "tp_levator_scap",
+    "region": "head_neck",
+    "muscle": "levator-scapulae",
+    "muscle_vi": "Cơ nâng vai",
+    "muscle_lat": "Musculus levator scapulae",
+    "name_vi": "TrP Cơ nâng vai (Kiên Ngoại Du)",
+    "anchor_point": "SI14",
+    "referred_points": [
+      "SI15",
+      "BL13",
+      "SI11"
+    ],
+    "sinew_id": "si_sinew",
+    "sinew_name": "Thủ Thái Dương Kinh Cân",
+    "pain_pattern": "Cứng cổ vẹo cổ cấp (lạc chẩm), không quay được đầu sang bên đau; đau nhói góc trên trong xương bả vai.",
+    "causes": "Ngủ sai gối, lạnh gáy, nhìn màn hình lệch một bên lâu ngày.",
+    "clinical_tip": "Trùng SI14 (Kiên Ngoại Du) & SI15. Châm xiên nông vào thân cơ dọc bờ trong bả vai, kết hợp vận động cổ nhẹ (động khí châm).",
+    "free_trial": false
+  },
+  {
+    "id": "tp_scm_sternal",
+    "region": "head_neck",
+    "muscle": "sternocleidomastoid",
+    "muscle_vi": "Cơ ức đòn chũm",
+    "muscle_lat": "Musculus sternocleidomastoideus",
+    "name_vi": "TrP Cơ ức đòn chũm — bó ức",
+    "anchor_point": "ST9",
+    "referred_points": [
+      "BL2",
+      "GB14",
+      "ST2",
+      "GV20"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau lan quanh hốc mắt, đỉnh đầu, gò má; dễ gây chóng mặt, ù tai, chảy nước mắt hoặc đau đầu kiểu xoang.",
+    "causes": "Cúi đầu dùng điện thoại (Forward Head Posture), chấn thương giật cổ (whiplash).",
+    "clinical_tip": "Nắn kẹp thân cơ kéo tách khỏi ĐM cảnh chung (ST9). Châm rất nông hoặc ấn day nhẹ, tránh mạch cảnh!",
+    "free_trial": false
+  },
+  {
+    "id": "tp_scm_clav",
+    "region": "head_neck",
+    "muscle": "sternocleidomastoid",
+    "muscle_vi": "Cơ ức đòn chũm",
+    "muscle_lat": "Musculus sternocleidomastoideus",
+    "name_vi": "TrP Cơ ức đòn chũm — bó đòn",
+    "anchor_point": "LI18",
+    "referred_points": [
+      "GB12",
+      "TE17",
+      "GB14"
+    ],
+    "sinew_id": "li_sinew",
+    "sinew_name": "Thủ Dương Minh Kinh Cân",
+    "pain_pattern": "Đau sâu trong tai, đau trán ngang bên đối diện, chóng mặt tư thế, mất thăng bằng khi xoay đầu.",
+    "causes": "Nằm đọc sách gối cao, ho mạn tính, căng cơ cổ trước.",
+    "clinical_tip": "Đối chiếu LI18 (Phù Đột) – SI16. Giải cơ nhẹ nhàng bằng tay hoặc châm nông dưới da dọc thân cơ.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_splenius_cap",
+    "region": "head_neck",
+    "muscle": "splenius-capitis",
+    "muscle_vi": "Cơ gối đầu",
+    "muscle_lat": "Musculus splenius capitis",
+    "name_vi": "TrP Cơ gối đầu (Thiên Trụ – Phong Trì)",
+    "anchor_point": "BL10",
+    "referred_points": [
+      "GV20",
+      "GB20"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau nhức buốt xuyên thẳng lên đỉnh đầu (Bách Hội GV20) và vùng chẩm.",
+    "causes": "Cúi cổ lâu, gió lạnh lùa gáy, căng thẳng thị giác.",
+    "clinical_tip": "Trùng BL10 (Thiên Trụ) & GB20 (Phong Trì). Châm GB20 hướng về đầu mũi/hốc mắt đối bên, độ sâu 0.8–1.2 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_splenius_cerv",
+    "region": "head_neck",
+    "muscle": "splenius-cervicis",
+    "muscle_vi": "Cơ gối cổ",
+    "muscle_lat": "Musculus splenius cervicis",
+    "name_vi": "TrP Cơ gối cổ",
+    "anchor_point": "GB20",
+    "referred_points": [
+      "BL1",
+      "GB1",
+      "BL10"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau xuyên từ sau gáy vòng qua đầu vào sâu sau hốc mắt, kèm mờ mắt nhẹ và cứng gáy.",
+    "causes": "Tư thế cổ gập trước kéo dài, lái xe đường dài.",
+    "clinical_tip": "Phối hợp GB20 + BL10 + cứu ấm vùng chẩm gáy.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_temporalis",
+    "region": "head_neck",
+    "muscle": "temporalis",
+    "muscle_vi": "Cơ thái dương",
+    "muscle_lat": "Musculus temporalis",
+    "name_vi": "TrP Cơ thái dương (Suất Cốc)",
+    "anchor_point": "GB8",
+    "referred_points": [
+      "GB4",
+      "GB5",
+      "ST7",
+      "ST2"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau nửa đầu vùng thái dương, đau lan xuống răng hàm trên gây ê buốt răng không rõ nguyên nhân.",
+    "causes": "Nghiến răng khi ngủ, căng thẳng thần kinh, rối loạn khớp thái dương hàm.",
+    "clinical_tip": "Trùng GB8 (Suất Cốc) – GB5/GB6. Châm ngang dưới da (bình thích) 0.5–0.8 thốn dọc cung thái dương.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_masseter",
+    "region": "head_neck",
+    "muscle": "masseter",
+    "muscle_vi": "Cơ cắn",
+    "muscle_lat": "Musculus masseter",
+    "name_vi": "TrP Cơ cắn (Giáp Xa – Hạ Quan)",
+    "anchor_point": "ST6",
+    "referred_points": [
+      "ST7",
+      "TE17",
+      "GB14",
+      "ST3"
+    ],
+    "sinew_id": "st_sinew",
+    "sinew_name": "Túc Dương Minh Kinh Cân",
+    "pain_pattern": "Đau khớp thái dương hàm, đau hàm dưới/răng hàm, đau sâu trong tai, ù tai, há miệng kêu lục cục.",
+    "causes": "Nhai một bên, nghiến răng đêm, stress cắn chặt hàm.",
+    "clinical_tip": "Trùng ST6 (Giáp Xa) & ST7 (Hạ Quan). Châm thẳng 0.5–0.8 thốn hoặc xiên nối ST6→ST4 (thấu châm).",
+    "free_trial": false
+  },
+  {
+    "id": "tp_occipitalis",
+    "region": "head_neck",
+    "muscle": "occipitalis",
+    "muscle_vi": "Cơ chẩm (Bụng chẩm cơ chẩm trán)",
+    "muscle_lat": "Venter occipitalis musculi occipitofrontalis",
+    "name_vi": "TrP Cơ chẩm (Ngọc Chẩm – Não Không)",
+    "anchor_point": "BL9",
+    "referred_points": [
+      "GB19",
+      "BL2",
+      "GB1"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau vùng sau đầu (chẩm) lan xuyên về phía sau hốc mắt cùng bên, đau khi nằm kê gối cứng.",
+    "causes": "Căng mắt, đeo kính sai độ, căng cơ cổ sau.",
+    "clinical_tip": "Trùng BL9 (Ngọc Chẩm) & GB19 (Não Không). Châm ngang dưới da 0.5 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_frontalis",
+    "region": "head_neck",
+    "muscle": "frontalis",
+    "muscle_vi": "Cơ trán (Bụng trán cơ chẩm trán)",
+    "muscle_lat": "Venter frontalis musculi occipitofrontalis",
+    "name_vi": "TrP Cơ trán (Dương Bạch)",
+    "anchor_point": "GB14",
+    "referred_points": [
+      "BL2",
+      "GV24"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau âm ỉ vùng trán ngay trên cung mày, nặng mí mắt.",
+    "causes": "Nhíu mày thường xuyên, mỏi mắt do màn hình.",
+    "clinical_tip": "Trùng GB14 (Dương Bạch). Châm ngang dưới da 0.5 thốn hướng xuống Ngư Yêu hoặc sang 2 bên.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_scalenus_ant",
+    "region": "head_neck",
+    "muscle": "scalenus-anterior",
+    "muscle_vi": "Cơ bậc thang trước",
+    "muscle_lat": "Musculus scalenus anterior",
+    "name_vi": "TrP Cơ bậc thang trước (Khuyết Bồn)",
+    "anchor_point": "ST12",
+    "referred_points": [
+      "BL43",
+      "LI14",
+      "LU7",
+      "LI4"
+    ],
+    "sinew_id": "li_sinew",
+    "sinew_name": "Thủ Dương Minh Kinh Cân",
+    "pain_pattern": "Đau lan ra bờ trong xương bả vai, mặt trước/ngoài cánh tay xuống tận ngón cái & ngón trỏ (giả thoát vị cổ!).",
+    "causes": "Hô hấp nông bằng ngực, mang balo nặng, ho kéo dài.",
+    "clinical_tip": "Vùng nguy hiểm gần đám rối cánh tay & đỉnh phổi! Ưu tiên day ấn giải cơ bằng tay hoặc châm cực nông cách bờ sau cơ ức đòn chũm.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_scalenus_med",
+    "region": "head_neck",
+    "muscle": "scalenus-medius",
+    "muscle_vi": "Cơ bậc thang giữa",
+    "muscle_lat": "Musculus scalenus medius",
+    "name_vi": "TrP Cơ bậc thang giữa",
+    "anchor_point": "LI17",
+    "referred_points": [
+      "LI15",
+      "LI11",
+      "LI4"
+    ],
+    "sinew_id": "li_sinew",
+    "sinew_name": "Thủ Dương Minh Kinh Cân",
+    "pain_pattern": "Đau tê dọc mặt ngoài cánh tay, cẳng tay đến mu bàn tay (rất hay nhầm hội chứng ống cổ tay/rễ C6).",
+    "causes": "Nâng vác vật nặng một bên, nghiêng cổ kéo dài.",
+    "clinical_tip": "Đối chiếu LI17 (Thiên Đỉnh). Ưu tiên giải cơ nhẹ bằng tay hoặc châm nông hướng ngang ra ngoài, tránh sâu vào mạch dưới đòn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_infraspinatus",
+    "region": "shoulder_arm",
+    "muscle": "infraspinatus",
+    "muscle_vi": "Cơ dưới gai",
+    "muscle_lat": "Musculus infraspinatus",
+    "name_vi": "TrP Cơ dưới gai (Thiên Tông — Điểm Vàng Vai)",
+    "anchor_point": "SI11",
+    "referred_points": [
+      "LI15",
+      "LU2",
+      "LI14",
+      "LI11"
+    ],
+    "sinew_id": "si_sinew",
+    "sinew_name": "Thủ Thái Dương Kinh Cân",
+    "pain_pattern": "Đau sâu mặt TRƯỚC khớp vai (bệnh nhân tưởng đau trước vai nhưng gốc nằm ở sau bả vai!), đau lan cánh tay ngoài; không cài được khuy áo sau lưng.",
+    "causes": "Ngủ nghiêng đè vai, với tay ra sau, gõ bàn phím không kê khuỷu tay.",
+    "clinical_tip": "Trùng chính xác SI11 (Thiên Tông)! Châm thẳng 0.5–1.0 thốn chạm xương bả vai rất an toàn, hiệu quả cắt đau vai trước tức thì.",
+    "free_trial": true
+  },
+  {
+    "id": "tp_supraspinatus",
+    "region": "shoulder_arm",
+    "muscle": "supraspinatus",
+    "muscle_vi": "Cơ trên gai",
+    "muscle_lat": "Musculus supraspinatus",
+    "name_vi": "TrP Cơ trên gai (Bỉnh Phong – Thiên Liêu)",
+    "anchor_point": "SI12",
+    "referred_points": [
+      "LI15",
+      "LI14",
+      "LI11"
+    ],
+    "sinew_id": "te_sinew",
+    "sinew_name": "Thủ Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau sâu vùng giữa cơ delta khi giạng tay ngang (góc 60°–120°), đau lan xuống lồi cầu ngoài khuỷu tay.",
+    "causes": "Xách túi nặng buông thõng tay, làm việc giơ tay quá đầu.",
+    "clinical_tip": "Trùng SI12 (Bỉnh Phong) & TE15 (Thiên Liêu). Châm xiên vào hố trên gai 0.5–0.8 thốn, tránh hướng quá sâu vào thành ngực.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_teres_minor",
+    "region": "shoulder_arm",
+    "muscle": "teres-minor",
+    "muscle_vi": "Cơ tròn bé",
+    "muscle_lat": "Musculus teres minor",
+    "name_vi": "TrP Cơ tròn bé (Kiên Trinh)",
+    "anchor_point": "SI9",
+    "referred_points": [
+      "TE14",
+      "SI10"
+    ],
+    "sinew_id": "si_sinew",
+    "sinew_name": "Thủ Thái Dương Kinh Cân",
+    "pain_pattern": "Đau nhói khu trú rất rõ ở mặt sau khớp vai, đôi khi kèm tê nhẹ ngón 4–5.",
+    "causes": "Vận động ném bóng, với tay lên cao và ra sau.",
+    "clinical_tip": "Trùng SI9 (Kiên Trinh) & SI10 (Nhu Du). Châm thẳng 1.0–1.5 thốn, giải cơ rất hiệu quả cho viêm quanh khớp vai thể sau.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_subscapularis",
+    "region": "shoulder_arm",
+    "muscle": "subscapularis",
+    "muscle_vi": "Cơ dưới vai",
+    "muscle_lat": "Musculus subscapularis",
+    "name_vi": "TrP Cơ dưới vai (Vai đông cứng)",
+    "anchor_point": "HT1",
+    "referred_points": [
+      "SI9",
+      "TE14",
+      "PC7",
+      "HT7"
+    ],
+    "sinew_id": "ht_sinew",
+    "sinew_name": "Thủ Thiếu Âm Kinh Cân",
+    "pain_pattern": "Cơ cốt lõi gây 'Vai Đông Cứng' (Frozen Shoulder): đau nhói mặt sau vai lan quanh cổ tay như đeo vòng; cực đau khi xoay ngoài & giạng vai.",
+    "causes": "Bất động vai sau chấn thương, tập tạ quá sức, co rút bao khớp vai.",
+    "clinical_tip": "Tiếp cận qua hố nách trước bờ xương bả vai (vùng HT1 Cực Tuyền) — châm thận trọng tránh động mạch nách, ưu tiên giải cơ tay kết hợp vận động.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_deltoid_ant",
+    "region": "shoulder_arm",
+    "muscle": "deltoid",
+    "muscle_vi": "Cơ delta",
+    "muscle_lat": "Musculus deltoideus",
+    "name_vi": "TrP Cơ delta bó trước (Kiên Ngung)",
+    "anchor_point": "LI15",
+    "referred_points": [
+      "LI14",
+      "LU3"
+    ],
+    "sinew_id": "li_sinew",
+    "sinew_name": "Thủ Dương Minh Kinh Cân",
+    "pain_pattern": "Đau khu trú mặt trước – ngoài khớp vai khi đưa tay ra trước hoặc chải đầu.",
+    "causes": "Nâng tạ trước mặt, chấn thương vai, tiêm bắp sai vị trí.",
+    "clinical_tip": "Trùng LI15 (Kiên Ngung). Châm xiên hướng xuống thân cơ delta 1.0–1.5 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_deltoid_post",
+    "region": "shoulder_arm",
+    "muscle": "deltoid",
+    "muscle_vi": "Cơ delta",
+    "muscle_lat": "Musculus deltoideus",
+    "name_vi": "TrP Cơ delta bó sau (Kiên Liêu)",
+    "anchor_point": "TE14",
+    "referred_points": [
+      "SI9",
+      "TE13"
+    ],
+    "sinew_id": "te_sinew",
+    "sinew_name": "Thủ Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau mặt sau vai lan xuống mặt sau cánh tay khi đưa tay ngang ngực.",
+    "causes": "Chống đẩy sai tư thế, mang vác nặng lệch vai.",
+    "clinical_tip": "Trùng TE14 (Kiên Liêu). Châm thẳng hoặc xiên vào khớp vai 1.0–1.2 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_rhomboid_maj",
+    "region": "shoulder_arm",
+    "muscle": "rhomboid-major",
+    "muscle_vi": "Cơ trám lớn",
+    "muscle_lat": "Musculus rhomboideus major",
+    "name_vi": "TrP Cơ trám lớn (Cao Hoang Du)",
+    "anchor_point": "BL43",
+    "referred_points": [
+      "BL42",
+      "BL44",
+      "SI11"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau nhức âm ỉ, nóng rát dọc bờ trong xương bả vai cả khi nghỉ ngơi; tiếng lạo xạo dưới bả vai khi xoay vai.",
+    "causes": "Gù lưng ngồi máy tính kéo dài (cơ trám bị kéo giãn quá mức do cơ ngực co rút).",
+    "clinical_tip": "Trùng BL43 (Cao Hoang) & BL42 (Phách Hộ). CHÂM XIÊN NÔNG 0.3–0.5 thốn song song mặt xương sườn, tránh châm sâu gây tràn khí màng phổi!",
+    "free_trial": false
+  },
+  {
+    "id": "tp_pectoralis_maj",
+    "region": "shoulder_arm",
+    "muscle": "pectoralis-major",
+    "muscle_vi": "Cơ ngực lớn",
+    "muscle_lat": "Musculus pectoralis major",
+    "name_vi": "TrP Cơ ngực lớn (Ốc Ế – Thiên Khê)",
+    "anchor_point": "ST15",
+    "referred_points": [
+      "CV17",
+      "HT3",
+      "HT7"
+    ],
+    "sinew_id": "st_sinew",
+    "sinew_name": "Túc Dương Minh Kinh Cân",
+    "pain_pattern": "Đau ngực trước lan xuống mặt trong cánh tay đến ngón 4–5 (dễ nhầm đau thắt ngực do tim — cần loại trừ tim mạch trước!).",
+    "causes": "Gù vai khom ngực, tập đẩy ngực quá tải, lo âu co thắt ngực.",
+    "clinical_tip": "Đối chiếu ST15–ST16. Kẹp bó cơ ngực lớn bằng tay rồi châm xiên nông 0.5 thốn song song thành ngực.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_pectoralis_min",
+    "region": "shoulder_arm",
+    "muscle": "pectoralis-minor",
+    "muscle_vi": "Cơ ngực bé",
+    "muscle_lat": "Musculus pectoralis minor",
+    "name_vi": "TrP Cơ ngực bé (Trung Phủ — Lỗ thoát ngực)",
+    "anchor_point": "LU1",
+    "referred_points": [
+      "LI15",
+      "PC3",
+      "PC7",
+      "HT7"
+    ],
+    "sinew_id": "lu_sinew",
+    "sinew_name": "Thủ Thái Âm Kinh Cân",
+    "pain_pattern": "Đau mặt trước vai lan xuống mặt trong cánh tay, tê bì bàn tay do chèn ép bó mạch thần kinh cánh tay.",
+    "causes": "Vai rũ tròn ra trước (rounded shoulders), làm việc máy tính lâu.",
+    "clinical_tip": "Trùng LU1 (Trung Phủ) – LU2 (Vân Môn). Châm xiên hướng ra ngoài vai 0.5–0.8 thốn, TUYỆT ĐỐI không hướng vào trong ngực!",
+    "free_trial": false
+  },
+  {
+    "id": "tp_biceps_brachii",
+    "region": "shoulder_arm",
+    "muscle": "biceps-brachii",
+    "muscle_vi": "Cơ nhị đầu cánh tay",
+    "muscle_lat": "Musculus biceps brachii",
+    "name_vi": "TrP Cơ nhị đầu cánh tay (Thiên Phủ – Hiệp Bạch)",
+    "anchor_point": "LU3",
+    "referred_points": [
+      "LI15",
+      "LU5",
+      "PC3"
+    ],
+    "sinew_id": "lu_sinew",
+    "sinew_name": "Thủ Thái Âm Kinh Cân",
+    "pain_pattern": "Đau mặt trước khớp vai (đầu dài gân nhị đầu) và mặt trước nếp khuỷu khi gập khuỷu nâng vật.",
+    "causes": "Xách nặng gập khuỷu lâu, tập tạ tay quá sức.",
+    "clinical_tip": "Trùng LU3 (Thiên Phủ) – LU4 (Hiệp Bạch). Châm thẳng 0.8–1.0 thốn vào bụng cơ, kết hợp giải cơ đầu dài gân nhị đầu.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_triceps_brachii",
+    "region": "shoulder_arm",
+    "muscle": "triceps-brachii",
+    "muscle_vi": "Cơ tam đầu cánh tay",
+    "muscle_lat": "Musculus triceps brachii",
+    "name_vi": "TrP Cơ tam đầu cánh tay (Tiêu Lạc – Thanh Lãnh Uyên)",
+    "anchor_point": "TE12",
+    "referred_points": [
+      "TE10",
+      "TE14",
+      "SI8",
+      "SI3"
+    ],
+    "sinew_id": "te_sinew",
+    "sinew_name": "Thủ Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau mặt sau vai lan xuống mỏm khuỷu và mặt sau cẳng tay tới ngón 4–5 (hay gặp ở người chống gậy/tập gym).",
+    "causes": "Đẩy tạ, chống tay kéo dài, ngồi ghế tựa tay quá cao.",
+    "clinical_tip": "Trùng TE12 (Tiêu Lạc) – TE11. Châm thẳng 0.8–1.2 thốn vào bụng cơ tam đầu.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_latissimus",
+    "region": "shoulder_arm",
+    "muscle": "latissimus-dorsi",
+    "muscle_vi": "Cơ lưng rộng",
+    "muscle_lat": "Musculus latissimus dorsi",
+    "name_vi": "TrP Cơ lưng rộng (Uyên Dịch – Cực Tuyền sau)",
+    "anchor_point": "GB22",
+    "referred_points": [
+      "BL46",
+      "SI9",
+      "HT3",
+      "HT7"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau buốt dai dẳng dưới góc dưới xương bả vai (vùng BL46) lan dọc mặt trong cánh tay xuống ngón út.",
+    "causes": "Kéo xà, bơi lội, với tay quá đầu kéo vật nặng.",
+    "clinical_tip": "Kẹp nếp nách sau (cơ lưng rộng) để giải cơ hoặc châm xiên nông vào bó cơ kẹp trên tay, tránh đâm sâu vào khoang màng phổi.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_brachioradialis",
+    "region": "forearm_hand",
+    "muscle": "brachioradialis",
+    "muscle_vi": "Cơ cánh tay quay",
+    "muscle_lat": "Musculus brachioradialis",
+    "name_vi": "TrP Cơ cánh tay quay (Thủ Tam Lý)",
+    "anchor_point": "LI10",
+    "referred_points": [
+      "LI11",
+      "LI5",
+      "LI4"
+    ],
+    "sinew_id": "li_sinew",
+    "sinew_name": "Thủ Dương Minh Kinh Cân",
+    "pain_pattern": "Đau mặt ngoài khuỷu tay (Tennis Elbow) lan dọc bờ quay cẳng tay tới khe ngón cái – trỏ.",
+    "causes": "Vặn tua-vít, chơi tennis/cầu lông/pickleball, bế trẻ lâu.",
+    "clinical_tip": "Trùng LI10 (Thủ Tam Lý). Châm thẳng 0.8–1.2 thốn đắc khí lan xuống cổ tay rất rõ.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_ecrl",
+    "region": "forearm_hand",
+    "muscle": "extensor-carpi-radialis-longus",
+    "muscle_vi": "Cơ duỗi cổ tay quay dài",
+    "muscle_lat": "Musculus extensor carpi radialis longus",
+    "name_vi": "TrP Cơ duỗi cổ tay quay dài (Khúc Trì)",
+    "anchor_point": "LI11",
+    "referred_points": [
+      "LI10",
+      "LI5",
+      "LI4"
+    ],
+    "sinew_id": "li_sinew",
+    "sinew_name": "Thủ Dương Minh Kinh Cân",
+    "pain_pattern": "Đau nhói lồi cầu ngoài xương cánh tay khi bắt tay, nâng ấm trà hoặc duỗi cổ tay.",
+    "causes": "Đánh máy nhiều, cầm chuột máy tính, đánh vợt sai kỹ thuật.",
+    "clinical_tip": "Trùng LI11 (Khúc Trì) & LI12. Phối LI11 + LI10 + A thị điểm lồi cầu ngoài.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_ext_digitorum",
+    "region": "forearm_hand",
+    "muscle": "extensor-digitorum",
+    "muscle_vi": "Cơ duỗi các ngón tay",
+    "muscle_lat": "Musculus extensor digitorum",
+    "name_vi": "TrP Cơ duỗi các ngón tay (Tứ Độc – Ngoại Quan)",
+    "anchor_point": "TE9",
+    "referred_points": [
+      "TE5",
+      "TE4",
+      "TE3"
+    ],
+    "sinew_id": "te_sinew",
+    "sinew_name": "Thủ Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau mặt sau cẳng tay lan xuống mu bàn tay và ngón giữa/áp út, yếu lực duỗi ngón.",
+    "causes": "Gõ bàn phím, chơi nhạc cụ, vắt khăn/giặt tay nhiều.",
+    "clinical_tip": "Trùng TE9 (Tứ Độc) – TE5 (Ngoại Quan). Châm thẳng 0.6–1.0 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_supinator",
+    "region": "forearm_hand",
+    "muscle": "supinator",
+    "muscle_vi": "Cơ ngửa",
+    "muscle_lat": "Musculus supinator",
+    "name_vi": "TrP Cơ ngửa (Thủ Ngũ Lý – Lồi cầu ngoài)",
+    "anchor_point": "LI10",
+    "referred_points": [
+      "LI11",
+      "LI4"
+    ],
+    "sinew_id": "li_sinew",
+    "sinew_name": "Thủ Dương Minh Kinh Cân",
+    "pain_pattern": "Đau mặt ngoài khuỷu tay cả khi nghỉ ngơi, đau lan vào kẽ ngón cái – trỏ (chèn nhánh sâu TK quay).",
+    "causes": "Động tác xoay ngửa cẳng tay lặp đi lặp lại (vặn mở nắp, tennis).",
+    "clinical_tip": "Sát dưới LI11–LI10 lớp sâu. Châm vừa độ sâu 0.8–1.0 thốn, tránh kích thích thô bạo dây thần kinh quay.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_fcu",
+    "region": "forearm_hand",
+    "muscle": "flexor-carpi-ulnaris",
+    "muscle_vi": "Cơ gấp cổ tay trụ",
+    "muscle_lat": "Musculus flexor carpi ulnaris",
+    "name_vi": "TrP Cơ gấp cổ tay trụ (Thiếu Hải — Golfer's Elbow)",
+    "anchor_point": "HT3",
+    "referred_points": [
+      "HT7",
+      "HT5",
+      "SI5"
+    ],
+    "sinew_id": "ht_sinew",
+    "sinew_name": "Thủ Thiếu Âm Kinh Cân",
+    "pain_pattern": "Đau mặt trong khuỷu tay (Golfer's Elbow) lan dọc bờ trụ xuống xương đậu cổ tay.",
+    "causes": "Cầm nắm chặt kéo dài, đánh golf, vung búa, xách đồ nặng.",
+    "clinical_tip": "Trùng HT3 (Thiếu Hải) & HT4–HT7. Châm thẳng 0.5–0.8 thốn, tránh rãnh thần kinh trụ.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_fds",
+    "region": "forearm_hand",
+    "muscle": "flexor-digitorum-superficialis",
+    "muscle_vi": "Cơ gấp các ngón tay nông",
+    "muscle_lat": "Musculus flexor digitorum superficialis",
+    "name_vi": "TrP Cơ gấp nông các ngón (Khích Môn – Nội Quan)",
+    "anchor_point": "PC4",
+    "referred_points": [
+      "PC6",
+      "PC7",
+      "PC8"
+    ],
+    "sinew_id": "pc_sinew",
+    "sinew_name": "Thủ Quyết Âm Kinh Cân",
+    "pain_pattern": "Đau mặt trước cẳng tay lan vào lòng bàn tay và ngón giữa – áp út (giả hội chứng ống cổ tay).",
+    "causes": "Cầm kéo, kìm, lái xe máy đường dài, gõ điện thoại nhiều.",
+    "clinical_tip": "Trùng PC4 (Khích Môn) & PC6 (Nội Quan). Châm 0.5–0.8 thốn, nhẹ tay tránh dây thần kinh giữa.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_adductor_pollicis",
+    "region": "forearm_hand",
+    "muscle": "adductor-pollicis",
+    "muscle_vi": "Cơ khép ngón cái tay",
+    "muscle_lat": "Musculus adductor pollicis",
+    "name_vi": "TrP Cơ khép ngón cái (Hợp Cốc)",
+    "anchor_point": "LI4",
+    "referred_points": [
+      "LU10",
+      "LI5"
+    ],
+    "sinew_id": "li_sinew",
+    "sinew_name": "Thủ Dương Minh Kinh Cân",
+    "pain_pattern": "Đau nhức vùng kẽ ngón cái – trỏ và khớp bàn ngón cái khi cầm bút, bóp kẹp vật nhỏ.",
+    "causes": "Viết nhiều, cắt kéo, dùng điện thoại bằng ngón cái liên tục.",
+    "clinical_tip": "Trùng LI4 (Hợp Cốc)! Châm thẳng 0.5–1.0 thốn hướng về lòng bàn tay (cấm châm cho phụ nữ có thai!).",
+    "free_trial": false
+  },
+  {
+    "id": "tp_abductor_pollicis",
+    "region": "forearm_hand",
+    "muscle": "abductor-pollicis-brevis",
+    "muscle_vi": "Cơ giạng ngón cái ngắn",
+    "muscle_lat": "Musculus abductor pollicis brevis",
+    "name_vi": "TrP Cơ giạng ngón cái ngắn (Ngư Tế)",
+    "anchor_point": "LU10",
+    "referred_points": [
+      "LU9",
+      "LU11"
+    ],
+    "sinew_id": "lu_sinew",
+    "sinew_name": "Thủ Thái Âm Kinh Cân",
+    "pain_pattern": "Đau buốt ô mô cái lan ra mặt ngoài ngón cái, cứng khớp ngón cái buổi sáng.",
+    "causes": "Lướt điện thoại bằng ngón cái, may vá, bóp huyệt nhiều.",
+    "clinical_tip": "Trùng LU10 (Ngư Tế). Châm 0.5–0.8 thốn vào bụng cơ ô mô cái.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_quadratus_lumb",
+    "region": "back_abdomen",
+    "muscle": "quadratus-lumborum",
+    "muscle_vi": "Cơ vuông thắt lưng",
+    "muscle_lat": "Musculus quadratus lumborum",
+    "name_vi": "TrP Cơ vuông thắt lưng (Chí Thất — Sát Thủ Đau Lưng)",
+    "anchor_point": "BL52",
+    "referred_points": [
+      "GB29",
+      "GB30",
+      "BL54",
+      "SP12"
+    ],
+    "sinew_id": "ki_sinew",
+    "sinew_name": "Túc Thiếu Âm Kinh Cân",
+    "pain_pattern": "Đau thắt lưng dữ dội một bên lan xuống khớp cùng chậu, mông ngoài và mấu chuyển lớn; đau tăng khi ho, hắt hơi, trở mình trên giường hoặc đứng lên.",
+    "causes": "Cúi xoay người bê vật nặng, lệch chiều dài chân, ngồi lệch hông lâu.",
+    "clinical_tip": "Trùng BL52 (Chí Thất) & BL23. Châm thẳng/hơi xiên vào bụng cơ 1.2–1.8 thốn (tùy độ dày mô mỡ), tránh đâm quá sâu vào thận!",
+    "free_trial": false
+  },
+  {
+    "id": "tp_iliocostalis_thor",
+    "region": "back_abdomen",
+    "muscle": "iliocostalis",
+    "muscle_vi": "Cơ chậu sườn (Cơ dựng sống - cột ngoài)",
+    "muscle_lat": "Musculus iliocostalis",
+    "name_vi": "TrP Cơ chậu sườn ngực (Cách Du – Can Du)",
+    "anchor_point": "BL17",
+    "referred_points": [
+      "BL46",
+      "GB24",
+      "LR14"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau dọc lưng giữa lan vòng ra mạng sườn trước ngực (hay nhầm đau thần kinh liên sườn/đau dạ dày).",
+    "causes": "Ngồi làm việc khom lưng, vặn mình đột ngột.",
+    "clinical_tip": "Trùng BL17 (Cách Du) – BL46. CHÂM XIÊN NÔNG 0.5 thốn hướng vào cột sống, tuyệt đối không châm thẳng sâu vào phổi!",
+    "free_trial": false
+  },
+  {
+    "id": "tp_longissimus_lumb",
+    "region": "back_abdomen",
+    "muscle": "longissimus",
+    "muscle_vi": "Cơ cực dài (Cơ dựng sống - cột giữa)",
+    "muscle_lat": "Musculus longissimus",
+    "name_vi": "TrP Cơ dài thắt lưng (Thận Du – Đại Trường Du)",
+    "anchor_point": "BL23",
+    "referred_points": [
+      "BL25",
+      "BL54",
+      "BL36"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau thắt lưng âm ỉ lan xuống mông dưới, cứng lưng sáng sớm khó cúi buộc dây giày.",
+    "causes": "Ngồi lâu không tựa lưng, đứng lâu, bê vác nặng sai tư thế.",
+    "clinical_tip": "Trùng BL23 (Thận Du) & BL25 (Đại Trường Du). Châm thẳng 1.0–1.5 thốn, kết hợp điện châm & cứu ấm.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_multifidus",
+    "region": "back_abdomen",
+    "muscle": "rotatores",
+    "muscle_vi": "Các cơ xoay cột sống",
+    "muscle_lat": "Musculi rotatores",
+    "name_vi": "TrP Cơ nhiều chân – Xoay cột sống (Giáp Tích)",
+    "anchor_point": "BL25",
+    "referred_points": [
+      "GV3",
+      "BL32",
+      "BL54"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau nhói sâu sát gai sống thắt lưng lan xuống vùng xương cùng và mặt sau đùi (giả thoát vị đĩa đệm).",
+    "causes": "Thoái hóa cột sống, chấn thương lưng, mất vững đốt sống.",
+    "clinical_tip": "Tương ứng hệ Hoa Đà Giáp Tích (cách Đốc mạch 0.5 thốn). Châm xiên nhẹ hướng vào thân đốt sống 1.0–1.2 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_psoas_major",
+    "region": "back_abdomen",
+    "muscle": "psoas-major",
+    "muscle_vi": "Cơ thắt lưng lớn",
+    "muscle_lat": "Musculus psoas major",
+    "name_vi": "TrP Cơ thắt lưng lớn (Thắt lưng chậu)",
+    "anchor_point": "ST27",
+    "referred_points": [
+      "BL23",
+      "BL25",
+      "ST31",
+      "SP12"
+    ],
+    "sinew_id": "sp_sinew",
+    "sinew_name": "Túc Thái Âm Kinh Cân",
+    "pain_pattern": "Đau dọc cột sống thắt lưng một bên kèm đau mặt trước đùi/bẹn; bệnh nhân phải hơi khom lưng mới đỡ đau khi đứng dậy.",
+    "causes": "Ngồi lâu >8h/ngày (cơ thắt lưng chậu bị rút ngắn), ngủ co quắp tư thế bào thai.",
+    "clinical_tip": "Đối chiếu phía trước ST27/SP12 và phía sau BL23/BL52. Ưu tiên giãn cơ thắt lưng chậu & châm từ phía lưng (BL23/BL52) an toàn hơn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_iliacus",
+    "region": "back_abdomen",
+    "muscle": "iliacus",
+    "muscle_vi": "Cơ chậu",
+    "muscle_lat": "Musculus iliacus",
+    "name_vi": "TrP Cơ chậu (Phủ Xá – Xung Môn)",
+    "anchor_point": "SP12",
+    "referred_points": [
+      "ST31",
+      "BL25",
+      "BL32"
+    ],
+    "sinew_id": "sp_sinew",
+    "sinew_name": "Túc Thái Âm Kinh Cân",
+    "pain_pattern": "Đau sâu hố chậu trước lan xuống mặt trước đùi trên và khớp cùng chậu.",
+    "causes": "Ngồi lâu, chạy bộ tăng tốc đột ngột, gập hông lặp lại.",
+    "clinical_tip": "Đối chiếu SP12 (Xung Môn) – ST30. Chú ý động mạch đùi ở vùng bẹn — ưu tiên day ấn giãn cơ nhẹ nhàng.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_serratus_ant",
+    "region": "back_abdomen",
+    "muscle": "serratus-anterior",
+    "muscle_vi": "Cơ răng trước",
+    "muscle_lat": "Musculus serratus anterior",
+    "name_vi": "TrP Cơ răng trước (Đại Bao — Đau xóc hông)",
+    "anchor_point": "SP21",
+    "referred_points": [
+      "GB22",
+      "BL46",
+      "HT7"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau xóc mạng sườn bên khi hít sâu hoặc chạy bộ ('đau xóc hông'), đau lan ra góc dưới xương bả vai.",
+    "causes": "Chạy bộ thở gấp, ho kéo dài, tập chống đẩy/đẩy tạ quá sức.",
+    "clinical_tip": "Trùng SP21 (Đại Bao — Đại Lạc của Tỳ). CHÂM NGANG DƯỚI DA 0.3–0.5 thốn dọc theo xương sườn, tránh tràn khí màng phổi!",
+    "free_trial": false
+  },
+  {
+    "id": "tp_rectus_abdom",
+    "region": "back_abdomen",
+    "muscle": "rectus-abdominis",
+    "muscle_vi": "Cơ thẳng bụng (Cơ 6 múi)",
+    "muscle_lat": "Musculus rectus abdominis",
+    "name_vi": "TrP Cơ thẳng bụng (Thiên Khu – Trung Quản)",
+    "anchor_point": "ST25",
+    "referred_points": [
+      "CV12",
+      "BL20",
+      "BL23"
+    ],
+    "sinew_id": "st_sinew",
+    "sinew_name": "Túc Dương Minh Kinh Cân",
+    "pain_pattern": "Đau quặn bụng, đầy hơi, đau xuyên ra ngang lưng giữa hoặc thắt lưng dưới (hay nhầm đau dạ dày/đại tràng/đau bụng kinh).",
+    "causes": "Gập bụng quá sức, lạnh bụng, sẹo mổ bụng cũ, căng thẳng.",
+    "clinical_tip": "Trùng ST25 (Thiên Khu) & CV12 (Trung Quản). Châm thẳng 0.8–1.2 thốn vừa qua lớp cơ thẳng bụng, tránh quá sâu vào phúc mạc.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_ext_oblique",
+    "region": "back_abdomen",
+    "muscle": "external-oblique",
+    "muscle_vi": "Cơ chéo bụng ngoài",
+    "muscle_lat": "Musculus obliquus externus abdominis",
+    "name_vi": "TrP Cơ chéo bụng ngoài (Đới Mạch – Chương Môn)",
+    "anchor_point": "GB26",
+    "referred_points": [
+      "LR13",
+      "GB27",
+      "ST29"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau tức hạ sườn lan xuống hố chậu, bẹn và vùng bàng quang; đôi khi gây ợ nóng giả.",
+    "causes": "Xoay vặn thân mình đột ngột, ngồi vẹo người.",
+    "clinical_tip": "Trùng GB26 (Đới Mạch) & LR13 (Chương Môn). Châm xiên 0.5–0.8 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_serratus_post_inf",
+    "region": "back_abdomen",
+    "muscle": "serratus-posterior-inferior",
+    "muscle_vi": "Cơ răng sau dưới",
+    "muscle_lat": "Musculus serratus posterior inferior",
+    "name_vi": "TrP Cơ răng sau dưới (Vị Du – Tỳ Du)",
+    "anchor_point": "BL20",
+    "referred_points": [
+      "BL21",
+      "BL49",
+      "BL50"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau âm ỉ dai dẳng vùng bản lề ngực – thắt lưng (T11–L2) dù đã chữa hết đau lưng dưới.",
+    "causes": "Xoay người nâng vật nặng, lạnh lưng.",
+    "clinical_tip": "Trùng BL20 (Tỳ Du) – BL21 (Vị Du). Châm xiên 0.5–0.8 thốn hướng cột sống.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_piriformis",
+    "region": "hip_thigh",
+    "muscle": "piriformis",
+    "muscle_vi": "Cơ hình lê",
+    "muscle_lat": "Musculus piriformis",
+    "name_vi": "TrP Cơ hình lê (Hoàn Khiêu — Giả Đau TK Tọa)",
+    "anchor_point": "GB30",
+    "referred_points": [
+      "BL54",
+      "BL36",
+      "BL37",
+      "BL40"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Hội chứng cơ hình lê: đau buốt sâu giữa mông lan dọc mặt sau đùi xuống bắp chân (chèn ép trực tiếp dây thần kinh tọa!), đau tăng khi ngồi lâu hoặc bắt chéo chân.",
+    "causes": "Ngồi ví dày túi quần sau, lái xe lâu, chạy bộ, chấn thương mông.",
+    "clinical_tip": "Trùng chính xác GB30 (Hoàn Khiêu)! Châm sâu 2.0–3.0 thốn (kim dài) đến khi đắc khí tê giật nhẹ lan xuống chân, kết hợp giãn cơ hình lê.",
+    "free_trial": true
+  },
+  {
+    "id": "tp_gluteus_med",
+    "region": "hip_thigh",
+    "muscle": "gluteus-medius",
+    "muscle_vi": "Cơ mông nhỡ",
+    "muscle_lat": "Musculus gluteus medius",
+    "name_vi": "TrP Cơ mông nhỡ (Bào Hoang – Cự Liêu)",
+    "anchor_point": "BL53",
+    "referred_points": [
+      "BL25",
+      "GB30",
+      "GB31"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau dọc mào chậu, khớp cùng chậu, mông sau và mặt sau ngoài đùi; đau tăng khi đi bộ hoặc nằm nghiêng bên đau.",
+    "causes": "Đứng dồn trọng lượng một chân, đi giày gót cao, chạy bộ đường dốc.",
+    "clinical_tip": "Trùng BL53 (Bào Hoang) & GB29 (Cự Liêu). Châm thẳng 1.5–2.0 thốn rất an toàn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_gluteus_min",
+    "region": "hip_thigh",
+    "muscle": "gluteus-minimus",
+    "muscle_vi": "Cơ mông bé",
+    "muscle_lat": "Musculus gluteus minimus",
+    "name_vi": "TrP Cơ mông bé (Cự Liêu — Giả TK Tọa L5/S1)",
+    "anchor_point": "GB29",
+    "referred_points": [
+      "GB30",
+      "GB31",
+      "GB34",
+      "GB39"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau lan từ mông ngoài dọc suốt mặt ngoài đùi, cẳng chân tận xuống mắt cá ngoài (rất dễ nhầm thoát vị đĩa đệm L5!).",
+    "causes": "Đi bộ đường dài, ngồi bắt chéo chân, đau khớp háng.",
+    "clinical_tip": "Trùng GB29 (Cự Liêu) & vùng trên mấu chuyển lớn. Châm sâu 1.5–2.0 thốn vào bụng cơ mông bé.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_gluteus_max",
+    "region": "hip_thigh",
+    "muscle": "gluteus-maximus",
+    "muscle_vi": "Cơ mông lớn",
+    "muscle_lat": "Musculus gluteus maximus",
+    "name_vi": "TrP Cơ mông lớn (Trật Biên – Thừa Phù)",
+    "anchor_point": "BL54",
+    "referred_points": [
+      "BL35",
+      "BL36",
+      "GV2"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau buốt vùng xương cụt, nếp lằn mông khi ngồi ghế cứng hoặc đứng lên từ tư thế ngồi xổm.",
+    "causes": "Ngồi lâu một chỗ, té ngã đập mông, leo cầu thang nhiều.",
+    "clinical_tip": "Trùng BL54 (Trật Biên). Châm thẳng 1.5–2.5 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_tfl",
+    "region": "hip_thigh",
+    "muscle": "tensor-fasciae-latae",
+    "muscle_vi": "Cơ căng mạc đùi",
+    "muscle_lat": "Musculus tensor fasciae latae",
+    "name_vi": "TrP Cơ căng mạc đùi (Phong Thị – Hội chứng dải chậu chày)",
+    "anchor_point": "GB31",
+    "referred_points": [
+      "GB29",
+      "GB33",
+      "GB34"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau quanh mấu chuyển lớn lan dọc mặt ngoài đùi xuống mặt ngoài khớp gối (Runner's Knee); khó nằm nghiêng bên đau.",
+    "causes": "Chạy bộ, đạp xe, ngồi gập hông lâu.",
+    "clinical_tip": "Trùng GB31 (Phong Thị) & GB29. Châm thẳng 1.0–1.5 thốn + lăn foam roller dọc dải chậu chày.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_rectus_femoris",
+    "region": "hip_thigh",
+    "muscle": "rectus-femoris",
+    "muscle_vi": "Cơ thẳng đùi (Thuộc cơ tứ đầu đùi)",
+    "muscle_lat": "Musculus rectus femoris",
+    "name_vi": "TrP Cơ thẳng đùi (Phục Thố – Bễ Quan)",
+    "anchor_point": "ST32",
+    "referred_points": [
+      "ST34",
+      "ST35",
+      "ST36"
+    ],
+    "sinew_id": "st_sinew",
+    "sinew_name": "Túc Dương Minh Kinh Cân",
+    "pain_pattern": "Đau mặt trước khớp gối (quanh xương bánh chè) khi xuống cầu thang hoặc đau nhức gối ban đêm.",
+    "causes": "Ngồi xổm, leo cầu thang nhiều, đá bóng, chạy nước rút.",
+    "clinical_tip": "Trùng ST32 (Phục Thố) & ST31. Châm thẳng 1.2–1.8 thốn vào bụng cơ thẳng đùi.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_vastus_med",
+    "region": "hip_thigh",
+    "muscle": "vastus-medialis",
+    "muscle_vi": "Cơ rộng trong (Thuộc cơ tứ đầu đùi)",
+    "muscle_lat": "Musculus vastus medialis",
+    "name_vi": "TrP Cơ rộng trong (Huyết Hải — Sụp gối)",
+    "anchor_point": "SP10",
+    "referred_points": [
+      "SP9",
+      "ST35",
+      "LR8"
+    ],
+    "sinew_id": "sp_sinew",
+    "sinew_name": "Túc Thái Âm Kinh Cân",
+    "pain_pattern": "Đau mặt trước trong khớp gối, cảm giác khớp gối đột ngột khuỵu/yếu mất lực khi đang đi bộ ('buckling knee').",
+    "causes": "Thoái hóa khớp gối, đi bộ nhiều, chạy bộ.",
+    "clinical_tip": "Trùng SP10 (Huyết Hải). Châm thẳng 1.0–1.5 thốn rất an toàn và phục hồi lực cơ tứ đầu nhanh.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_vastus_lat",
+    "region": "hip_thigh",
+    "muscle": "vastus-lateralis",
+    "muscle_vi": "Cơ rộng ngoài (Thuộc cơ tứ đầu đùi)",
+    "muscle_lat": "Musculus vastus lateralis",
+    "name_vi": "TrP Cơ rộng ngoài (Lương Khâu)",
+    "anchor_point": "ST34",
+    "referred_points": [
+      "GB33",
+      "ST35",
+      "GB31"
+    ],
+    "sinew_id": "st_sinew",
+    "sinew_name": "Túc Dương Minh Kinh Cân",
+    "pain_pattern": "Đau dọc mặt ngoài đùi đến bờ ngoài xương bánh chè, căng cứng khi gập gối hoặc nằm nghiêng.",
+    "causes": "Đạp xe, ngồi xổm, đi bộ đường dài.",
+    "clinical_tip": "Trùng ST34 (Lương Khâu — Khích huyệt Kinh Vị). Châm thẳng 1.0–1.5 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_biceps_femoris",
+    "region": "hip_thigh",
+    "muscle": "biceps-femoris",
+    "muscle_vi": "Cơ nhị đầu đùi",
+    "muscle_lat": "Musculus biceps femoris",
+    "name_vi": "TrP Cơ nhị đầu đùi (Ân Môn – Ủy Dương)",
+    "anchor_point": "BL37",
+    "referred_points": [
+      "BL39",
+      "BL40",
+      "BL36"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Đau mặt sau đùi lan xuống phía sau ngoài khoeo chân và bắp chân trên; đau tăng khi ngồi ghế có cạnh cứng ép đùi.",
+    "causes": "Ngồi ghế quá cao ép mặt sau đùi, chạy bộ, rách nhẹ gân kheo.",
+    "clinical_tip": "Trùng BL37 (Ân Môn) & BL39 (Ủy Dương). Châm thẳng 1.2–2.0 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_adductor_long",
+    "region": "hip_thigh",
+    "muscle": "adductor-longus",
+    "muscle_vi": "Cơ khép dài",
+    "muscle_lat": "Musculus adductor longus",
+    "name_vi": "TrP Cơ khép dài đùi (Âm Bao – Ngũ Lý)",
+    "anchor_point": "LR9",
+    "referred_points": [
+      "LR12",
+      "SP10",
+      "SP9"
+    ],
+    "sinew_id": "lr_sinew",
+    "sinew_name": "Túc Quyết Âm Kinh Cân",
+    "pain_pattern": "Đau sâu vùng bẹn lan xuống mặt trước trong đùi và mặt trong gối khi dạng chân hoặc xoay háng.",
+    "causes": "Đá bóng, trượt ngã dạng chân đột ngột, ngồi kẹp đùi.",
+    "clinical_tip": "Trùng LR9 (Âm Bao) – SP11. Châm thẳng 1.0–1.5 thốn, tránh động mạch đùi ở phần trên gần bẹn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_gastroc",
+    "region": "leg_foot",
+    "muscle": "gastrocnemius",
+    "muscle_vi": "Cơ sinh đôi cẳng chân (Bụng bắp chân)",
+    "muscle_lat": "Musculus gastrocnemius",
+    "name_vi": "TrP Cơ bụng chân (Thừa Sơn — Chuột rút bắp chân)",
+    "anchor_point": "BL57",
+    "referred_points": [
+      "BL40",
+      "BL58",
+      "BL60",
+      "KI1"
+    ],
+    "sinew_id": "bl_sinew",
+    "sinew_name": "Túc Thái Dương Kinh Cân",
+    "pain_pattern": "Chuột rút bắp chân về đêm, đau mặt sau gối lan xuống bắp chân và vòm gan bàn chân.",
+    "causes": "Đi giày cao gót, đứng lâu, lạnh chân, chạy bộ/leo dốc.",
+    "clinical_tip": "Trùng BL57 (Thừa Sơn) & BL56 (Thừa Cân). Châm thẳng 1.0–1.5 thốn + cứu ấm giải co rút rất nhanh.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_soleus",
+    "region": "leg_foot",
+    "muscle": "soleus",
+    "muscle_vi": "Cơ dép",
+    "muscle_lat": "Musculus soleus",
+    "name_vi": "TrP Cơ dép (Phi Dương — Đau gót chân giả gai gót)",
+    "anchor_point": "BL58",
+    "referred_points": [
+      "BL60",
+      "BL61",
+      "KI3",
+      "KI1"
+    ],
+    "sinew_id": "ki_sinew",
+    "sinew_name": "Túc Thiếu Âm Kinh Cân",
+    "pain_pattern": "Đau buốt gót chân và gân Achilles (rất hay nhầm gai xương gót!), đau tăng khi bước chân đầu tiên xuống giường buổi sáng.",
+    "causes": "Đứng lâu, đi giày đế cứng phẳng, chạy bộ quá sức.",
+    "clinical_tip": "Đối chiếu BL58 (Phi Dương) – KI9 (Trúc Tân). Châm thẳng 1.0–1.5 thốn xuyên qua cơ dép.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_tibialis_ant",
+    "region": "leg_foot",
+    "muscle": "tibialis-anterior",
+    "muscle_vi": "Cơ chày trước",
+    "muscle_lat": "Musculus tibialis anterior",
+    "name_vi": "TrP Cơ chày trước (Túc Tam Lý – Thượng Cự Hư)",
+    "anchor_point": "ST36",
+    "referred_points": [
+      "ST41",
+      "LR3",
+      "ST44"
+    ],
+    "sinew_id": "st_sinew",
+    "sinew_name": "Túc Dương Minh Kinh Cân",
+    "pain_pattern": "Đau mặt trước cổ chân lan xuống mu ngón chân cái, cảm giác vấp ngón chân khi đi bộ (yếu gấp mu bàn chân).",
+    "causes": "Đi bộ đường gồ ghề, đạp chân ga/phanh xe lâu, chạy bộ.",
+    "clinical_tip": "Trùng ST36 (Túc Tam Lý) & ST37. Châm thẳng 1.0–1.5 thốn rất an toàn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_fibularis_long",
+    "region": "leg_foot",
+    "muscle": "fibularis-longus",
+    "muscle_vi": "Cơ mác dài",
+    "muscle_lat": "Musculus fibularis longus",
+    "name_vi": "TrP Cơ mác dài (Dương Lăng Tuyền – Huyền Chung)",
+    "anchor_point": "GB34",
+    "referred_points": [
+      "GB39",
+      "GB40",
+      "BL60"
+    ],
+    "sinew_id": "gb_sinew",
+    "sinew_name": "Túc Thiếu Dương Kinh Cân",
+    "pain_pattern": "Đau quanh mắt cá ngoài và mặt ngoài bàn chân, dễ bị lật cổ chân tái phát (mắt cá yếu).",
+    "causes": "Tiền sử bong gân cổ chân, đi giày cao gót, ngồi bắt chéo chân ép đầu xương mác.",
+    "clinical_tip": "Trùng GB34 (Dương Lăng Tuyền) & GB39 (Huyền Chung). Châm 0.8–1.2 thốn, tránh đâm sát cổ xương mác (dây TK mác chung!).",
+    "free_trial": false
+  },
+  {
+    "id": "tp_popliteus",
+    "region": "leg_foot",
+    "muscle": "popliteus",
+    "muscle_vi": "Cơ khoeo",
+    "muscle_lat": "Musculus popliteus",
+    "name_vi": "TrP Cơ khoeo (Ủy Trung)",
+    "anchor_point": "BL40",
+    "referred_points": [
+      "BL39",
+      "KI10",
+      "BL55"
+    ],
+    "sinew_id": "ki_sinew",
+    "sinew_name": "Túc Thiếu Âm Kinh Cân",
+    "pain_pattern": "Đau sâu phía sau khớp gối khi ngồi xổm, xuống cầu thang hoặc duỗi thẳng hết gối.",
+    "causes": "Chạy xuống dốc, chấn thương xoay gối, thoái hóa khớp gối.",
+    "clinical_tip": "Vùng BL40 (Ủy Trung). CHÂM THẬN TRỌNG (nông 0.5–0.8 thốn hoặc day giải cơ) vì ngay dưới là bó mạch thần kinh khoeo!",
+    "free_trial": false
+  },
+  {
+    "id": "tp_tibialis_post",
+    "region": "leg_foot",
+    "muscle": "tibialis-posterior",
+    "muscle_vi": "Cơ chày sau",
+    "muscle_lat": "Musculus tibialis posterior",
+    "name_vi": "TrP Cơ chày sau (Tam Âm Giao – Lậu Cốc)",
+    "anchor_point": "SP6",
+    "referred_points": [
+      "KI1",
+      "KI3",
+      "BL60"
+    ],
+    "sinew_id": "sp_sinew",
+    "sinew_name": "Túc Thái Âm Kinh Cân",
+    "pain_pattern": "Đau sâu giữa bắp chân lan xuống gân gót, gót chân và toàn bộ gan bàn chân khi chạy/đi bộ.",
+    "causes": "Bàn chân bẹt, chạy trên nền cứng, giày mất độ nâng vòm chân.",
+    "clinical_tip": "Trùng SP6 (Tam Âm Giao) & SP7 (Lậu Cốc). Châm thẳng 1.0–1.2 thốn sát bờ sau xương chày (cấm phụ nữ có thai!).",
+    "free_trial": false
+  },
+  {
+    "id": "tp_abd_hallucis",
+    "region": "leg_foot",
+    "muscle": "abductor-hallucis",
+    "muscle_vi": "Cơ giạng ngón chân cái",
+    "muscle_lat": "Musculus abductor hallucis",
+    "name_vi": "TrP Cơ giạng ngón cái (Thái Bạch – Công Tôn)",
+    "anchor_point": "SP4",
+    "referred_points": [
+      "SP3",
+      "KI3",
+      "SP5"
+    ],
+    "sinew_id": "sp_sinew",
+    "sinew_name": "Túc Thái Âm Kinh Cân",
+    "pain_pattern": "Đau mặt trong gót chân và vòm gan bàn chân trong khi đứng lâu.",
+    "causes": "Bàn chân bẹt, đi giày chật mũi nhọn, đứng bán hàng lâu.",
+    "clinical_tip": "Trùng SP4 (Công Tôn) & SP3 (Thái Bạch). Châm thẳng 0.5–0.8 thốn.",
+    "free_trial": false
+  },
+  {
+    "id": "tp_flex_dig_brev",
+    "region": "leg_foot",
+    "muscle": "flexor-digitorum-brevis",
+    "muscle_vi": "Cơ gấp các ngón chân ngắn",
+    "muscle_lat": "Musculus flexor digitorum brevis",
+    "name_vi": "TrP Cơ gấp các ngón chân ngắn (Dũng Tuyền)",
+    "anchor_point": "KI1",
+    "referred_points": [
+      "KI2",
+      "BL67",
+      "SP1"
+    ],
+    "sinew_id": "ki_sinew",
+    "sinew_name": "Túc Thiếu Âm Kinh Cân",
+    "pain_pattern": "Đau rát gan bàn chân trước (dưới chỏm xương bàn chân 2–4) như giẫm phải sỏi đá.",
+    "causes": "Đi chân trần trên sàn cứng, giày đế mỏng, đứng lâu.",
+    "clinical_tip": "Trùng KI1 (Dũng Tuyền). Day ấn giải cơ gan bàn chân hoặc châm 0.3–0.5 thốn + ngâm chân nước ấm thảo dược.",
+    "free_trial": false
+  }
+]
