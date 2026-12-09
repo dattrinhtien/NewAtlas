@@ -1,0 +1,824 @@
+[
+  {
+    "id": "bl_sinew",
+    "code": "BL",
+    "name_vi": "Túc Thái Dương Kinh Cân",
+    "name_cn": "足太阳经筋",
+    "group": "foot_yang",
+    "group_label": "Kinh Cân Chân (Dương)",
+    "color": "#38bdf8",
+    "anatomy_train": "Superficial Back Line (Chuỗi cân cơ nông sau)",
+    "subtitle": "Chuỗi cân cơ sau cơ thể: Gót chân → Bắp chân → Đùi sau → Dựng sống → Gáy → Trán",
+    "pathway": "Khởi từ ngón chân út, kết ở mắt cá ngoài, đi chéo lên kết ở khoeo chân; theo bờ dưới bám gân gót lên bắp chân, đùi sau kết ở mông (ụ ngồi), dọc hai bên cột sống lên gáy (một nhánh vào gốc lưỡi), lên xương chẩm qua đỉnh đầu xuống trán, kết ở mũi và vòng quanh ổ mắt.",
+    "pathology": "Căng cứng đau gân gót, chuột rút bắp chân, đau thần kinh tọa, đau thắt lưng – cột sống cứng khó cúi ngửa, đau mỏi cổ gáy, đau đầu vùng chẩm – đỉnh, vai không giơ lên được, sưng cứng nách.",
+    "treatment": "Pháp trị Linh Khu: 'Trị tại phiên châm kiếp thích, dĩ tri vi số, dĩ thống vi du' (Ôn châm / Hỏa châm / Giải cơ tại điểm Cân kết đau nhất). Phối hợp giải cân kết tại BL60, BL40, BL36, BL23/25, BL10.",
+    "muscles": [
+      "calcaneal-tendon",
+      "gastrocnemius",
+      "soleus",
+      "biceps-femoris",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus-maximus",
+      "iliocostalis",
+      "longissimus",
+      "spinalis",
+      "trapezius",
+      "splenius-capitis",
+      "occipitalis",
+      "epicranial-aponeurosis",
+      "frontalis",
+      "orbicularis-oculi"
+    ],
+    "knots": [
+      {
+        "code": "BL60",
+        "label": "Cân kết Mắt cá ngoài – Gân gót",
+        "note": "Căng cứng gân Achilles, đau gót chân, sưng mắt cá ngoài"
+      },
+      {
+        "code": "BL40",
+        "label": "Cân kết Khoeo chân (Ủy Trung)",
+        "note": "Co rút cơ bụng chân & gân kheo, đau lưng lan xuống kheo"
+      },
+      {
+        "code": "BL36",
+        "label": "Cân kết Ụ ngồi (Thừa Phù)",
+        "note": "Chèn ép thần kinh tọa, căng cứng đầu nguyên ủy gân kheo"
+      },
+      {
+        "code": "BL23",
+        "label": "Cân kết Thắt lưng (Thận Du)",
+        "note": "Co cứng khối cơ dựng sống thắt lưng, đau lưng mạn tính"
+      },
+      {
+        "code": "BL10",
+        "label": "Cân kết Chẩm gáy (Thiên Trụ)",
+        "note": "Căng cứng cơ thang trên & gối đầu, đau đầu chẩm, cứng gáy"
+      }
+    ],
+    "key_points": [
+      "BL60",
+      "BL57",
+      "BL40",
+      "BL36",
+      "BL23",
+      "BL10",
+      "BL2"
+    ],
+    "camera": {
+      "target": [
+        0,
+        0.92,
+        0
+      ],
+      "pos": [
+        0,
+        1.05,
+        -2.65
+      ]
+    }
+  },
+  {
+    "id": "gb_sinew",
+    "code": "GB",
+    "name_vi": "Túc Thiếu Dương Kinh Cân",
+    "name_cn": "足少阳经筋",
+    "group": "foot_yang",
+    "group_label": "Kinh Cân Chân (Dương)",
+    "color": "#34d399",
+    "anatomy_train": "Lateral Line (Chuỗi cân cơ mặt bên)",
+    "subtitle": "Chuỗi cân cơ mặt ngoài: Mác → Dải chậu chày → Mông nhỡ → Chéo bụng → Ức đòn chũm → Thái dương",
+    "pathway": "Khởi từ ngón chân thứ 4, kết ở mắt cá ngoài, đi lên theo bờ ngoài cẳng chân (cơ mác) kết ở bờ ngoài gối; theo mặt ngoài đùi (dải chậu chày) lên mấu chuyển lớn, qua hông sườn (cơ chéo bụng, răng trước), lên hố trên đòn, cổ bên (ức đòn chũm), sau tai lên vùng thái dương và khóe mắt ngoài.",
+    "pathology": "Bong gân mắt cá ngoài, hội chứng dải chậu chày đau mặt ngoài gối, viêm quanh khớp háng (mấu chuyển lớn), đau hông sườn, vẹo cổ cứng cổ bên, đau nửa đầu thái dương (Migraine), ù tai.",
+    "treatment": "Giải tỏa các nút cân kết dọc trục bên (mặt ngoài gối, mông nhỡ, cơ ức đòn chũm & thái dương). Phối huyệt GB34 (Cân Hội — chủ trị mọi bệnh cân cơ), GB30, GB20, GB40.",
+    "muscles": [
+      "fibularis-longus",
+      "fibularis-brevis",
+      "tensor-fasciae-latae",
+      "gluteus-medius",
+      "gluteus-minimus",
+      "external-oblique",
+      "internal-oblique",
+      "serratus-anterior",
+      "sternocleidomastoid",
+      "splenius-capitis",
+      "temporalis"
+    ],
+    "knots": [
+      {
+        "code": "GB40",
+        "label": "Cân kết Mắt cá ngoài (Khâu Khư)",
+        "note": "Đau mặt ngoài cổ chân, yếu gân cơ mác dài/ngắn"
+      },
+      {
+        "code": "GB34",
+        "label": "Cân kết Đầu xương mác (Dương Lăng Tuyền)",
+        "note": "Cân Hội — điểm co thắt mấu chốt trị đau mặt ngoài gối & cẳng chân"
+      },
+      {
+        "code": "GB30",
+        "label": "Cân kết Khớp háng (Hoàn Khiêu)",
+        "note": "Co thắt cơ mông nhỡ/bé & hình lê, đau hông lan đùi ngoài"
+      },
+      {
+        "code": "GB26",
+        "label": "Cân kết Eo hông (Đới Mạch)",
+        "note": "Căng cứng cơ chéo bụng ngoài/trong, đau mạng sườn"
+      },
+      {
+        "code": "GB20",
+        "label": "Cân kết Chẩm bên – Thái dương (Phong Trì)",
+        "note": "Co thắt ức đòn chũm & cơ thái dương, đau nửa đầu, chóng mặt"
+      }
+    ],
+    "key_points": [
+      "GB40",
+      "GB34",
+      "GB31",
+      "GB30",
+      "GB26",
+      "GB20",
+      "GB8"
+    ],
+    "camera": {
+      "target": [
+        0,
+        0.92,
+        0
+      ],
+      "pos": [
+        2.65,
+        1.02,
+        0.35
+      ]
+    }
+  },
+  {
+    "id": "st_sinew",
+    "code": "ST",
+    "name_vi": "Túc Dương Minh Kinh Cân",
+    "name_cn": "足阳明经筋",
+    "group": "foot_yang",
+    "group_label": "Kinh Cân Chân (Dương)",
+    "color": "#facc15",
+    "anatomy_train": "Superficial Front Line (Chuỗi cân cơ nông trước)",
+    "subtitle": "Chuỗi cân cơ mặt trước: Chày trước → Tứ đầu đùi → Thẳng bụng → Ngực lớn → Cơ cắn → Mắt/Miệng",
+    "pathway": "Khởi từ 3 ngón chân giữa, kết ở mu bàn chân (cổ chân trước), lên mặt trước ngoài xương chày kết ở bờ dưới xương bánh chè; dọc cơ tứ đầu đùi lên gai chậu trước trên, qua cơ thẳng bụng, cơ ngực lớn lên hố trên đòn, cổ trước (ức đòn chũm) lên hàm dưới (cơ cắn), vòng quanh miệng và bờ dưới ổ mắt.",
+    "pathology": "Đau mặt trước cẳng chân, đau/thoái hóa khớp gối mặt trước, căng cơ tứ đầu đùi, đau co cứng bụng trước, đau cổ trước, rối loạn khớp thái dương hàm (cứng hàm), liệt mặt méo miệng, sụp mí.",
+    "treatment": "Giải cơ tứ đầu đùi, cơ chày trước, cơ cắn và cơ bám da mặt. Phối huyệt ST36, ST35, ST31, ST12, ST6, ST4.",
+    "muscles": [
+      "extensor-digitorum-longus",
+      "tibialis-anterior",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis",
+      "rectus-abdominis",
+      "pectoralis-major",
+      "sternocleidomastoid",
+      "masseter",
+      "orbicularis-oris",
+      "orbicularis-oculi"
+    ],
+    "knots": [
+      {
+        "code": "ST41",
+        "label": "Cân kết Cổ chân trước (Giải Khê)",
+        "note": "Căng gân cơ chày trước & duỗi ngón, hạn chế gấp mu bàn chân"
+      },
+      {
+        "code": "ST35",
+        "label": "Cân kết Khớp gối trước (Độc Tỵ)",
+        "note": "Đau quanh xương bánh chè, căng gân cơ tứ đầu đùi"
+      },
+      {
+        "code": "ST31",
+        "label": "Cân kết Gai chậu trước (Bễ Quan)",
+        "note": "Co thắt đầu trên cơ thẳng đùi, đau bẹn đùi trước"
+      },
+      {
+        "code": "ST12",
+        "label": "Cân kết Hố trên đòn (Khuyết Bồn)",
+        "note": "Căng cơ ức đòn chũm & ngực lớn, tức ngực cổ trước"
+      },
+      {
+        "code": "ST6",
+        "label": "Cân kết Góc hàm (Giáp Xa)",
+        "note": "Co thắt cơ cắn, đau khớp thái dương hàm, liệt dây VII"
+      }
+    ],
+    "key_points": [
+      "ST41",
+      "ST36",
+      "ST35",
+      "ST31",
+      "ST25",
+      "ST12",
+      "ST6",
+      "ST4"
+    ],
+    "camera": {
+      "target": [
+        0,
+        0.92,
+        0
+      ],
+      "pos": [
+        0,
+        1.02,
+        2.65
+      ]
+    }
+  },
+  {
+    "id": "sp_sinew",
+    "code": "SP",
+    "name_vi": "Túc Thái Âm Kinh Cân",
+    "name_cn": "足太阴经筋",
+    "group": "foot_yin",
+    "group_label": "Kinh Cân Chân (Âm)",
+    "color": "#fb923c",
+    "anatomy_train": "Deep Front Line (Chuỗi sâu trước — Chi dưới & Bụng)",
+    "subtitle": "Chuỗi cân cơ mặt trong: Mắt cá trong → Chày sau → Cơ khép đùi → Thắt lưng chậu → Thành bụng",
+    "pathway": "Khởi từ bờ trong ngón chân cái, kết ở mắt cá trong, đi lên dọc bờ sau xương chày (chày sau, gấp ngón) kết ở lồi cầu trong xương chày; theo mặt trong đùi (cơ thon, cơ khép, cơ may) kết ở nếp bẹn – vùng sinh dục, lên thắt lưng chậu, thành bụng (quanh rốn) vào sâu lồng ngực bám vào cột sống.",
+    "pathology": "Đau mặt trong bàn chân & mắt cá trong, đau mặt trong khớp gối (viêm gân chân ngỗng), căng đau cơ khép đùi trong, đau vùng bẹn – hạ vị, đau co thắt quanh rốn lan ra thắt lưng.",
+    "treatment": "Giải cân kết vùng gân chân ngỗng (SP9), cơ khép đùi & thắt lưng chậu (iliopsoas). Phối huyệt SP5, SP6, SP9, SP10, SP12, CV8.",
+    "muscles": [
+      "abductor-hallucis",
+      "tibialis-posterior",
+      "flexor-digitorum-longus",
+      "gracilis",
+      "adductor-longus",
+      "adductor-magnus",
+      "sartorius",
+      "iliacus",
+      "psoas-major",
+      "rectus-abdominis",
+      "transversus-abdominis"
+    ],
+    "knots": [
+      {
+        "code": "SP5",
+        "label": "Cân kết Mắt cá trong (Thương Khâu)",
+        "note": "Đau vòm gan chân trong, viêm gân cơ chày sau"
+      },
+      {
+        "code": "SP9",
+        "label": "Cân kết Gân chân ngỗng (Âm Lăng Tuyền)",
+        "note": "Điểm đau kinh điển mặt trong khớp gối (cơ may, cơ thon, bán gân)"
+      },
+      {
+        "code": "SP10",
+        "label": "Cân kết Đùi trong (Huyết Hải)",
+        "note": "Co thắt cơ rộng trong & cơ khép, đau gối khi đứng lên"
+      },
+      {
+        "code": "SP12",
+        "label": "Cân kết Nếp bẹn (Xung Môn)",
+        "note": "Căng cơ thắt lưng chậu (iliopsoas), đau bẹn lan lưng dưới"
+      }
+    ],
+    "key_points": [
+      "SP4",
+      "SP5",
+      "SP6",
+      "SP9",
+      "SP10",
+      "SP12",
+      "CV8"
+    ],
+    "camera": {
+      "target": [
+        0,
+        0.78,
+        0
+      ],
+      "pos": [
+        -0.65,
+        0.88,
+        2.35
+      ]
+    }
+  },
+  {
+    "id": "ki_sinew",
+    "code": "KI",
+    "name_vi": "Túc Thiếu Âm Kinh Cân",
+    "name_cn": "足少阴经筋",
+    "group": "foot_yin",
+    "group_label": "Kinh Cân Chân (Âm)",
+    "color": "#f472b6",
+    "anatomy_train": "Deep Front Line (Nhánh cột sống sâu)",
+    "subtitle": "Chuỗi cân cơ sâu: Gan bàn chân → Dép & Khoeo → Cơ khép lớn → Thắt lưng chậu & Vuông thắt lưng → Cột sống sâu",
+    "pathway": "Khởi từ dưới ngón út vào giữa gan bàn chân (Dũng Tuyền), kết ở dưới mắt cá trong và gót chân; hợp với Túc Thái Âm đi lên kết ở bờ dưới lồi cầu trong chày (cơ dép, cơ khoeo), theo cơ khép lớn lên vùng chậu – thắt lưng chậu, dọc mặt trong cột sống (cơ vuông thắt lưng, cơ sâu cạnh sống) lên tận xương chẩm.",
+    "pathology": "Đau cân gan bàn chân (viêm cân gan chân), co rút cơ bụng chân sâu, đau vùng chậu hông sâu, đau thắt lưng sâu khó duỗi thẳng hoặc gập người (chứng cột sống co rút, động kinh co giật).",
+    "treatment": "Giải cân gan bàn chân (KI1/KI3), cơ khoeo, cơ thắt lưng chậu & cơ vuông thắt lưng sâu. Phối huyệt KI1, KI3, KI6, KI10, BL23.",
+    "muscles": [
+      "flexor-hallucis-brevis",
+      "flexor-digitorum-brevis",
+      "tibialis-posterior",
+      "soleus",
+      "popliteus",
+      "adductor-magnus",
+      "psoas-major",
+      "quadratus-lumborum",
+      "longissimus",
+      "semispinalis"
+    ],
+    "knots": [
+      {
+        "code": "KI1",
+        "label": "Cân kết Gan bàn chân (Dũng Tuyền)",
+        "note": "Viêm cân gan bàn chân, đau buốt gót chân buổi sáng"
+      },
+      {
+        "code": "KI3",
+        "label": "Cân kết Gót trong (Thái Khê)",
+        "note": "Căng cứng gân gấp ngón & cơ dép sâu sau mắt cá trong"
+      },
+      {
+        "code": "KI10",
+        "label": "Cân kết Khoeo trong (Âm Cốc)",
+        "note": "Co thắt cơ khoeo, hạn chế duỗi thẳng gối"
+      },
+      {
+        "code": "BL23",
+        "label": "Cân kết Thắt lưng sâu (Vuông thắt lưng)",
+        "note": "Đau thắt lưng sâu một bên, cứng cột sống thắt lưng"
+      }
+    ],
+    "key_points": [
+      "KI1",
+      "KI3",
+      "KI6",
+      "KI10",
+      "BL23",
+      "GV4"
+    ],
+    "camera": {
+      "target": [
+        0,
+        0.78,
+        0
+      ],
+      "pos": [
+        -0.85,
+        0.85,
+        -2.35
+      ]
+    }
+  },
+  {
+    "id": "lr_sinew",
+    "code": "LR",
+    "name_vi": "Túc Quyết Âm Kinh Cân",
+    "name_cn": "足厥阴经筋",
+    "group": "foot_yin",
+    "group_label": "Kinh Cân Chân (Âm)",
+    "color": "#a3e635",
+    "anatomy_train": "Deep Front Line (Nhánh cơ khép trong đùi)",
+    "subtitle": "Chuỗi cân cơ khép trong: Ngón cái → Trước mắt cá trong → Cơ thon & Cơ khép đùi → Vùng bẹn sinh dục",
+    "pathway": "Khởi từ mu ngón chân cái, lên kết ở bờ trước mắt cá trong (Trung Phong), theo mặt trong xương chày lên kết ở lồi cầu trong chày (Khúc Tuyền); theo nhóm cơ khép đùi trong (cơ khép dài, ngắn, lớn, cơ thon) lên kết ở vùng bẹn – khớp mu và liên lạc với các Kinh Cân vùng chậu.",
+    "pathology": "Đau mu ngón cái & trước mắt cá trong, đau mặt trong khớp gối, căng rách/co rút cơ khép đùi trong (chấn thương thể thao), đau tức vùng bẹn – hạ vị – sinh dục ngoài.",
+    "treatment": "Giải cơ nhóm cơ khép đùi trong và điểm bám trước mắt cá trong. Phối huyệt LR3, LR4, LR8, LR9, LR12.",
+    "muscles": [
+      "extensor-hallucis-longus",
+      "tibialis-anterior",
+      "gracilis",
+      "adductor-longus",
+      "adductor-brevis",
+      "adductor-magnus",
+      "sartorius",
+      "iliacus",
+      "psoas-major"
+    ],
+    "knots": [
+      {
+        "code": "LR4",
+        "label": "Cân kết Trước mắt cá trong (Trung Phong)",
+        "note": "Đau gân cơ duỗi ngón cái & chày trước tại cổ chân"
+      },
+      {
+        "code": "LR8",
+        "label": "Cân kết Gối trong (Khúc Tuyền)",
+        "note": "Căng đau đầu dưới cơ thon & cơ bán gân mặt trong gối"
+      },
+      {
+        "code": "LR9",
+        "label": "Cân kết Giữa đùi trong (Âm Bao)",
+        "note": "Nút co thắt nhóm cơ khép đùi, đau lan lên bẹn"
+      },
+      {
+        "code": "LR12",
+        "label": "Cân kết Nếp bẹn trong (Cấp Mạch)",
+        "note": "Căng đau nguyên ủy cơ khép dài & vùng khớp mu"
+      }
+    ],
+    "key_points": [
+      "LR3",
+      "LR4",
+      "LR8",
+      "LR9",
+      "LR12"
+    ],
+    "camera": {
+      "target": [
+        0,
+        0.62,
+        0
+      ],
+      "pos": [
+        -0.6,
+        0.72,
+        2.05
+      ]
+    }
+  },
+  {
+    "id": "si_sinew",
+    "code": "SI",
+    "name_vi": "Thủ Thái Dương Kinh Cân",
+    "name_cn": "手太阳经筋",
+    "group": "hand_yang",
+    "group_label": "Kinh Cân Tay (Dương)",
+    "color": "#f43f5e",
+    "anatomy_train": "Superficial Back Arm Line (Chuỗi nông sau tay)",
+    "subtitle": "Chuỗi cân cơ sau tay – bả vai: Ngón út → Duỗi cổ tay trụ → Tam đầu → Dưới gai & Tròn bé → Nâng vai → Sau tai",
+    "pathway": "Khởi từ ngón tay út, kết ở cổ tay trụ, đi lên bờ trụ cẳng tay kết ở rãnh ròng rọc khuỷu; dọc cơ tam đầu cánh tay lên kết ở dưới nách – sau vai (cơ tròn bé, dưới gai, delta sau), bao quanh xương bả vai lên cổ (cơ nâng vai, cơ thang), ra sau tai vào tai và lên vùng thái dương – khóe mắt ngoài.",
+    "pathology": "Đau tê dọc bờ trụ cẳng tay (hội chứng ống trụ), viêm quanh khớp vai mặt sau (đau không đưa tay ra sau lưng được), đau vùng xương bả vai, cứng cổ vai gáy (co thắt cơ nâng vai), ù tai, đau hàm.",
+    "treatment": "Giải cân kết vùng bả vai (SI11 Thiên Tông — cơ dưới gai) và cơ nâng vai (SI14/SI15), phối hợp SI3, SI8, SI9.",
+    "muscles": [
+      "abductor-digiti-minimi-hand",
+      "extensor-carpi-ulnaris",
+      "triceps-brachii",
+      "teres-minor",
+      "infraspinatus",
+      "deltoid",
+      "levator-scapulae",
+      "trapezius",
+      "sternocleidomastoid",
+      "temporalis"
+    ],
+    "knots": [
+      {
+        "code": "SI5",
+        "label": "Cân kết Cổ tay trụ (Dương Cốc)",
+        "note": "Đau bờ trụ cổ tay, viêm gân duỗi cổ tay trụ"
+      },
+      {
+        "code": "SI8",
+        "label": "Cân kết Rãnh trụ khuỷu (Tiểu Hải)",
+        "note": "Đau tê bờ trong khuỷu lan xuống ngón út"
+      },
+      {
+        "code": "SI11",
+        "label": "Cân kết Hố dưới gai (Thiên Tông)",
+        "note": "Trigger Point vàng của cơ dưới gai — trị đau khớp vai lan cánh tay"
+      },
+      {
+        "code": "SI14",
+        "label": "Cân kết Góc trên bả vai (Kiên Ngoại Du)",
+        "note": "Co thắt cơ nâng vai gây cứng cổ, không quay đầu được"
+      }
+    ],
+    "key_points": [
+      "SI3",
+      "SI5",
+      "SI8",
+      "SI9",
+      "SI11",
+      "SI14",
+      "SI17"
+    ],
+    "camera": {
+      "target": [
+        0.16,
+        1.24,
+        0
+      ],
+      "pos": [
+        0.85,
+        1.32,
+        -1.75
+      ]
+    }
+  },
+  {
+    "id": "te_sinew",
+    "code": "TE",
+    "name_vi": "Thủ Thiếu Dương Kinh Cân",
+    "name_cn": "手少阳经筋",
+    "group": "hand_yang",
+    "group_label": "Kinh Cân Tay (Dương)",
+    "color": "#fb923c",
+    "anatomy_train": "Deep Back Arm Line (Chuỗi sâu sau tay)",
+    "subtitle": "Chuỗi cân cơ mặt sau giữa tay: Ngón áp út → Duỗi ngón → Khuỷu → Tam đầu & Trên gai → Cổ bên → Quanh tai",
+    "pathway": "Khởi từ ngón tay áp út, kết ở mu cổ tay (Dương Trì), lên giữa mặt sau cẳng tay (cơ duỗi các ngón) kết ở mỏm khuỷu; dọc cơ tam đầu lên sau vai (cơ trên gai, delta), lên cổ bên hợp với Thủ Thái Dương, một nhánh vào gốc lưỡi, nhánh chính qua góc hàm lên trước tai, khóe mắt ngoài và góc trán.",
+    "pathology": "Đau mỏi mặt sau cẳng tay, viêm gân duỗi cổ tay, đau mỏm khuỷu, đau khớp vai khi giạng tay (viêm gân cơ trên gai), cứng cổ gáy bên, cứng lưỡi, đau quanh tai & thái dương.",
+    "treatment": "Giải cân kết cơ duỗi cẳng tay (TE5), mỏm khuỷu (TE10), cơ trên gai (TE14/TE15) và quanh tai (TE17).",
+    "muscles": [
+      "extensor-digitorum",
+      "extensor-digiti-minimi",
+      "anconeus",
+      "triceps-brachii",
+      "deltoid",
+      "supraspinatus",
+      "trapezius",
+      "sternocleidomastoid",
+      "temporalis",
+      "masseter"
+    ],
+    "knots": [
+      {
+        "code": "TE4",
+        "label": "Cân kết Mu cổ tay (Dương Trì)",
+        "note": "Đau cổ tay khi chống tay, viêm bao gân duỗi"
+      },
+      {
+        "code": "TE10",
+        "label": "Cân kết Mỏm khuỷu (Thiên Tỉnh)",
+        "note": "Căng đầu bám gân cơ tam đầu & cơ khuỷu"
+      },
+      {
+        "code": "TE14",
+        "label": "Cân kết Sau khớp vai (Kiên Liêu)",
+        "note": "Đau khi giạng vai (viêm gân cơ trên gai & delta)"
+      },
+      {
+        "code": "TE17",
+        "label": "Cân kết Sau dái tai (Ế Phong)",
+        "note": "Co thắt vùng góc hàm – chũm, đau tai & liệt mặt"
+      }
+    ],
+    "key_points": [
+      "TE4",
+      "TE5",
+      "TE10",
+      "TE14",
+      "TE15",
+      "TE17",
+      "TE23"
+    ],
+    "camera": {
+      "target": [
+        0.18,
+        1.22,
+        0
+      ],
+      "pos": [
+        1.55,
+        1.28,
+        -1.15
+      ]
+    }
+  },
+  {
+    "id": "li_sinew",
+    "code": "LI",
+    "name_vi": "Thủ Dương Minh Kinh Cân",
+    "name_cn": "手阳明经筋",
+    "group": "hand_yang",
+    "group_label": "Kinh Cân Tay (Dương)",
+    "color": "#eab308",
+    "anatomy_train": "Superficial Back/Lateral Arm Line (Chuỗi quay ngoài tay)",
+    "subtitle": "Chuỗi cân cơ bờ quay tay: Ngón trỏ → Cánh tay quay & Duỗi cổ tay quay → Delta → Thang & Bậc thang → Cổ mặt",
+    "pathway": "Khởi từ ngón tay trỏ, kết ở hõm lào cổ tay (Dương Khê), dọc bờ quay cẳng tay (cơ cánh tay quay, duỗi cổ tay quay) kết ở lồi cầu ngoài khuỷu (Khúc Trì); đi lên giữa cơ delta kết ở mỏm cùng vai (Kiên Ngung), tỏa ra bả vai và lên cổ (cơ bậc thang, ức đòn chũm) đến cạnh mũi và qua đỉnh đầu sang hàm bên đối diện.",
+    "pathology": "Hội chứng khuỷu tay quần vợt (viêm lồi cầu ngoài xương cánh tay), đau cổ tay quay, viêm quanh khớp vai không giơ tay ngang được (co thắt cơ delta), đau cứng cổ vai không ngoái lại được.",
+    "treatment": "Giải cân kết lồi cầu ngoài khuỷu (LI11/LI10), bám tận cơ delta (LI14), mỏm cùng vai (LI15) và cơ bậc thang.",
+    "muscles": [
+      "extensor-indicis",
+      "extensor-carpi-radialis-longus",
+      "extensor-carpi-radialis-brevis",
+      "brachioradialis",
+      "deltoid",
+      "trapezius",
+      "scalenus-anterior",
+      "sternocleidomastoid",
+      "zygomaticus-major"
+    ],
+    "knots": [
+      {
+        "code": "LI5",
+        "label": "Cân kết Hõm lào cổ tay (Dương Khê)",
+        "note": "Viêm bao gân mỏm trâm quay (De Quervain)"
+      },
+      {
+        "code": "LI11",
+        "label": "Cân kết Lồi cầu ngoài khuỷu (Khúc Trì)",
+        "note": "Điểm đau kinh điển Tennis Elbow (cơ duỗi cổ tay quay & cánh tay quay)"
+      },
+      {
+        "code": "LI14",
+        "label": "Cân kết Bám tận Delta (Tý Nhu)",
+        "note": "Đau mặt ngoài cánh tay khi nâng tay"
+      },
+      {
+        "code": "LI15",
+        "label": "Cân kết Mỏm cùng vai (Kiên Ngung)",
+        "note": "Viêm quanh khớp vai thể đông cứng, hạn chế giạng vai"
+      }
+    ],
+    "key_points": [
+      "LI4",
+      "LI5",
+      "LI10",
+      "LI11",
+      "LI14",
+      "LI15",
+      "LI20"
+    ],
+    "camera": {
+      "target": [
+        0.2,
+        1.18,
+        0
+      ],
+      "pos": [
+        1.85,
+        1.25,
+        0.65
+      ]
+    }
+  },
+  {
+    "id": "lu_sinew",
+    "code": "LU",
+    "name_vi": "Thủ Thái Âm Kinh Cân",
+    "name_cn": "手太阴经筋",
+    "group": "hand_yin",
+    "group_label": "Kinh Cân Tay (Âm)",
+    "color": "#60a5fa",
+    "anatomy_train": "Deep Front Arm Line (Chuỗi sâu trước tay)",
+    "subtitle": "Chuỗi cân cơ trước ngoài tay: Ngón cái → Bờ quay cẳng tay → Nhị đầu → Ngực lớn/bé → Dưới đòn → Cơ hoành",
+    "pathway": "Khởi từ ngón tay cái (ô mô cái), kết ở cổ tay quay (Thái Uyên), dọc bờ quay mặt trước cẳng tay (cánh tay quay, gấp ngón cái) kết ở giữa ngoài nếp khuỷu (Xích Trạch); theo cơ nhị đầu cánh tay lên dưới nách – rãnh delta ngực (cơ ngực bé, dưới đòn) vào ngực tán ở cơ hoành và bờ sườn.",
+    "pathology": "Đau khớp bàn ngón cái (ngón tay cò súng, De Quervain), đau mặt trước khuỷu tay, co thắt cơ ngực bé gây chèn ép đám rối thần kinh cánh tay (tê tay), tức ngực thở gấp, đau hạ sườn.",
+    "treatment": "Giải cân kết ô mô cái (LU10), gân cơ nhị đầu (LU5) và đặc biệt là cơ ngực bé/dưới đòn (LU1/LU2).",
+    "muscles": [
+      "abductor-pollicis-brevis",
+      "flexor-pollicis-longus",
+      "brachioradialis",
+      "biceps-brachii",
+      "pectoralis-major",
+      "pectoralis-minor",
+      "subclavius",
+      "diaphragm"
+    ],
+    "knots": [
+      {
+        "code": "LU9",
+        "label": "Cân kết Cổ tay quay (Thái Uyên)",
+        "note": "Đau cổ tay mặt trước ngoài, yếu lực cầm nắm ngón cái"
+      },
+      {
+        "code": "LU5",
+        "label": "Cân kết Gân nhị đầu khuỷu (Xích Trạch)",
+        "note": "Viêm gân cơ nhị đầu tại nếp khuỷu"
+      },
+      {
+        "code": "LU1",
+        "label": "Cân kết Cơ ngực bé (Trung Phủ)",
+        "note": "Co thắt cơ ngực bé (hội chứng lỗ thoát ngực), đau ngực vai trước"
+      }
+    ],
+    "key_points": [
+      "LU10",
+      "LU9",
+      "LU7",
+      "LU5",
+      "LU2",
+      "LU1"
+    ],
+    "camera": {
+      "target": [
+        0.16,
+        1.18,
+        0
+      ],
+      "pos": [
+        0.65,
+        1.24,
+        1.85
+      ]
+    }
+  },
+  {
+    "id": "pc_sinew",
+    "code": "PC",
+    "name_vi": "Thủ Quyết Âm Kinh Cân",
+    "name_cn": "手厥阴经筋",
+    "group": "hand_yin",
+    "group_label": "Kinh Cân Tay (Âm)",
+    "color": "#e879f9",
+    "anatomy_train": "Superficial Front Arm Line (Chuỗi nông trước tay)",
+    "subtitle": "Chuỗi cân cơ giữa trước tay: Ngón giữa → Gấp cổ tay quay & Gấp nông → Nhị đầu & Quạ cánh tay → Ngực → Cơ hoành",
+    "pathway": "Khởi từ ngón tay giữa, đi cùng Thủ Thái Âm kết ở giữa nếp cổ tay (Đại Lăng), dọc mặt trước giữa cẳng tay (cơ gấp nông các ngón, gấp cổ tay quay) kết ở mặt trong khuỷu (Khúc Trạch); lên cơ nhị đầu & quạ cánh tay vào dưới nách, tỏa trước sau mạng sườn (cơ ngực lớn/bé, răng trước) và bám vào cơ hoành.",
+    "pathology": "Hội chứng ống cổ tay (tê bì ngón cái–trỏ–giữa), căng mỏi cơ gấp cẳng tay (dân văn phòng), đau tức ngực trước – hồi hộp, đau thắt mạng sườn.",
+    "treatment": "Giải áp vùng ống cổ tay (PC7/PC6), mặt trước khuỷu (PC3) và cơ ngực trước (PC1).",
+    "muscles": [
+      "flexor-digitorum-superficialis",
+      "flexor-carpi-radialis",
+      "biceps-brachii",
+      "coracobrachialis",
+      "pectoralis-minor",
+      "pectoralis-major",
+      "serratus-anterior",
+      "diaphragm"
+    ],
+    "knots": [
+      {
+        "code": "PC7",
+        "label": "Cân kết Ống cổ tay (Đại Lăng)",
+        "note": "Chèn ép thần kinh giữa — hội chứng ống cổ tay"
+      },
+      {
+        "code": "PC3",
+        "label": "Cân kết Giữa khuỷu (Khúc Trạch)",
+        "note": "Căng gân cơ nhị đầu & cơ gấp cẳng tay"
+      },
+      {
+        "code": "PC1",
+        "label": "Cân kết Thành ngực trước (Thiên Trì)",
+        "note": "Co thắt cơ ngực lớn/bé, tức ngực lan ra nách"
+      }
+    ],
+    "key_points": [
+      "PC8",
+      "PC7",
+      "PC6",
+      "PC3",
+      "PC1"
+    ],
+    "camera": {
+      "target": [
+        0.16,
+        1.16,
+        0
+      ],
+      "pos": [
+        0.55,
+        1.22,
+        1.85
+      ]
+    }
+  },
+  {
+    "id": "ht_sinew",
+    "code": "HT",
+    "name_vi": "Thủ Thiếu Âm Kinh Cân",
+    "name_cn": "手少阴经筋",
+    "group": "hand_yin",
+    "group_label": "Kinh Cân Tay (Âm)",
+    "color": "#ef4444",
+    "anatomy_train": "Superficial Front Arm Line (Nhánh trụ trong tay)",
+    "subtitle": "Chuỗi cân cơ trước trong tay: Ngón út → Gấp cổ tay trụ → Lồi cầu trong khuỷu → Dưới vai & Nách → Ngực – Rốn",
+    "pathway": "Khởi từ bờ trong ngón út, kết ở xương đậu cổ tay (Thần Môn), đi lên bờ trụ mặt trước cẳng tay (cơ gấp cổ tay trụ, gấp sâu) kết ở mặt trong khuỷu (Thiếu Hải); lên bờ trong cánh tay (cơ quạ cánh tay, dưới vai) vào hố nách (Cực Tuyền), giao với Thủ Thái Âm đi qua vùng ngực, cơ hoành xuống bám tận vùng rốn.",
+    "pathology": "Hội chứng khuỷu tay người chơi golf (viêm lồi cầu trong xương cánh tay), đau co cứng cổ tay trụ, đau vùng hố nách – ngực trong (cảm giác thắt ngực, hồi hộp), đau co vùng thượng vị.",
+    "treatment": "Giải cân kết xương đậu cổ tay (HT7), lồi cầu trong khuỷu (HT3 — Golfer's Elbow), cơ dưới vai (HT1) và vùng ngực giữa (CV17).",
+    "muscles": [
+      "flexor-digiti-minimi-brevis-hand",
+      "flexor-carpi-ulnaris",
+      "flexor-digitorum-profundus",
+      "coracobrachialis",
+      "subscapularis",
+      "pectoralis-minor",
+      "pectoralis-major",
+      "diaphragm"
+    ],
+    "knots": [
+      {
+        "code": "HT7",
+        "label": "Cân kết Xương đậu cổ tay (Thần Môn)",
+        "note": "Căng gân gấp cổ tay trụ, đau bờ trong cổ tay"
+      },
+      {
+        "code": "HT3",
+        "label": "Cân kết Lồi cầu trong khuỷu (Thiếu Hải)",
+        "note": "Điểm đau kinh điển Golfer's Elbow (viêm lồi cầu trong)"
+      },
+      {
+        "code": "HT1",
+        "label": "Cân kết Hố nách – Dưới vai (Cực Tuyền)",
+        "note": "Co thắt cơ dưới vai & quạ cánh tay, đau khớp vai trước trong"
+      }
+    ],
+    "key_points": [
+      "HT7",
+      "HT5",
+      "HT3",
+      "HT1",
+      "CV17"
+    ],
+    "camera": {
+      "target": [
+        0.16,
+        1.18,
+        0
+      ],
+      "pos": [
+        0.45,
+        1.22,
+        1.85
+      ]
+    }
+  }
+]
