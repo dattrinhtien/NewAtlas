@@ -137,8 +137,8 @@
       document.documentElement.classList.add('pwa-standalone');
     }
   </script>
-  <script type="module" crossorigin src="/assets/index-CGRTTg94.js?v=master_z84"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z84">
+  <script type="module" crossorigin src="/assets/index-CGRTTg94.js?v=master_z85"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z85">
 
   <!-- UI-UX Professional Upgrades -->
   <style>
@@ -147,6 +147,81 @@
       display: none !important;
     }
     .viewport-hints {
+      display: none !important;
+    }
+
+    /* 2-Level Sidebar Tab Switcher (Zero Horizontal Scroll) */
+    .sidebar-group-switcher {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      padding: 8px 12px 4px;
+      background: rgba(15, 23, 42, 0.45);
+    }
+    .sidebar-group-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 7px 6px;
+      border-radius: 9px;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      background: rgba(30, 41, 59, 0.55);
+      color: #94a3b8;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .sidebar-group-btn:hover {
+      color: #f1f5f9;
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+    .sidebar-group-btn.active {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.28), rgba(99, 102, 241, 0.28));
+      border-color: rgba(56, 189, 248, 0.72);
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(14, 165, 233, 0.22);
+    }
+    .sidebar-tabs {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 5px !important;
+      padding: 6px 12px 10px !important;
+      overflow-x: visible !important;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16) !important;
+    }
+    .sidebar-tabs .tab-btn {
+      flex: 1 1 calc(33.33% - 6px) !important;
+      min-width: 82px;
+      padding: 6px 6px !important;
+      border-radius: 8px !important;
+      border: 1px solid rgba(148, 163, 184, 0.16) !important;
+      background: rgba(30, 41, 59, 0.52) !important;
+      color: #cbd5e1 !important;
+      font-size: 11.5px !important;
+      font-weight: 600 !important;
+      text-align: center;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+    .sidebar-tabs .tab-btn::after {
+      display: none !important;
+    }
+    .sidebar-tabs .tab-btn:hover {
+      background: rgba(56, 189, 248, 0.14) !important;
+      border-color: rgba(56, 189, 248, 0.4) !important;
+      color: #ffffff !important;
+    }
+    .sidebar-tabs .tab-btn.active {
+      background: rgba(14, 165, 233, 0.22) !important;
+      border-color: #38bdf8 !important;
+      color: #38bdf8 !important;
+      font-weight: 700 !important;
+      box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.25);
+    }
+    .sidebar-tabs .tab-btn.tab-group-hidden {
       display: none !important;
     }
 
@@ -1029,18 +1104,22 @@
           <div class="search-results-dropdown" id="searchResultsDropdown"></div>
         </div>
 
-        <!-- Navigation Tabs -->
-        <div class="sidebar-tabs">
-          <button class="tab-btn active" data-tab="tabMeridians">14 Kinh Lạc</button>
-          <button class="tab-btn" data-tab="tabSinews">12 Kinh Cân</button>
-          <button class="tab-btn" data-tab="tabTriggers">Điểm Đau</button>
-          <button class="tab-btn" data-tab="tabDongshi">Đổng Thị</button>
-          <button class="tab-btn" data-tab="tabDerm">Bì Bộ • TK Da</button>
-          <button class="tab-btn" data-tab="tabRegions">Theo Vùng</button>
-          <button class="tab-btn" data-tab="tabSpecial">Huyệt Đặc Hiệu</button>
-          <button class="tab-btn" data-tab="tabFunctional">Công Năng</button>
-          <button class="tab-btn" data-tab="tabSymptoms">Trị Bệnh Học</button>
-          <button class="tab-btn" data-tab="tabAcupoints">Tất Cả Huyệt</button>
+        <!-- Navigation Tabs: 2-Level Switcher (Zero Horizontal Scroll) -->
+        <div class="sidebar-group-switcher" id="sidebarGroupSwitcher">
+          <button type="button" class="sidebar-group-btn active" data-group="3d">🧬 Hệ 3D Lâm Sàng</button>
+          <button type="button" class="sidebar-group-btn" data-group="lookup">📚 Tra Cứu &amp; Bệnh Học</button>
+        </div>
+        <div class="sidebar-tabs" id="sidebarTabsGrid">
+          <button class="tab-btn active" data-tab="tabMeridians" data-group="3d">14 Kinh Lạc</button>
+          <button class="tab-btn" data-tab="tabSinews" data-group="3d">12 Kinh Cân</button>
+          <button class="tab-btn" data-tab="tabTriggers" data-group="3d">Điểm Đau</button>
+          <button class="tab-btn" data-tab="tabDongshi" data-group="3d">Đổng Thị</button>
+          <button class="tab-btn" data-tab="tabDerm" data-group="3d">Bì Bộ • TK Da</button>
+          <button class="tab-btn tab-group-hidden" data-tab="tabRegions" data-group="lookup">Theo Vùng</button>
+          <button class="tab-btn tab-group-hidden" data-tab="tabSpecial" data-group="lookup">Đặc Hiệu</button>
+          <button class="tab-btn tab-group-hidden" data-tab="tabFunctional" data-group="lookup">Công Năng</button>
+          <button class="tab-btn tab-group-hidden" data-tab="tabSymptoms" data-group="lookup">Trị Bệnh</button>
+          <button class="tab-btn tab-group-hidden" data-tab="tabAcupoints" data-group="lookup">Tất Cả Huyệt</button>
         </div>
 
         <!-- Tab 1: 14 Meridians List -->
@@ -3000,10 +3079,53 @@
     });
   </script>
 
-  <script type="module" src="/js/sinewChannels.js?v=master_z84"></script>
-  <script type="module" src="/js/triggerPoints.js?v=master_z84"></script>
-  <script type="module" src="/js/dongshiPoints.js?v=master_z84"></script>
-  <script type="module" src="/js/dermatomesBibo.js?v=master_z84"></script>
+  <script>
+    (function initSidebarGroupSwitcher() {
+      const switcher = document.getElementById('sidebarGroupSwitcher');
+      const tabsGrid = document.getElementById('sidebarTabsGrid');
+      if (!switcher || !tabsGrid) return;
+
+      const lastTabByGroup = { '3d': 'tabMeridians', 'lookup': 'tabRegions' };
+
+      function applyGroup(group, triggerTabClick) {
+        switcher.querySelectorAll('.sidebar-group-btn').forEach((btn) => {
+          btn.classList.toggle('active', btn.dataset.group === group);
+        });
+        tabsGrid.querySelectorAll('.tab-btn').forEach((btn) => {
+          btn.classList.toggle('tab-group-hidden', btn.dataset.group !== group);
+        });
+        if (triggerTabClick) {
+          const targetTab = lastTabByGroup[group] || (group === '3d' ? 'tabMeridians' : 'tabRegions');
+          const targetBtn = tabsGrid.querySelector(`.tab-btn[data-tab="${targetTab}"]`);
+          if (targetBtn) targetBtn.click();
+        }
+      }
+
+      switcher.querySelectorAll('.sidebar-group-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const grp = btn.dataset.group;
+          if (!btn.classList.contains('active')) {
+            applyGroup(grp, true);
+          }
+        });
+      });
+
+      tabsGrid.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const grp = btn.dataset.group;
+          if (grp) {
+            lastTabByGroup[grp] = btn.dataset.tab;
+            applyGroup(grp, false);
+          }
+        });
+      });
+    })();
+  </script>
+
+  <script type="module" src="/js/sinewChannels.js?v=master_z85"></script>
+  <script type="module" src="/js/triggerPoints.js?v=master_z85"></script>
+  <script type="module" src="/js/dongshiPoints.js?v=master_z85"></script>
+  <script type="module" src="/js/dermatomesBibo.js?v=master_z85"></script>
 </body>
 
 </html>
