@@ -1,0 +1,977 @@
+{
+  "combos": [
+    {
+      "id": "combo_linggu_dabai",
+      "name": "Linh Cốt + Đại Bạch (Bộ Đệ Nhất Cắt Đau)",
+      "codes": [
+        "22.05",
+        "22.04"
+      ],
+      "indications": "Đau thần kinh tọa, đau thắt lưng cấp, đau đầu, liệt nửa người, hen suyễn, đại bổ nguyên khí.",
+      "note": "Châm đối bên với bên đau; cấm phụ nữ có thai!",
+      "free_trial": true
+    },
+    {
+      "id": "combo_ha_tam_hoang",
+      "name": "Hạ Tam Hoàng (Thận Quan – Địa Hoàng – Nhân Hoàng)",
+      "codes": [
+        "77.18",
+        "77.19",
+        "77.21"
+      ],
+      "indications": "Bổ Thận kiện Tỳ số 1: đau lưng, tiểu đêm, đái tháo đường, đau khớp vai, phù thũng, bệnh phụ khoa.",
+      "note": "Đảo Mã 3 huyệt dọc bờ sau xương chày; cấm phụ nữ có thai.",
+      "free_trial": false
+    },
+    {
+      "id": "combo_thuong_tam_hoang",
+      "name": "Thượng Tam Hoàng (Minh Hoàng – Thiên Hoàng – Kỳ Hoàng)",
+      "codes": [
+        "88.12",
+        "88.13",
+        "88.14"
+      ],
+      "indications": "Sơ Can lợi Đởm: viêm gan, gan nhiễm mỡ, đau mạng sườn, mất ngủ do Can hỏa, mỏi mắt.",
+      "note": "Đảo Mã 3 huyệt dọc mặt trong đùi.",
+      "free_trial": false
+    },
+    {
+      "id": "combo_tam_thong",
+      "name": "Tam Thông (Thông Quan – Thông Sơn – Thông Thiên)",
+      "codes": [
+        "88.01",
+        "88.02",
+        "88.03"
+      ],
+      "indications": "Hoạt huyết dưỡng Tâm: đau thắt ngực, hồi hộp, tăng huyết áp, di chứng tai biến mạch máu não.",
+      "note": "Đảo Mã 3 huyệt dọc chính giữa mặt trước đùi.",
+      "free_trial": false
+    },
+    {
+      "id": "combo_tu_hoa",
+      "name": "Tứ Hoa (Thượng – Trung – Hạ)",
+      "codes": [
+        "77.08",
+        "77.09",
+        "77.11"
+      ],
+      "indications": "Bệnh Tâm – Phế – Vị: hen suyễn, đau dạ dày, viêm ruột, đau khớp vai, xơ vữa động mạch.",
+      "note": "Đảo Mã dọc bờ ngoài xương chày; Tứ Hoa Trung có thể chích lể.",
+      "free_trial": false
+    },
+    {
+      "id": "combo_tam_trong",
+      "name": "Tam Trọng (Nhất – Nhị – Tam)",
+      "codes": [
+        "77.05",
+        "77.06",
+        "77.07"
+      ],
+      "indications": "Phá ứ tiêu hạch: trúng phong liệt nửa người, liệt mặt, đau nửa đầu, u tuyến giáp, hạch cổ.",
+      "note": "Đảo Mã 3 huyệt mặt ngoài cẳng chân.",
+      "free_trial": false
+    }
+  ],
+  "points": [
+    {
+      "code": "11.01",
+      "zone": "11",
+      "name_vi": "Đại Gian",
+      "name_cn": "大间",
+      "position": {
+        "x": 0.32353,
+        "y": 0.75279,
+        "z": 0.05883
+      },
+      "location": "Mặt gan tay đốt gần ngón trỏ, chính giữa bờ quay.",
+      "indications": "Bệnh tim, đau đầu gối, thoát vị bẹn (sán khí), đau mắt.",
+      "puncture_guide": "Châm 0.1–0.2 thốn bằng kim hào châm nhỏ; tránh châm 2 tay cùng lúc.",
+      "free_trial": false
+    },
+    {
+      "code": "11.02",
+      "zone": "11",
+      "name_vi": "Tiểu Gian",
+      "name_cn": "小间",
+      "position": {
+        "x": 0.32623,
+        "y": 0.74233,
+        "z": 0.0679
+      },
+      "location": "Trên Đại Gian 0.2 thốn (về phía đầu ngón trỏ), mặt gan tay bờ quay.",
+      "indications": "Viêm phế quản, hen suyễn, khạc đờm vàng, đau khớp gối, đau khóe mắt.",
+      "puncture_guide": "Thường Đảo Mã cùng Đại Gian (11.01) trị bệnh hô hấp & thoát vị bẹn.",
+      "free_trial": false
+    },
+    {
+      "code": "11.03",
+      "zone": "11",
+      "name_vi": "Ngoại Gian",
+      "name_cn": "外间",
+      "position": {
+        "x": 0.32869,
+        "y": 0.73362,
+        "z": 0.07561
+      },
+      "location": "Mặt gan tay đốt giữa ngón trỏ, bờ quay, trên Tiểu Gian 0.2 thốn.",
+      "indications": "Viêm niệu đạo, đau răng, đau dạ dày, thoát vị bẹn.",
+      "puncture_guide": "Châm 0.1–0.2 thốn, phối hợp nhóm Ngũ Gian.",
+      "free_trial": false
+    },
+    {
+      "code": "11.04",
+      "zone": "11",
+      "name_vi": "Trung Gian",
+      "name_cn": "中间",
+      "position": {
+        "x": 0.32599,
+        "y": 0.74584,
+        "z": 0.06322
+      },
+      "location": "Chính giữa mặt gan tay đốt gần ngón trỏ.",
+      "indications": "Hồi hộp đánh trống ngực, tức ngực, đau khớp gối, chóng mặt, đau lưng.",
+      "puncture_guide": "Châm 0.1–0.2 thốn, hiệu quả cao trong bệnh lý tâm mạch & khớp gối.",
+      "free_trial": false
+    },
+    {
+      "code": "11.05",
+      "zone": "11",
+      "name_vi": "Phù Gian",
+      "name_cn": "浮间",
+      "position": {
+        "x": 0.32881,
+        "y": 0.73552,
+        "z": 0.07238
+      },
+      "location": "Chính giữa mặt gan tay đốt giữa ngón trỏ.",
+      "indications": "Đau dạ dày, viêm niệu đạo, đau răng, tiểu buốt.",
+      "puncture_guide": "Châm nông 0.1–0.2 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "11.06",
+      "zone": "11",
+      "name_vi": "Hoàn Sào",
+      "name_cn": "还巢",
+      "position": {
+        "x": 0.27063,
+        "y": 0.74815,
+        "z": 0.06632
+      },
+      "location": "Mặt gan tay đốt giữa ngón áp út, bờ trụ.",
+      "indications": "Đau tử cung, rối loạn kinh nguyệt, khí hư, vô sinh nữ, tiểu buốt.",
+      "puncture_guide": "Châm 0.1–0.2 thốn, thường phối hợp Phụ Khoa (11.24) ở tay đối bên.",
+      "free_trial": false
+    },
+    {
+      "code": "11.17",
+      "zone": "11",
+      "name_vi": "Mộc Huyệt",
+      "name_cn": "木穴",
+      "position": {
+        "x": 0.32153,
+        "y": 0.74978,
+        "z": 0.06541
+      },
+      "location": "Mặt gan tay đốt gần ngón trỏ, bờ trụ (đối diện Đại Gian).",
+      "indications": "Can hỏa vượng, dễ cáu gắt, chảy nước mắt sống, mồ hôi tay, chàm da tay, cảm mạo sổ mũi.",
+      "puncture_guide": "Đặc hiệu trị bệnh Can & da liễu bàn tay; châm 0.1–0.2 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "11.24",
+      "zone": "11",
+      "name_vi": "Phụ Khoa",
+      "name_cn": "妇科",
+      "position": {
+        "x": 0.32293,
+        "y": 0.81174,
+        "z": 0.0582
+      },
+      "location": "Bờ trụ mặt mu đốt gần ngón cái (gồm 2 huyệt chia 3 phần đốt gần).",
+      "indications": "Huyệt Đệ Nhất Phụ Khoa của Đổng Thị: đau bụng kinh, u xơ tử cung, rối loạn kinh nguyệt, vô sinh.",
+      "puncture_guide": "Châm sát xương 0.2 thốn (2 huyệt Đảo Mã), phối Hoàn Sào (11.06) tay đối bên.",
+      "free_trial": false
+    },
+    {
+      "code": "11.25",
+      "zone": "11",
+      "name_vi": "Chế Ô",
+      "name_cn": "制污",
+      "position": {
+        "x": 0.33488,
+        "y": 0.81939,
+        "z": 0.05417
+      },
+      "location": "Chính giữa mặt mu đốt gần ngón cái (3 điểm thẳng hàng).",
+      "indications": "Vết thương lâu lành, loét da tiểu đường, mụn nhọt mưng mủ không vỡ.",
+      "puncture_guide": "Dùng kim tam lăng chích nặn 2–3 giọt máu đen — hiệu quả lành thương kinh ngạc.",
+      "free_trial": false
+    },
+    {
+      "code": "11.27",
+      "zone": "11",
+      "name_vi": "Ngũ Hổ",
+      "name_cn": "五虎",
+      "position": {
+        "x": 0.33287,
+        "y": 0.81603,
+        "z": 0.05854
+      },
+      "location": "Đường tiếp giáp da gan – mu bờ quay đốt gần ngón cái (5 điểm đều nhau).",
+      "indications": "Ngũ Hổ 1 trị đau ngón tay; 3 trị đau ngón chân; 4 trị đau mu chân; 5 trị đau gót chân & gai gót!",
+      "puncture_guide": "Châm sát xương 0.2 thốn, bấm tìm điểm đau nhất trên chuỗi Ngũ Hổ.",
+      "free_trial": false
+    },
+    {
+      "code": "22.01",
+      "zone": "22",
+      "name_vi": "Trọng Tử",
+      "name_cn": "重子",
+      "position": {
+        "x": 0.30156,
+        "y": 0.83998,
+        "z": 0.05612
+      },
+      "location": "Ô mô cái mặt gan tay, dưới kẽ xương bàn tay 1–2 khoảng 1 thốn.",
+      "indications": "Đau lưng trên (vùng Cao Hoang), viêm phổi, cảm ho, đau khớp gối.",
+      "puncture_guide": "Đảo Mã cùng Trọng Tiên (22.02) trị đau lưng trên & bệnh Phế cực mạnh.",
+      "free_trial": false
+    },
+    {
+      "code": "22.02",
+      "zone": "22",
+      "name_vi": "Trọng Tiên",
+      "name_cn": "重仙",
+      "position": {
+        "x": 0.298,
+        "y": 0.84144,
+        "z": 0.05566
+      },
+      "location": "Ô mô cái mặt gan tay, tại chỗ giao xương bàn tay 1 và 2 (trên Trọng Tử 1 thốn).",
+      "indications": "Đau lưng trên, viêm phế quản, hen suyễn, đau gối, hồi hộp.",
+      "puncture_guide": "Châm 0.5–1.0 thốn hướng về mu tay, luôn phối Trọng Tử (22.01).",
+      "free_trial": false
+    },
+    {
+      "code": "22.04",
+      "zone": "22",
+      "name_vi": "Đại Bạch",
+      "name_cn": "大白",
+      "position": {
+        "x": 0.30652,
+        "y": 0.80188,
+        "z": 0.01663
+      },
+      "location": "Mu bàn tay, sát bờ quay xương bàn tay 2, chỗ lõm sau khớp bàn ngón (gần Tam Gian LI3).",
+      "indications": "Đau thần kinh tọa, đau lưng cấp, sốt cao ở trẻ em, đau đầu, hen suyễn.",
+      "puncture_guide": "Luôn phối Đảo Mã với Linh Cốt (22.05) — bộ huyệt số 1 của Đổng Thị! (Cấm phụ nữ có thai).",
+      "free_trial": true
+    },
+    {
+      "code": "22.05",
+      "zone": "22",
+      "name_vi": "Linh Cốt",
+      "name_cn": "灵骨",
+      "position": {
+        "x": 0.29824,
+        "y": 0.84743,
+        "z": 0.01128
+      },
+      "location": "Mu bàn tay, ngay góc nhọn giao nhau giữa xương bàn tay 1 và 2 (sau Hợp Cốc LI4 ~1 thốn).",
+      "indications": "Huyệt Đại Bổ Khí số 1 của Đổng Thị: đau thần kinh tọa, đau lưng, liệt nửa người, đau đầu, ù tai, đau bụng kinh.",
+      "puncture_guide": "Châm sâu 1.0–1.5 thốn sát xương (có thể thấu về Trọng Tiên). Phối Đại Bạch (22.04) hiệu quả cắt đau tức thì! (Cấm có thai).",
+      "free_trial": true
+    },
+    {
+      "code": "22.06",
+      "zone": "22",
+      "name_vi": "Trung Bạch",
+      "name_cn": "中白",
+      "position": {
+        "x": 0.26113,
+        "y": 0.82679,
+        "z": 0.00486
+      },
+      "location": "Mu bàn tay, khe xương bàn tay 4–5, sau khớp bàn ngón 0.5 thốn (gần Trung Chử TE3).",
+      "indications": "Đau lưng do Thận hư, đau thần kinh tọa, chóng mặt, mỏi mắt, tiểu đêm, phù chi dưới.",
+      "puncture_guide": "Châm 0.3–0.5 thốn; phối Hạ Bạch (22.07) thành cặp bổ Thận trị đau lưng.",
+      "free_trial": false
+    },
+    {
+      "code": "22.07",
+      "zone": "22",
+      "name_vi": "Hạ Bạch",
+      "name_cn": "下白",
+      "position": {
+        "x": 0.26476,
+        "y": 0.84915,
+        "z": -0.00218
+      },
+      "location": "Mu bàn tay, khe xương bàn tay 4–5, trên Trung Bạch 1 thốn.",
+      "indications": "Đau lưng, răng ê buốt, đau sườn, chóng mặt, suy nhược cơ thể.",
+      "puncture_guide": "Đảo Mã cùng Trung Bạch (22.06).",
+      "free_trial": false
+    },
+    {
+      "code": "22.08",
+      "zone": "22",
+      "name_vi": "Uyển Thuận Nhất",
+      "name_cn": "腕顺一",
+      "position": {
+        "x": 0.24334,
+        "y": 0.82197,
+        "z": 0.01446
+      },
+      "location": "Bờ trụ bàn tay, trước cổ tay 2.5 thốn, sát bờ dưới xương bàn tay 5 (gần Hậu Khê SI3).",
+      "indications": "Bổ Thận cực mạnh: đau thắt lưng, ù tai, đau đầu, mỏi mắt, đau thần kinh tọa, tiểu đêm.",
+      "puncture_guide": "Châm sát xương 0.5–1.0 thốn, phối Uyển Thuận Nhị (22.09).",
+      "free_trial": false
+    },
+    {
+      "code": "22.09",
+      "zone": "22",
+      "name_vi": "Uyển Thuận Nhị",
+      "name_cn": "腕顺二",
+      "position": {
+        "x": 0.24573,
+        "y": 0.83423,
+        "z": 0.01137
+      },
+      "location": "Bờ trụ bàn tay, trước cổ tay 1.5 thốn, trên Uyển Thuận Nhất 1 thốn.",
+      "indications": "Đau thắt lưng, đau vai gáy, chảy máu cam, tiểu khó.",
+      "puncture_guide": "Châm sát xương 0.5–1.0 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "33.01",
+      "zone": "33",
+      "name_vi": "Kỳ Môn",
+      "name_cn": "其门",
+      "position": {
+        "x": 0.2923,
+        "y": 0.9152,
+        "z": -0.00499
+      },
+      "location": "Mặt sau bờ quay cẳng tay, trên cổ tay 2 thốn, sát bờ xương quay.",
+      "indications": "Trĩ nội/ngoại, sa trực tràng, táo bón, đau bụng kinh, viêm niệu đạo.",
+      "puncture_guide": "Châm xiên 0.5–0.8 thốn, phối bộ Tam Kỳ (Kỳ Môn – Kỳ Giác – Kỳ Chính).",
+      "free_trial": false
+    },
+    {
+      "code": "33.02",
+      "zone": "33",
+      "name_vi": "Kỳ Giác",
+      "name_cn": "其角",
+      "position": {
+        "x": 0.28596,
+        "y": 0.95467,
+        "z": -0.01027
+      },
+      "location": "Trên Kỳ Môn 2 thốn (trên cổ tay 4 thốn), dọc đường nối LI5–LI11.",
+      "indications": "Trĩ, táo bón, đau vùng hậu môn trực tràng, đau bụng dưới.",
+      "puncture_guide": "Đảo Mã cùng Kỳ Môn (33.01) & Kỳ Chính (33.03).",
+      "free_trial": false
+    },
+    {
+      "code": "33.03",
+      "zone": "33",
+      "name_vi": "Kỳ Chính",
+      "name_cn": "其正",
+      "position": {
+        "x": 0.28622,
+        "y": 0.99615,
+        "z": -0.01784
+      },
+      "location": "Trên Kỳ Giác 2 thốn (trên cổ tay 6 thốn), chính giữa cẳng tay bờ quay.",
+      "indications": "Trĩ, viêm trực tràng, táo bón mạn tính.",
+      "puncture_guide": "Bộ Tam Kỳ chuyên trị bệnh đại trường & trĩ.",
+      "free_trial": false
+    },
+    {
+      "code": "33.04",
+      "zone": "33",
+      "name_vi": "Hỏa Xuyến",
+      "name_cn": "火串",
+      "position": {
+        "x": 0.26073,
+        "y": 0.93662,
+        "z": -0.02372
+      },
+      "location": "Mặt sau cẳng tay, trên nếp cổ tay 3 thốn (vị trí Chi Câu TE6).",
+      "indications": "Táo bón, hồi hộp tức ngực, đau hông sườn, đau cẳng tay.",
+      "puncture_guide": "Đảo Mã cùng Hỏa Lăng (33.05) & Hỏa Sơn (33.06) trị đau sườn & táo bón.",
+      "free_trial": false
+    },
+    {
+      "code": "33.05",
+      "zone": "33",
+      "name_vi": "Hỏa Lăng",
+      "name_cn": "火陵",
+      "position": {
+        "x": 0.2541,
+        "y": 0.97826,
+        "z": -0.03574
+      },
+      "location": "Mặt sau cẳng tay, trên nếp cổ tay 5 thốn (trên Hỏa Xuyến 2 thốn).",
+      "indications": "Tức ngực, đau thắt ngực, co rút bàn tay.",
+      "puncture_guide": "Châm 0.5–1.0 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "33.06",
+      "zone": "33",
+      "name_vi": "Hỏa Sơn",
+      "name_cn": "火山",
+      "position": {
+        "x": 0.24959,
+        "y": 1.00762,
+        "z": -0.04466
+      },
+      "location": "Mặt sau cẳng tay, trên nếp cổ tay 6.5 thốn (trên Hỏa Lăng 1.5 thốn).",
+      "indications": "Đau ngực, chuột rút, đau cẳng tay.",
+      "puncture_guide": "Châm 0.8–1.2 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "33.08",
+      "zone": "33",
+      "name_vi": "Thủ Ngũ Kim",
+      "name_cn": "手五金",
+      "position": {
+        "x": 0.28698,
+        "y": 1.00605,
+        "z": -0.01776
+      },
+      "location": "Mặt sau ngoài cẳng tay, trên cổ tay 6.5 thốn, bờ ngoài xương quay.",
+      "indications": "Đau thần kinh tọa, đau bụng dưới, tê chân, viêm họng, hóc xương cá.",
+      "puncture_guide": "Luôn phối Đảo Mã với Thủ Thiên Kim (33.09) trị đau thần kinh tọa & họng.",
+      "free_trial": false
+    },
+    {
+      "code": "33.09",
+      "zone": "33",
+      "name_vi": "Thủ Thiên Kim",
+      "name_cn": "手千金",
+      "position": {
+        "x": 0.28539,
+        "y": 1.03791,
+        "z": -0.02162
+      },
+      "location": "Trên Thủ Ngũ Kim 1.5 thốn (trên cổ tay 8 thốn).",
+      "indications": "Đau thần kinh tọa, đau bả vai, viêm amidan, tuyến giáp.",
+      "puncture_guide": "Châm 0.5–1.0 thốn, phối Thủ Ngũ Kim (33.08).",
+      "free_trial": false
+    },
+    {
+      "code": "44.02",
+      "zone": "44",
+      "name_vi": "Chính Tích",
+      "name_cn": "正脊",
+      "position": {
+        "x": 0.25014,
+        "y": 1.18619,
+        "z": -0.02655
+      },
+      "location": "Mặt ngoài cánh tay, trên khuỷu tay 2 thốn (vùng kinh Đại Trường).",
+      "indications": "Đau cột sống, thoái hóa đốt sống cổ – thắt lưng, đau thần kinh tọa.",
+      "puncture_guide": "Phối bộ Chính Tích 1–2–3 Đảo Mã trị đau cột sống.",
+      "free_trial": false
+    },
+    {
+      "code": "44.04",
+      "zone": "44",
+      "name_vi": "Hậu Chùy",
+      "name_cn": "后椎",
+      "position": {
+        "x": 0.2254,
+        "y": 1.2069,
+        "z": -0.07603
+      },
+      "location": "Mặt sau cánh tay, trên mỏm khuỷu 2.5 thốn (vùng cơ tam đầu).",
+      "indications": "Thoái hóa đốt sống, đau lưng, viêm thận.",
+      "puncture_guide": "Châm 0.5–0.8 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "44.06",
+      "zone": "44",
+      "name_vi": "Kiên Trung",
+      "name_cn": "肩中",
+      "position": {
+        "x": 0.21931,
+        "y": 1.38134,
+        "z": 0.00055
+      },
+      "location": "Chính giữa cơ delta, dưới mỏm cùng vai (LI15) 2.5 thốn.",
+      "indications": "Đau khớp gối (châm tay đối bên trị gối cực hay!), liệt nửa người, đau vai, chảy máu cam, xơ cứng động mạch.",
+      "puncture_guide": "Châm 0.8–1.2 thốn; rất nổi tiếng trong phép 'thượng bệnh hạ thủ / đối bên trị đau gối'.",
+      "free_trial": false
+    },
+    {
+      "code": "44.08",
+      "zone": "44",
+      "name_vi": "Nhân Tông",
+      "name_cn": "人宗",
+      "position": {
+        "x": 0.22907,
+        "y": 1.19466,
+        "z": -0.001
+      },
+      "location": "Mặt trước cánh tay, trên nếp khuỷu 3 thốn (giữa cơ nhị đầu).",
+      "indications": "Hồi hộp, khó thở, đau cánh tay, phù nề, vàng da.",
+      "puncture_guide": "Phối Địa Tông (44.09) & Thiên Tông (44.10) thành bộ Tam Tông.",
+      "free_trial": false
+    },
+    {
+      "code": "44.09",
+      "zone": "44",
+      "name_vi": "Địa Tông",
+      "name_cn": "地宗",
+      "position": {
+        "x": 0.22229,
+        "y": 1.24895,
+        "z": 0.00935
+      },
+      "location": "Trên Nhân Tông 3 thốn (trên nếp khuỷu 6 thốn).",
+      "indications": "Cấp cứu suy tim, xơ vữa mạch vành, hồi sức tuần hoàn.",
+      "puncture_guide": "Châm 1.0–1.5 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "44.10",
+      "zone": "44",
+      "name_vi": "Thiên Tông",
+      "name_cn": "天宗(董)",
+      "position": {
+        "x": 0.20263,
+        "y": 1.31782,
+        "z": 0.00346
+      },
+      "location": "Trên Địa Tông 3 thốn (trên nếp khuỷu 9 thốn).",
+      "indications": "Đau cẳng chân, tiểu đường, bệnh phụ khoa.",
+      "puncture_guide": "Châm 1.0–1.5 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "55.01",
+      "zone": "55_66",
+      "name_vi": "Hỏa Bao",
+      "name_cn": "火包",
+      "position": {
+        "x": 0.12897,
+        "y": -0.00656,
+        "z": 0.1034
+      },
+      "location": "Chính giữa nếp gấp đốt 2 mặt gan ngón chân thứ 2.",
+      "indications": "Đau thắt ngực, bệnh tim, nhau thai không ra, đau đầu do gan.",
+      "puncture_guide": "Chích nặn máu hoặc châm 0.1–0.2 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "55.02",
+      "zone": "55_66",
+      "name_vi": "Hoa Cốt Nhất",
+      "name_cn": "花骨一",
+      "position": {
+        "x": 0.08605,
+        "y": -0.00838,
+        "z": 0.0754
+      },
+      "location": "Gan bàn chân, khe xương bàn chân 1–2.",
+      "indications": "Đau mắt, chảy nước mắt, sợ ánh sáng, đau mũi, đau răng.",
+      "puncture_guide": "Châm 0.5–0.8 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "66.03",
+      "zone": "55_66",
+      "name_vi": "Hỏa Ngạnh",
+      "name_cn": "火硬",
+      "position": {
+        "x": 0.09341,
+        "y": 0.03338,
+        "z": 0.07981
+      },
+      "location": "Mu bàn chân, khe xương bàn chân 1–2, sau kẽ ngón 0.5 thốn (gần Hành Gian LR2).",
+      "indications": "Hồi hộp, chóng mặt, đau hàm, nhau thai sót, hoa mắt.",
+      "puncture_guide": "Đảo Mã cùng Hỏa Chủ (66.04) thanh Can hỏa & dưỡng Tâm.",
+      "free_trial": false
+    },
+    {
+      "code": "66.04",
+      "zone": "55_66",
+      "name_vi": "Hỏa Chủ",
+      "name_cn": "火主",
+      "position": {
+        "x": 0.076,
+        "y": 0.05388,
+        "z": 0.04213
+      },
+      "location": "Mu bàn chân, góc giao xương bàn chân 1–2 (sau Thái Xung LR3 ~0.5 thốn).",
+      "indications": "Đau đầu, đau dây thần kinh, bệnh tim, đau dạ dày, đau bụng kinh, khó sinh, đau vai tay.",
+      "puncture_guide": "Huyệt lớn của Đổng Thị (tương tự Linh Cốt ở chân)! Châm 0.5–0.8 thốn (cấm có thai).",
+      "free_trial": false
+    },
+    {
+      "code": "66.05",
+      "zone": "55_66",
+      "name_vi": "Môn Kim",
+      "name_cn": "门金",
+      "position": {
+        "x": 0.10812,
+        "y": 0.0455,
+        "z": 0.06256
+      },
+      "location": "Mu bàn chân, góc giao xương bàn chân 2–3 (gần Hãm Cốc ST43).",
+      "indications": "Viêm dạ dày ruột cấp/mạn, tiêu chảy, đau nửa đầu (Migraine), đau bụng kinh, nghẹt mũi.",
+      "puncture_guide": "Đặc trị đau đầu & bệnh tiêu hóa! Châm 0.5–0.8 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "66.06",
+      "zone": "55_66",
+      "name_vi": "Mộc Lưu",
+      "name_cn": "木留",
+      "position": {
+        "x": 0.13633,
+        "y": 0.0215,
+        "z": 0.05519
+      },
+      "location": "Mu bàn chân, khe xương bàn chân 3–4, sau kẽ ngón 2.5 thốn.",
+      "indications": "Bạch cầu giảm, bệnh gan, tiêu hóa kém, đau nhức khớp, tê chân.",
+      "puncture_guide": "Phối Mộc Đẩu (66.07) Đảo Mã trị bệnh Can Tỳ.",
+      "free_trial": false
+    },
+    {
+      "code": "66.07",
+      "zone": "55_66",
+      "name_vi": "Mộc Đẩu",
+      "name_cn": "木斗",
+      "position": {
+        "x": 0.1315,
+        "y": 0.02258,
+        "z": 0.06674
+      },
+      "location": "Mu bàn chân, khe xương bàn chân 3–4, sau kẽ ngón 1.5 thốn.",
+      "indications": "Bệnh Tỳ Vị, bệnh gan, mệt mỏi suy nhược.",
+      "puncture_guide": "Châm 0.3–0.5 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "66.09",
+      "zone": "55_66",
+      "name_vi": "Thủy Khúc",
+      "name_cn": "水曲",
+      "position": {
+        "x": 0.12398,
+        "y": 0.04264,
+        "z": 0.01301
+      },
+      "location": "Mu bàn chân, khe xương bàn chân 4–5, sau Túc Lâm Khấp (GB41) ~1 thốn.",
+      "indications": "Đau thắt lưng, phù tứ chi, đau cổ vai gáy, đau thần kinh tọa.",
+      "puncture_guide": "Châm 0.5–0.8 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "77.01",
+      "zone": "77",
+      "name_vi": "Chính Cân",
+      "name_cn": "正筋",
+      "position": {
+        "x": 0.09562,
+        "y": 0.1135,
+        "z": -0.07774
+      },
+      "location": "Chính giữa gân gót (Achilles), trên gót chân 3.5 thốn.",
+      "indications": "Đau cứng cổ gáy, thoái hóa đốt sống cổ/thắt lưng, chấn thương sọ não, đau lưng.",
+      "puncture_guide": "Châm xuyên qua gân gót 0.5–0.8 thốn, Đảo Mã cùng Chính Tông (77.02) — cực mạnh trị đau cổ gáy!",
+      "free_trial": false
+    },
+    {
+      "code": "77.02",
+      "zone": "77",
+      "name_vi": "Chính Tông",
+      "name_cn": "正宗",
+      "position": {
+        "x": 0.09082,
+        "y": 0.14553,
+        "z": -0.08042
+      },
+      "location": "Chính giữa gân gót, trên Chính Cân (77.01) 2 thốn.",
+      "indications": "Cứng gáy, đau cột sống, đau thần kinh tọa.",
+      "puncture_guide": "Luôn phối Đảo Mã với Chính Cân (77.01).",
+      "free_trial": false
+    },
+    {
+      "code": "77.05",
+      "zone": "77",
+      "name_vi": "Tam Trọng Nhất",
+      "name_cn": "三重一",
+      "position": {
+        "x": 0.10834,
+        "y": 0.12155,
+        "z": -0.03361
+      },
+      "location": "Mặt ngoài cẳng chân, trên mắt cá ngoài 3 thốn, dịch ra trước 1 thốn.",
+      "indications": "Cường giáp, bướu cổ, trúng phong liệt nửa người, đau nửa đầu, u xơ, viêm hạch.",
+      "puncture_guide": "Châm 1.0–1.5 thốn, phối bộ Tam Trọng 1–2–3 Đảo Mã phá ứ tiêu kết.",
+      "free_trial": false
+    },
+    {
+      "code": "77.06",
+      "zone": "77",
+      "name_vi": "Tam Trọng Nhị",
+      "name_cn": "三重二",
+      "position": {
+        "x": 0.11295,
+        "y": 0.16597,
+        "z": -0.03201
+      },
+      "location": "Trên Tam Trọng Nhất (77.05) 2 thốn (trên mắt cá ngoài 5 thốn).",
+      "indications": "Trúng phong, liệt mặt, u tuyến giáp, viêm gan, đau nửa đầu.",
+      "puncture_guide": "Châm 1.0–1.5 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "77.07",
+      "zone": "77",
+      "name_vi": "Tam Trọng Tam",
+      "name_cn": "三重三",
+      "position": {
+        "x": 0.12072,
+        "y": 0.21078,
+        "z": -0.02913
+      },
+      "location": "Trên Tam Trọng Nhị (77.06) 2 thốn (trên mắt cá ngoài 7 thốn).",
+      "indications": "Phá huyết ứ, bệnh não, liệt nửa người, u hạch.",
+      "puncture_guide": "Châm 1.0–1.5 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "77.08",
+      "zone": "77",
+      "name_vi": "Tứ Hoa Thượng",
+      "name_cn": "四花上",
+      "position": {
+        "x": 0.09694,
+        "y": 0.36734,
+        "z": 0.00518
+      },
+      "location": "Dưới Độc Tỵ (ST35) 3 thốn, sát bờ ngoài xương chày (vị trí Túc Tam Lý ST36).",
+      "indications": "Hen suyễn, đau răng, hồi hộp, bệnh tim, đau dạ dày, đau vai cánh tay.",
+      "puncture_guide": "Phối bộ Tứ Hoa Thượng – Trung – Hạ trị bệnh Tâm Phế Vị mạn tính.",
+      "free_trial": false
+    },
+    {
+      "code": "77.09",
+      "zone": "77",
+      "name_vi": "Tứ Hoa Trung",
+      "name_cn": "四花中",
+      "position": {
+        "x": 0.09751,
+        "y": 0.26918,
+        "z": 0.00528
+      },
+      "location": "Dưới Tứ Hoa Thượng 4.5 thốn (dưới ST35 7.5 thốn), sát bờ ngoài xương chày.",
+      "indications": "Hen suyễn, đau nhãn cầu, bệnh tim, xơ cứng động mạch, đau dạ dày.",
+      "puncture_guide": "Châm 1.5–2.0 thốn hoặc chích lể nặn máu trị bệnh tim phổi mạn!",
+      "free_trial": false
+    },
+    {
+      "code": "77.11",
+      "zone": "77",
+      "name_vi": "Tứ Hoa Hạ",
+      "name_cn": "四花下",
+      "position": {
+        "x": 0.0918,
+        "y": 0.16506,
+        "z": -0.01385
+      },
+      "location": "Dưới Tứ Hoa Trung 5 thốn (dưới ST35 12.5 thốn), sát bờ ngoài xương chày.",
+      "indications": "Viêm ruột, đầy bụng, phù thũng, nghiến răng.",
+      "puncture_guide": "Châm 0.8–1.2 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "77.18",
+      "zone": "77",
+      "name_vi": "Thận Quan (Thiên Hoàng Phó)",
+      "name_cn": "肾关",
+      "position": {
+        "x": 0.0447,
+        "y": 0.31771,
+        "z": -0.02804
+      },
+      "location": "Mặt trong cẳng chân, dưới Âm Lăng Tuyền (SP9) 1.5 thốn, sát bờ sau xương chày.",
+      "indications": "Huyệt Bổ Thận Đệ Nhất của Đổng Thị: đau lưng, tiểu đêm, đái tháo đường, đau khớp vai (châm đối bên!), trào ngược dạ dày, hoa mắt chóng mặt.",
+      "puncture_guide": "Châm thẳng 1.0–1.5 thốn sát bờ xương chày; phối Địa Hoàng (77.19) & Nhân Hoàng (77.21) thành bộ Hạ Tam Hoàng!",
+      "free_trial": false
+    },
+    {
+      "code": "77.19",
+      "zone": "77",
+      "name_vi": "Địa Hoàng",
+      "name_cn": "地皇",
+      "position": {
+        "x": 0.05297,
+        "y": 0.24763,
+        "z": -0.03294
+      },
+      "location": "Mặt trong cẳng chân, trên mắt cá trong 7 thốn, sát bờ sau xương chày.",
+      "indications": "Thận hư, đái tháo đường, tiểu đêm, đau lưng, phù chân, rối loạn kinh nguyệt.",
+      "puncture_guide": "Nằm trong bộ Hạ Tam Hoàng (77.18 – 77.19 – 77.21). (Cấm có thai).",
+      "free_trial": false
+    },
+    {
+      "code": "77.21",
+      "zone": "77",
+      "name_vi": "Nhân Hoàng",
+      "name_cn": "人皇",
+      "position": {
+        "x": 0.06512,
+        "y": 0.14008,
+        "z": -0.03592
+      },
+      "location": "Mặt trong cẳng chân, trên mắt cá trong 3 thốn (vị trí Tam Âm Giao SP6).",
+      "indications": "Tiểu đêm, di tinh, đau lưng, đái tháo đường, bệnh phụ khoa, mất ngủ.",
+      "puncture_guide": "Huyệt cuối của bộ Hạ Tam Hoàng. (Cấm phụ nữ có thai).",
+      "free_trial": false
+    },
+    {
+      "code": "88.01",
+      "zone": "88",
+      "name_vi": "Thông Quan",
+      "name_cn": "通关",
+      "position": {
+        "x": 0.10279,
+        "y": 0.56455,
+        "z": 0.04513
+      },
+      "location": "Chính giữa mặt trước đùi, trên bờ trên xương bánh chè 5 thốn.",
+      "indications": "Bệnh tim, đau thắt ngực, hồi hộp, chóng mặt, đau dạ dày, liệt nửa người.",
+      "puncture_guide": "Bộ Thông Quan – Thông Sơn – Thông Thiên hoạt huyết dưỡng Tâm cực mạnh!",
+      "free_trial": false
+    },
+    {
+      "code": "88.02",
+      "zone": "88",
+      "name_vi": "Thông Sơn",
+      "name_cn": "通山",
+      "position": {
+        "x": 0.10375,
+        "y": 0.6203,
+        "z": 0.05993
+      },
+      "location": "Chính giữa mặt trước đùi, trên Thông Quan (88.01) 2 thốn (trên bánh chè 7 thốn).",
+      "indications": "Bệnh mạch vành, hở van tim, đau đầu gối, tê chân.",
+      "puncture_guide": "Châm 1.0–1.5 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "88.03",
+      "zone": "88",
+      "name_vi": "Thông Thiên",
+      "name_cn": "通天(董)",
+      "position": {
+        "x": 0.09232,
+        "y": 0.68513,
+        "z": 0.05876
+      },
+      "location": "Chính giữa mặt trước đùi, trên Thông Sơn (88.02) 2 thốn (trên bánh chè 9 thốn).",
+      "indications": "Tăng huyết áp, bệnh tim, phù chi dưới, di chứng tai biến.",
+      "puncture_guide": "Châm 1.0–1.5 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "88.12",
+      "zone": "88",
+      "name_vi": "Minh Hoàng",
+      "name_cn": "明黄",
+      "position": {
+        "x": 0.03387,
+        "y": 0.63102,
+        "z": 0.02049
+      },
+      "location": "Chính giữa đường dọc mặt trong đùi (điểm giữa từ gối trong lên nếp bẹn).",
+      "indications": "Huyệt chính bộ Thượng Tam Hoàng: viêm gan, xơ gan, gan nhiễm mỡ, đau hông sườn, mất ngủ, mỏi mắt, đau lưng.",
+      "puncture_guide": "Châm 1.5–2.5 thốn, phối Thiên Hoàng (88.13) & Kỳ Hoàng (88.14) Đảo Mã sơ Can lợi Đởm.",
+      "free_trial": false
+    },
+    {
+      "code": "88.13",
+      "zone": "88",
+      "name_vi": "Thiên Hoàng (Đùi)",
+      "name_cn": "天黄",
+      "position": {
+        "x": 0.03923,
+        "y": 0.70475,
+        "z": 0.03005
+      },
+      "location": "Mặt trong đùi, trên Minh Hoàng (88.12) 3 thốn.",
+      "indications": "Viêm gan, gan nhiễm mỡ, bệnh túi mật, đau sườn, mất ngủ.",
+      "puncture_guide": "Châm 1.5–2.5 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "88.14",
+      "zone": "88",
+      "name_vi": "Kỳ Hoàng",
+      "name_cn": "其黄",
+      "position": {
+        "x": 0.02999,
+        "y": 0.55724,
+        "z": 0.00906
+      },
+      "location": "Mặt trong đùi, dưới Minh Hoàng (88.12) 3 thốn.",
+      "indications": "Bệnh gan mật, vàng da, đau nhức khớp, chóng mặt.",
+      "puncture_guide": "Châm 1.5–2.0 thốn.",
+      "free_trial": false
+    },
+    {
+      "code": "1010.01",
+      "zone": "99_1010",
+      "name_vi": "Chính Hội",
+      "name_cn": "正会",
+      "position": {
+        "x": 0.0,
+        "y": 1.75273,
+        "z": -0.01147
+      },
+      "location": "Chính giữa đỉnh đầu (vị trí Bách Hội GV20).",
+      "indications": "Trúng phong liệt nửa người, run tay chân (Parkinson), đau đầu, mất ngủ, trẻ em kinh phong.",
+      "puncture_guide": "Châm ngang 0.3–0.5 thốn, thường phối Tiền Hội & Hậu Hội Đảo Mã.",
+      "free_trial": false
+    },
+    {
+      "code": "1010.08",
+      "zone": "99_1010",
+      "name_vi": "Trấn Tĩnh",
+      "name_cn": "镇静",
+      "position": {
+        "x": 0.0,
+        "y": 1.65695,
+        "z": 0.08615
+      },
+      "location": "Trên Ấn Đường (GV24+) 0.3 thốn, chính giữa đường giữa trán.",
+      "indications": "Mất ngủ, rối loạn lo âu, hồi hộp, trẻ em khóc đêm, đau đầu trán.",
+      "puncture_guide": "Châm ngang hướng xuống 0.3–0.5 thốn an thần cực nhanh.",
+      "free_trial": false
+    },
+    {
+      "code": "1010.13",
+      "zone": "99_1010",
+      "name_vi": "Mã Kim Thủy",
+      "name_cn": "马金水",
+      "position": {
+        "x": 0.04893,
+        "y": 1.5979,
+        "z": 0.06732
+      },
+      "location": "Chỗ lõm bờ dưới xương gò má (gần Quyền Liêu SI18).",
+      "indications": "Sỏi thận, đau lưng cấp (cấp cứu đau thắt lưng!), viêm mũi, đau thần kinh tọa.",
+      "puncture_guide": "Châm 0.3–0.5 thốn; phối Mã Khoái Thủy (1010.14) Đảo Mã trị sỏi thận & đau lưng cấp.",
+      "free_trial": false
+    }
+  ]
+}

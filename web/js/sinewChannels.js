@@ -167,6 +167,7 @@ async function activateSinew(sinew) {
   const api = window.__newAtlasApi;
   if (!api) return;
   if (typeof window.__exitTriggerMode === "function") window.__exitTriggerMode();
+  if (typeof window.__exitDongshiMode === "function") window.__exitDongshiMode();
   const loaded = await api.loadMuscles();
   if (!loaded) return;
 
