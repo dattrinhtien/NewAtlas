@@ -51,6 +51,41 @@ export function exitDongshiMode() {
   if (banner) banner.style.display = 'none';
 }
 
+
+function openDongshiDrawer(pt) {
+  const api = window.__newAtlasApi;
+  if (!api || !api.openCustomDrawer || !pt) return;
+  const zoneObj = ZONES.find((z) => z.id === pt.zone);
+  const zoneLabel = zoneObj ? zoneObj.label : pt.zone;
+  const html = `
+    <div class="point-detail-card">
+      <div class="detail-header">
+        <div class="detail-badge-row">
+          <span class="detail-code-badge" style="background:linear-gradient(135deg,#9333ea,#7e22ce);color:#fff;">${pt.code}</span>
+          <span class="detail-meridian-badge" style="color:#d8b4fe;">Đổng Thị Kỳ Huyệt • Phân khu ${zoneLabel}</span>
+        </div>
+        <div class="detail-title">
+          <h2>${pt.name_vi}</h2>
+          <span class="detail-cn-name">${pt.name_cn}</span>
+        </div>
+      </div>
+      <div class="detail-section">
+        <div class="section-title">📍 Vị trí giải phẫu</div>
+        <p>${pt.location}</p>
+      </div>
+      <div class="detail-section">
+        <div class="section-title">🩺 Chủ trị lâm sàng</div>
+        <p>${pt.indications}</p>
+      </div>
+      <div class="detail-section">
+        <div class="section-title">💉 Kỹ thuật châm &amp; Phối Đảo Mã</div>
+        <p>${pt.puncture_guide}</p>
+      </div>
+    </div>
+  `;
+  api.openCustomDrawer(html);
+}
+
 function showPointsOn3D(pointsList, bannerLabel) {
   const api = window.__newAtlasApi;
   if (!api || !pointsList.length) return;
@@ -68,7 +103,9 @@ function showPointsOn3D(pointsList, bannerLabel) {
     const sides = Math.abs(x) < 0.005 ? [1] : [1, -1];
     sides.forEach((s) => {
       const m = api.createKnotMesh(x * s, y, z, '#a855f7');
-      m.scale.set(1.05, 1.05, 1.05);
+      m.scale.set(1.12, 1.12, 1.12);
+      m.userData.dongshiPoint = pt;
+      m.traverse((ch) => { ch.userData.dongshiPoint = pt; });
       scene.add(m);
       dsMarkers.push(m);
     });
@@ -251,6 +288,7 @@ export async function renderDongshiTab() {
         activeCode = pt.code;
         activeComboId = null;
         showPointsOn3D([pt], `🟣 Đổng Thị ${pt.code} — ${pt.name_vi}`);
+        openDongshiDrawer(pt);
       }
     });
 
@@ -263,7 +301,30 @@ export async function renderDongshiTab() {
   });
 }
 
+function setupCanvasClickIntercept() {
+  const canvas = document.getElementById('threeCanvas');
+  if (!canvas || canvas.dataset.dsBound) return;
+  canvas.dataset.dsBound = '1';
+  canvas.addEventListener('click', (e) => {
+    if (!dsMarkers.length) return;
+    const api = window.__newAtlasApi;
+    if (!api || !api.raycastObjects) return;
+    const hits = api.raycastObjects(e.clientX, e.clientY, dsMarkers);
+    if (hits && hits.length > 0) {
+      const pt = hits[0].object?.userData?.dongshiPoint;
+      if (pt) {
+        e.stopImmediatePropagation();
+        e.stopPropagation();
+        e.preventDefault();
+        activeCode = pt.code;
+        openDongshiDrawer(pt);
+      }
+    }
+  }, true);
+}
+
 function initDongshiModule() {
+  setupCanvasClickIntercept();
   window.__refreshDongshiTab = () => renderDongshiTab();
   window.__exitDongshiMode = () => exitDongshiMode();
 
