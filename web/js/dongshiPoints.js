@@ -9,6 +9,8 @@ let activeComboId = null;
 let activeZone = 'all';
 let dsSearch = '';
 let dsMarkers = [];
+let dsLabelEls = [];
+let dsRafId = null;
 
 const ZONES = [
   { id: 'all', label: 'Tất cả' },
@@ -36,11 +38,40 @@ async function ensureDsData() {
   }
 }
 
+function clearDsLabels() {
+  if (dsRafId) { cancelAnimationFrame(dsRafId); dsRafId = null; }
+  dsLabelEls.forEach(({ el }) => el.remove());
+  dsLabelEls = [];
+}
+
 function clearDsMarkers() {
+  clearDsLabels();
   const scene = window.__newAtlasApi?.getScene();
   if (!scene) return;
   dsMarkers.forEach((m) => scene.remove(m));
   dsMarkers = [];
+}
+
+function startDsLabelLoop() {
+  if (dsRafId) cancelAnimationFrame(dsRafId);
+  const tick = () => {
+    const api = window.__newAtlasApi;
+    if (!api || !api.projectToScreen || dsLabelEls.length === 0) {
+      dsRafId = null;
+      return;
+    }
+    for (const item of dsLabelEls) {
+      const scr = api.projectToScreen(item.x, item.y, item.z);
+      if (!scr) {
+        item.el.style.display = 'none';
+      } else {
+        item.el.style.display = 'inline-flex';
+        item.el.style.transform = `translate3d(${scr.x + 10}px, ${scr.y - 12}px, 0)`;
+      }
+    }
+    dsRafId = requestAnimationFrame(tick);
+  };
+  dsRafId = requestAnimationFrame(tick);
 }
 
 export function exitDongshiMode() {
@@ -101,6 +132,7 @@ function showPointsOn3D(pointsList, bannerLabel) {
     const { x, y, z } = pt.position;
     sx += x; sy += y; sz += z;
     const sides = Math.abs(x) < 0.005 ? [1] : [1, -1];
+    const vp = document.getElementById('canvasContainer');
     sides.forEach((s) => {
       const m = api.createKnotMesh(x * s, y, z, '#a855f7');
       m.scale.set(1.12, 1.12, 1.12);
@@ -108,9 +140,18 @@ function showPointsOn3D(pointsList, bannerLabel) {
       m.traverse((ch) => { ch.userData.dongshiPoint = pt; });
       scene.add(m);
       dsMarkers.push(m);
+      if (s === 1 && vp) {
+        const el = document.createElement('div');
+        el.className = 'ds-3d-label';
+        el.innerHTML = `<span class="ds-3d-code">${pt.code}</span><span>${pt.name_vi}</span>`;
+        vp.appendChild(el);
+        dsLabelEls.push({ el, x: x * s, y, z });
+      }
     });
   });
 
+  if (dsLabelEls.length > 0) startDsLabelLoop();
+  api.closeDrawer && api.closeDrawer();
   const cx = sx / pointsList.length;
   const cy = sy / pointsList.length;
   const cz = sz / pointsList.length;
@@ -214,6 +255,7 @@ export async function renderDongshiTab() {
     const isExpanded = activeCode === pt.code;
     const card = document.createElement('div');
     card.className = `special-group-card special-accordion-card ds-card ${isExpanded ? 'active-group' : 'collapsed'}`;
+    card.dataset.code = pt.code;
 
     const badge = !vip
       ? (pt.free_trial ? '<span class="free-trial-tag">🆓 Dùng thử</span>' : '<span class="vip-lock-tag">🔒 VIP</span>')
@@ -288,7 +330,6 @@ export async function renderDongshiTab() {
         activeCode = pt.code;
         activeComboId = null;
         showPointsOn3D([pt], `🟣 Đổng Thị ${pt.code} — ${pt.name_vi}`);
-        openDongshiDrawer(pt);
       }
     });
 
@@ -317,7 +358,10 @@ function setupCanvasClickIntercept() {
         e.stopPropagation();
         e.preventDefault();
         activeCode = pt.code;
-        openDongshiDrawer(pt);
+        renderDongshiTab().then(() => {
+          const targetCard = document.querySelector(`.ds-card[data-code="${pt.code}"]`);
+          targetCard?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
       }
     }
   }, true);
