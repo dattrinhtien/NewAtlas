@@ -14,7 +14,7 @@ let dermLabelRaf = null;
 
 async function ensureDermData() {
   if (biboList.length > 0) return;
-  const res = await fetch('/data/dermatomes_bibo.json?v=master_z88');
+  const res = await fetch('/data/dermatomes_bibo.json?v=master_z89');
   if (res.ok) {
     const json = await res.json();
     biboList = json.bibo || [];
@@ -71,7 +71,7 @@ function startDermLabelLoop() {
     }
     dermLabelEls.forEach((o) => {
       const p = api.projectToScreen(o.x, o.y, o.z);
-      if (p && p.visible) {
+      if (p) {
         o.el.style.display = 'inline-flex';
         o.el.style.left = `${Math.round(p.x + 12)}px`;
         o.el.style.top = `${Math.round(p.y - 12)}px`;
