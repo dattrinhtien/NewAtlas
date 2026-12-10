@@ -1,6 +1,6 @@
 /**
- * 6 KỲ KINH BÁT MẠCH (Ngoài Nhâm – Đốc) 3D — Gộp trực tiếp vào cuối Tab "Kinh Lạc"
- * (Bỏ 15 Lạc Mạch vì đã có 12 Nguyên & 15 Lạc trong tab Đặc Hiệu)
+ * KỲ KINH BÁT MẠCH (8 Mạch: Nhâm, Đốc + 6 Kỳ Kinh đa nhánh chuẩn Linh Khu / Tố Vấn)
+ * Gộp trực tiếp vào Tab "Kinh Lạc" — NewAtlas / yhoc3d
  */
 
 let evData = [];
@@ -11,7 +11,7 @@ let extraRaf = null;
 
 async function ensureExtraData() {
   if (evData.length > 0) return;
-  const res = await fetch('/data/extra_meridians.json?v=master_z95');
+  const res = await fetch('/data/extra_meridians.json?v=master_z97');
   if (res.ok) {
     const j = await res.json();
     evData = j.extra_vessels || [];
@@ -59,62 +59,84 @@ function startExtraLabelLoop() {
   extraRaf = requestAnimationFrame(tick);
 }
 
-function render3DPath(api, codes, color, labelCodes) {
+function renderExtraVessel3D(api, ev) {
   if (typeof window.__exitSinewMode === 'function') window.__exitSinewMode();
   if (typeof window.__exitTriggerMode === 'function') window.__exitTriggerMode();
   if (typeof window.__exitDongshiMode === 'function') window.__exitDongshiMode();
   if (typeof window.__exitDermMode === 'function') window.__exitDermMode();
-  if (typeof window.__exitMicroAnatomyMode === 'function') window.__exitMicroAnatomyMode();
   clearExtra3D();
 
   const scene = api.getScene();
   const ptMap = new Map((api.getAcupoints() || []).map((p) => [p.code, p]));
   const vp = document.getElementById('canvasContainer');
-  const validPts = codes.map((c) => ptMap.get(c)).filter((p) => p && p.position);
-  if (!scene || !validPts.length) return;
+  const branches = ev.branches || [{ type: 'main', points: ev.points || [] }];
+  const labelCodes = ev.label_points || [ev.master_point];
+  if (!scene) return;
 
-  [1, -1].forEach((s) => {
-    const pathPts = validPts.map((p) => [
-      Math.abs(p.position.x) < 0.005 ? 0 : Math.abs(p.position.x) * s,
-      p.position.y,
-      p.position.z
-    ]);
-    if (pathPts.length >= 2 && api.createCurveTube) {
-      const tube = api.createCurveTube(pathPts, 0.0046, color, 0.92);
-      scene.add(tube);
-      extraMeshes.push(tube);
-    }
-    validPts.forEach((p, idx) => {
-      const px = pathPts[idx][0], py = pathPts[idx][1], pz = pathPts[idx][2];
-      const isKey = labelCodes.includes(p.code);
-      const km = api.createKnotMesh(px, py, pz, isKey ? '#facc15' : color);
-      km.scale.set(isKey ? 1.1 : 0.72, isKey ? 1.1 : 0.72, isKey ? 1.1 : 0.72);
-      scene.add(km);
-      extraMeshes.push(km);
+  const addedLabels = new Set();
+  const addedKnots = new Set();
 
-      if (s === 1 && isKey && vp) {
-        const el = document.createElement('div');
-        el.className = 'ds-3d-label';
-        el.style.pointerEvents = 'auto';
-        el.style.cursor = 'pointer';
-        el.style.borderColor = color;
-        el.innerHTML = `<span class="ds-3d-code" style="background:${color};color:#0f172a;">${p.code}</span><span>${p.name_vi || p.code}</span>`;
-        el.addEventListener('click', (ev) => {
-          ev.stopPropagation();
-          ev.preventDefault();
-          api.focusPoint(p.code);
-        });
-        vp.appendChild(el);
-        extraLabelEls.push({ el, x: px, y: py, z: pz });
+  branches.forEach((br) => {
+    const isMain = br.type !== 'sub';
+    const validPts = (br.points || []).map((c) => ptMap.get(c)).filter((p) => p && p.position);
+    if (!validPts.length) return;
+
+    const isMidlineOnly = validPts.every((p) => Math.abs(p.position.x) < 0.008);
+    const sides = isMidlineOnly ? [1] : [1, -1];
+
+    sides.forEach((s) => {
+      const pathPts = validPts.map((p) => [
+        Math.abs(p.position.x) < 0.005 ? 0 : Math.abs(p.position.x) * s,
+        p.position.y,
+        p.position.z
+      ]);
+      if (pathPts.length >= 2 && api.createCurveTube) {
+        const tube = api.createCurveTube(pathPts, isMain ? 0.0048 : 0.0030, ev.color, isMain ? 0.94 : 0.56);
+        scene.add(tube);
+        extraMeshes.push(tube);
       }
+
+      validPts.forEach((p, idx) => {
+        const px = pathPts[idx][0], py = pathPts[idx][1], pz = pathPts[idx][2];
+        const knotKey = `${p.code}_${px >= 0 ? 1 : -1}`;
+        const isKey = labelCodes.includes(p.code);
+        if (!addedKnots.has(knotKey) && (isMain || isKey)) {
+          addedKnots.add(knotKey);
+          const km = api.createKnotMesh(px, py, pz, isKey ? '#facc15' : ev.color);
+          const sc = isKey ? 1.05 : 0.65;
+          km.scale.set(sc, sc, sc);
+          scene.add(km);
+          extraMeshes.push(km);
+        }
+
+        if (s === 1 && isKey && vp && !addedLabels.has(p.code)) {
+          addedLabels.add(p.code);
+          const el = document.createElement('div');
+          el.className = 'ds-3d-label';
+          el.style.pointerEvents = 'auto';
+          el.style.cursor = 'pointer';
+          el.style.borderColor = ev.color;
+          el.innerHTML = `<span class="ds-3d-code" style="background:${ev.color};color:#0f172a;">${p.code}</span><span>${p.name_vi || p.code}</span>`;
+          el.addEventListener('click', (evClick) => {
+            evClick.stopPropagation();
+            evClick.preventDefault();
+            api.focusPoint(p.code);
+          });
+          vp.appendChild(el);
+          extraLabelEls.push({ el, x: px, y: py, z: pz });
+        }
+      });
     });
   });
 
   if (extraLabelEls.length > 0) startExtraLabelLoop();
 
-  const mid = validPts[Math.floor(validPts.length / 2)].position;
-  const zDir = mid.z >= -0.02 ? 1 : -1;
-  api.tweenCamera([0, mid.y, 0], [0.35, Math.min(1.6, mid.y + 0.08), zDir * 2.15]);
+  // Camera framing: bao quát toàn thân cho Mạch Xung / Kiều / Duy, cận eo cho Đới Mạch
+  if (ev.id === 'ev_dai') {
+    api.tweenCamera([0, 0.98, 0], [0.55, 1.06, 1.55]);
+  } else {
+    api.tweenCamera([0, 0.95, 0], [0.42, 1.05, 2.55]);
+  }
 }
 
 async function renderExtraVesselsSection() {
@@ -147,15 +169,12 @@ async function renderExtraVesselsSection() {
     mainList.parentElement.insertBefore(h12, mainList);
   }
 
-  wrap.innerHTML = `<div style="font-size:11px;font-weight:800;color:#7dd3fc;letter-spacing:0.4px;text-transform:uppercase;padding:0 2px;">☯️ Kỳ Kinh Bát Mạch (8 Mạch)</div>`;
+  const cvCard = (mainList && mainList.querySelector('.meridian-card[data-id="CV"]')) || wrap.querySelector('.meridian-card[data-id="CV"]');
+  const gvCard = (mainList && mainList.querySelector('.meridian-card[data-id="GV"]')) || wrap.querySelector('.meridian-card[data-id="GV"]');
 
-  // Di chuyển nguyên vẹn 2 thẻ Mạch Nhâm (CV) & Mạch Đốc (GV) từ danh sách 14 kinh xuống đầu nhóm Kỳ Kinh Bát Mạch
-  if (mainList) {
-    ['CV', 'GV'].forEach((code) => {
-      const cardEl = mainList.querySelector(`.meridian-card[data-id="${code}"]`) || document.querySelector(`#extraVesselsMergedSection .meridian-card[data-id="${code}"]`);
-      if (cardEl) wrap.appendChild(cardEl);
-    });
-  }
+  wrap.innerHTML = `<div style="font-size:11px;font-weight:800;color:#7dd3fc;letter-spacing:0.4px;text-transform:uppercase;padding:0 2px;">☯️ Kỳ Kinh Bát Mạch (8 Mạch)</div>`;
+  if (cvCard) wrap.appendChild(cvCard);
+  if (gvCard) wrap.appendChild(gvCard);
 
   evData.forEach((ev) => {
     const canAccess = vip || ev.free_trial;
@@ -164,10 +183,13 @@ async function renderExtraVesselsSection() {
     card.className = `special-group-card special-accordion-card sinew-card ${isExp ? 'active-group' : 'collapsed'}`;
     card.style.setProperty('--sinew-color', ev.color);
     const badge = !vip ? (ev.free_trial ? '<span class="free-trial-tag">🆓 Dùng thử</span>' : '<span class="vip-lock-tag">🔒 VIP</span>') : '';
+    const branchListHtml = (ev.branches || []).map((b) =>
+      `<div style="font-size:11px;margin-top:3px;color:${b.type === 'sub' ? '#94a3b8' : '#e2e8f0'};">${b.type === 'sub' ? '┄' : '━'} ${b.label}</div>`
+    ).join('');
 
     const bodyHtml = canAccess
       ? `
-        <div class="sinew-block"><div class="sinew-block-title">🗺️ Lộ trình Kỳ Kinh 3D:</div><p>${ev.pathway}</p></div>
+        <div class="sinew-block"><div class="sinew-block-title">🗺️ Phân nhánh Lộ trình 3D (${(ev.branches || []).length} nhánh):</div><p>${ev.pathway}</p>${branchListHtml}</div>
         <div class="sinew-block sinew-pathology"><div class="sinew-block-title">🩺 Chứng bệnh chủ trị:</div><p>${ev.clinical}</p></div>
         <div class="sinew-block sinew-treatment"><div class="sinew-block-title">☯️ Bát Mạch Giao Hội &amp; Huyệt trọng yếu:</div><p>${ev.treatment}</p>
           <div class="tp-points-wrap" style="margin-top:6px;">
@@ -176,7 +198,7 @@ async function renderExtraVesselsSection() {
           </div>
         </div>
       `
-      : `<div class="vip-feature-gate"><div class="vip-gate-icon">👑</div><div class="vip-gate-title">Kỳ Kinh Bát Mạch 3D</div><div class="vip-gate-desc">Mở khóa lộ trình 3D của <strong>${ev.name_vi}</strong> dành cho tài khoản VIP.</div><button type="button" class="btn-unlock-feature btn-unlock-ev">⭐ Mở Khóa VIP (299k/Năm)</button></div>`;
+      : `<div class="vip-feature-gate"><div class="vip-gate-icon">👑</div><div class="vip-gate-title">Kỳ Kinh Bát Mạch 3D</div><div class="vip-gate-desc">Mở khóa lộ trình đa nhánh 3D của <strong>${ev.name_vi}</strong> dành cho tài khoản VIP.</div><button type="button" class="btn-unlock-feature btn-unlock-ev">⭐ Mở Khóa VIP (299k/Năm)</button></div>`;
 
     card.innerHTML = `
       <div class="special-accordion-header">
@@ -208,8 +230,7 @@ async function renderExtraVesselsSection() {
       card.querySelector('.special-acc-arrow').textContent = '▾';
       if (canAccess) {
         activeExtraId = ev.id;
-        const labels = [ev.master_point, ev.points[0], ev.points[ev.points.length - 1]];
-        render3DPath(api, ev.points, ev.color, labels);
+        renderExtraVessel3D(api, ev);
       }
     });
 

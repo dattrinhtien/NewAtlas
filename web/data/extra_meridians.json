@@ -7,39 +7,110 @@
       "master_point": "SP4",
       "coupled_point": "PC6",
       "color": "#ec4899",
-      "points": [
-        "CV1",
+      "label_points": [
+        "ST30",
         "KI11",
-        "KI12",
-        "KI13",
-        "KI14",
-        "KI15",
         "KI16",
-        "KI17",
-        "KI18",
-        "KI19",
-        "KI20",
-        "KI21"
+        "CV24",
+        "KI1"
       ],
-      "pathway": "Khởi từ bào trung (hội âm CV1), đi ra Khí Xung (ST30), đồng hành cùng Kinh Thận qua KI11 (Hoành Cốt) đến KI21 (U Môn) rồi tán ra lồng ngực và lên quanh môi miệng.",
-      "clinical": "Khí nghịch thượng xung, đau bụng kinh, rối loạn kinh nguyệt, băng lậu, vô sinh, đau tức ngực bụng, tim hồi hộp.",
-      "treatment": "Bát Mạch Giao Hội: Mở SP4 (Công Tôn) ⇄ Phối PC6 (Nội Quan) — chủ trị bệnh Tâm – Hung – Vị.",
+      "branches": [
+        {
+          "type": "main",
+          "label": "Nhánh 1 (Chính — Bụng, Ngực & Vòng quanh môi)",
+          "points": [
+            "CV1",
+            "ST30",
+            "KI11",
+            "KI12",
+            "KI13",
+            "KI14",
+            "KI15",
+            "KI16",
+            "KI17",
+            "KI18",
+            "KI19",
+            "KI20",
+            "KI21",
+            "CV17",
+            "CV22",
+            "CV23",
+            "CV24",
+            "ST4",
+            "GV26"
+          ]
+        },
+        {
+          "type": "sub",
+          "label": "Nhánh 2 (Ngầm — Dọc mặt trong Cột sống)",
+          "points": [
+            "CV1",
+            "GV1",
+            "GV3",
+            "GV4",
+            "GV9",
+            "GV14"
+          ]
+        },
+        {
+          "type": "sub",
+          "label": "Nhánh 3 (Xuống chân theo Kinh Thận tới gan bàn chân)",
+          "points": [
+            "ST30",
+            "SP11",
+            "KI10",
+            "KI8",
+            "KI3",
+            "KI1"
+          ]
+        },
+        {
+          "type": "sub",
+          "label": "Nhánh 4 (Tách ra Mu bàn chân tới ngón cái)",
+          "points": [
+            "KI3",
+            "LR4",
+            "LR3",
+            "SP1"
+          ]
+        }
+      ],
+      "pathway": "Khởi từ Thận/Bào trung xuống Hội Âm (CV1) rồi chia 4 nhánh kinh điển: (1) Nhánh chính ra Khí Xung (ST30) đi dọc Kinh Thận (KI11–KI21) lên ngực, họng và vòng quanh môi; (2) Nhánh sau đi ngầm dọc mặt trong cột sống; (3) Nhánh xuống chân dọc mặt trong đùi–khoeo–mắt cá trong tới gan bàn chân (KI1); (4) Nhánh tách ra mu bàn chân tới ngón cái (SP1).",
+      "clinical": "Khí nghịch thượng xung, đau bụng kinh, rối loạn kinh nguyệt, băng lậu, vô sinh, đau tức ngực bụng, đau cột sống thắt lưng, chân yếu lạnh.",
+      "treatment": "Bát Mạch Giao Hội: Mở SP4 (Công Tôn) ⇄ Phối PC6 (Nội Quan) — chủ trị Tâm, Hung, Vị & Huyết hải.",
       "free_trial": true
     },
     {
       "id": "ev_dai",
-      "name_vi": "Đới Mạch (Thắt Lưng • Ràng Buộc Chư Kinh)",
+      "name_vi": "Đới Mạch (Vòng Đai 360° • Ràng Buộc Chư Kinh)",
       "name_cn": "带脉",
       "master_point": "GB41",
       "coupled_point": "TE5",
       "color": "#10b981",
-      "points": [
+      "label_points": [
+        "GV4",
         "LR13",
         "GB26",
         "GB27",
         "GB28"
       ],
-      "pathway": "Khởi từ vùng hạ sườn (Chương Môn LR13), đi vòng ngang quanh eo thắt lưng như chiếc đai qua Đới Mạch (GB26), Ngũ Khu (GB27), Duy Đạo (GB28), ràng buộc toàn bộ các đường kinh dọc.",
+      "branches": [
+        {
+          "type": "main",
+          "label": "Vòng đai khép kín 360° quanh eo thắt lưng",
+          "points": [
+            "GV4",
+            "BL23",
+            "BL52",
+            "LR13",
+            "GB26",
+            "GB27",
+            "GB28",
+            "CV6"
+          ]
+        }
+      ],
+      "pathway": "Khởi từ vùng thắt lưng (Mệnh Môn GV4 – Thận Du BL23) đi vòng ngang khép kín 360° quanh eo như chiếc thắt lưng qua Chương Môn (LR13), Đới Mạch (GB26), Ngũ Khu (GB27), Duy Đạo (GB28) ra trước bụng dưới (Khí Hải CV6), ràng buộc toàn bộ các đường kinh dọc.",
       "clinical": "Khí hư bạch đới, sa tử cung, đau thắt lưng cảm giác như ngồi trong nước lạnh, bụng dưới đầy trướng, yếu mềm hai chi dưới.",
       "treatment": "Bát Mạch Giao Hội: Mở GB41 (Túc Lâm Khấp) ⇄ Phối TE5 (Ngoại Quan) — phối hợp GB26, LR13, SP6.",
       "free_trial": false
@@ -51,15 +122,38 @@
       "master_point": "KI6",
       "coupled_point": "LU7",
       "color": "#a855f7",
-      "points": [
+      "label_points": [
         "KI2",
         "KI6",
         "KI8",
         "ST12",
-        "ST9",
         "BL1"
       ],
-      "pathway": "Khởi từ sau xương thuyền (Nhiên Cốc KI2), lên dưới mắt cá trong (Chiếu Hải KI6), qua Giao Tín (KI8), dọc mặt trong chi dưới lên bụng, ngực, hố trên đòn (ST12), cổ (ST9) tới khóe mắt trong (Tình Minh BL1).",
+      "branches": [
+        {
+          "type": "main",
+          "label": "Nhánh chính (Bàn chân trong → Bẹn → Cổ họng → Khóe mắt trong)",
+          "points": [
+            "KI2",
+            "KI6",
+            "KI8",
+            "SP12",
+            "ST12",
+            "ST9",
+            "ST4",
+            "BL1"
+          ]
+        },
+        {
+          "type": "sub",
+          "label": "Nhánh nối vào não bộ (từ Tình Minh lên đỉnh đầu)",
+          "points": [
+            "BL1",
+            "GV20"
+          ]
+        }
+      ],
+      "pathway": "Khởi từ sau xương thuyền (Nhiên Cốc KI2), lên dưới mắt cá trong (Chiếu Hải KI6), qua Giao Tín (KI8), dọc mặt trong chi dưới lên bẹn (SP12), vào bụng ngực lên hố trên đòn (ST12), cổ họng (ST9) tới khóe mắt trong (Tình Minh BL1) hợp với Dương Kiều vào não.",
       "clinical": "Ngủ li bì hoặc mất ngủ (Âm Kiều vượng thì muốn nhắm mắt ngủ), co cứng mặt trong chi dưới (bàn chân vẹo vào), đau họng khô cổ, động kinh phát ban đêm.",
       "treatment": "Bát Mạch Giao Hội: Mở KI6 (Chiếu Hải) ⇄ Phối LU7 (Liệt Khuyết) — chủ trị Phế, Hầu họng, Ngực hoành.",
       "free_trial": false
@@ -71,21 +165,42 @@
       "master_point": "BL62",
       "coupled_point": "SI3",
       "color": "#38bdf8",
-      "points": [
+      "label_points": [
         "BL62",
-        "BL61",
-        "BL59",
         "GB29",
-        "SI10",
         "LI15",
-        "LI16",
-        "ST4",
-        "ST3",
-        "ST1",
         "BL1",
         "GB20"
       ],
-      "pathway": "Khởi từ dưới mắt cá ngoài (Thân Mạch BL62), qua BL61, BL59 dọc mặt ngoài chân lên háng (GB29), mạn sườn, sau vai (SI10), đỉnh vai (LI15–LI16), lên mặt (ST4–ST1), hội ở Tình Minh (BL1) và vào Phong Trì (GB20).",
+      "branches": [
+        {
+          "type": "main",
+          "label": "Nhánh chính (Mắt cá ngoài → Hông → Vai → Mặt → Mắt → Gáy)",
+          "points": [
+            "BL62",
+            "BL61",
+            "BL59",
+            "GB29",
+            "SI10",
+            "LI15",
+            "LI16",
+            "ST4",
+            "ST3",
+            "ST1",
+            "BL1",
+            "GB20"
+          ]
+        },
+        {
+          "type": "sub",
+          "label": "Nhánh nối vào Phong Phủ & Não",
+          "points": [
+            "GB20",
+            "GV16"
+          ]
+        }
+      ],
+      "pathway": "Khởi từ dưới mắt cá ngoài (Thân Mạch BL62), qua Bộc Tham (BL61), Phụ Dương (BL59) dọc mặt ngoài chân lên háng (Cự Liêu GB29), mạn sườn, sau vai (Nhu Du SI10), đỉnh vai (LI15–LI16), lên mặt (ST4–ST1), hội ở Tình Minh (BL1) rồi vòng ra sau gáy vào Phong Trì (GB20) – Phong Phủ (GV16).",
       "clinical": "Mất ngủ trằn trọc không nhắm được mắt (Dương Kiều vượng), đau lưng vai gáy, co cứng mặt ngoài chi dưới (bàn chân vẹo ngoài), đau mắt đỏ, động kinh phát ban ngày.",
       "treatment": "Bát Mạch Giao Hội: Mở BL62 (Thân Mạch) ⇄ Phối SI3 (Hậu Khê) — chủ trị Mắt trong, Cổ gáy, Vai lưng.",
       "free_trial": false
@@ -97,16 +212,38 @@
       "master_point": "PC6",
       "coupled_point": "SP4",
       "color": "#f43f5e",
-      "points": [
+      "label_points": [
         "KI9",
-        "SP13",
         "SP15",
-        "SP16",
         "LR14",
         "CV22",
         "CV23"
       ],
-      "pathway": "Khởi từ nơi giao hội các kinh Âm ở cẳng chân (Trúc Tân KI9), lên mặt trong đùi vào bụng qua Phủ Xá (SP13), Đại Hoành (SP15), Phúc Ai (SP16), Kỳ Môn (LR14), lên cổ hội với Nhâm Mạch ở Thiên Đột (CV22) và Liêm Tuyền (CV23).",
+      "branches": [
+        {
+          "type": "main",
+          "label": "Nhánh chính (Trúc Tân → Bụng bên → Hạ sườn → Cổ họng)",
+          "points": [
+            "KI9",
+            "SP13",
+            "SP15",
+            "SP16",
+            "LR14",
+            "CV22",
+            "CV23"
+          ]
+        },
+        {
+          "type": "sub",
+          "label": "Nhánh liên lạc Tâm hệ (Đản Trung – Thiên Đột)",
+          "points": [
+            "LR14",
+            "CV17",
+            "CV22"
+          ]
+        }
+      ],
+      "pathway": "Khởi từ nơi giao hội các kinh Âm ở cẳng chân (Trúc Tân KI9), lên mặt trong đùi vào bụng qua Phủ Xá (SP13), Đại Hoành (SP15), Phúc Ai (SP16), Kỳ Môn (LR14), tỏa vào Tâm hệ (CV17) và lên cổ hội với Nhâm Mạch ở Thiên Đột (CV22) và Liêm Tuyền (CV23).",
       "clinical": "Đau thắt vùng tim ngực (Tâm thống), hồi hộp lo âu, u uất mất ngủ, đau tức hạ sườn và thượng vị.",
       "treatment": "Bát Mạch Giao Hội: Mở PC6 (Nội Quan) ⇄ Phối SP4 (Công Tôn) — phối hợp KI9 (Khích huyệt của Âm Duy).",
       "free_trial": false
@@ -118,179 +255,49 @@
       "master_point": "TE5",
       "coupled_point": "GB41",
       "color": "#f59e0b",
-      "points": [
+      "label_points": [
         "BL63",
         "GB35",
-        "SI10",
-        "TE15",
         "GB21",
-        "GB13",
         "GB14",
-        "GB15",
-        "GB16",
-        "GB17",
-        "GB18",
-        "GB19",
-        "GB20",
-        "GV16",
-        "GV15"
+        "GV16"
       ],
-      "pathway": "Khởi từ Kim Môn (BL63), lên mặt ngoài cẳng chân qua Dương Giao (GB35), lên sau vai (SI10), Thiên Liêu (TE15), Kiên Tỉnh (GB21), lên đầu qua tuyến Kinh Đởm (GB13–GB20) và hội với Đốc Mạch tại Phong Phủ (GV16), Á Môn (GV15).",
+      "branches": [
+        {
+          "type": "main",
+          "label": "Nhánh chính (Kim Môn → Dương Giao → Vai → Đầu → Phong Phủ)",
+          "points": [
+            "BL63",
+            "GB35",
+            "SI10",
+            "TE15",
+            "GB21",
+            "GB13",
+            "GB14",
+            "GB15",
+            "GB16",
+            "GB17",
+            "GB18",
+            "GB19",
+            "GB20",
+            "GV16",
+            "GV15"
+          ]
+        },
+        {
+          "type": "sub",
+          "label": "Nhánh nối qua hông sườn (Dương Giao → Cự Liêu → Nhu Du)",
+          "points": [
+            "GB35",
+            "GB29",
+            "SI10"
+          ]
+        }
+      ],
+      "pathway": "Khởi từ Kim Môn (BL63), lên mặt ngoài cẳng chân qua Dương Giao (GB35), đi qua hông sườn lên sau vai (SI10), Thiên Liêu (TE15), Kiên Tỉnh (GB21), lên trán và vòng qua tuyến Kinh Đởm trên đầu (GB13–GB20) hội với Đốc Mạch tại Phong Phủ (GV16) và Á Môn (GV15).",
       "clinical": "Hàn nhiệt vãng lai (lúc nóng lúc lạnh), cảm mạo phong nhiệt, đau nửa đầu thái dương, ù tai, đau nhức cổ vai gáy & mạn sườn.",
       "treatment": "Bát Mạch Giao Hội: Mở TE5 (Ngoại Quan) ⇄ Phối GB41 (Túc Lâm Khấp) — phối hợp GB35 (Khích huyệt của Dương Duy).",
       "free_trial": false
-    }
-  ],
-  "luo_vessels": [
-    {
-      "id": "luo_LU",
-      "channel": "Phế (Thủ Thái Âm)",
-      "luo_point": "LU7",
-      "pair_point": "LI4",
-      "color": "#38bdf8",
-      "excess": "Nóng rát cổ tay & lòng bàn tay",
-      "deficiency": "Hay ngáp ngắn, tiểu tiện nhiều lần hoặc són tiểu",
-      "pathway": "Từ Liệt Khuyết (LU7) tách đi thẳng vào ô mô cái và nối thông sang Kinh Đại Trường."
-    },
-    {
-      "id": "luo_LI",
-      "channel": "Đại Trường (Thủ Dương Minh)",
-      "luo_point": "LI6",
-      "pair_point": "LU9",
-      "color": "#eab308",
-      "excess": "Sâu răng đau răng, điếc tai",
-      "deficiency": "Răng lạnh buốt, ngực hoành bế tắc đầy tức",
-      "pathway": "Từ Thiên Lịch (LI6) nối sang Kinh Phế, nhánh lên cánh tay qua Kiên Ngung tới hàm răng và vào tai."
-    },
-    {
-      "id": "luo_ST",
-      "channel": "Vị (Túc Dương Minh)",
-      "luo_point": "ST40",
-      "pair_point": "SP3",
-      "color": "#facc15",
-      "excess": "Khí nghịch gây điên cuồng, sưng đau họng, mất tiếng đột ngột",
-      "deficiency": "Chân yếu mềm teo cơ, cẳng chân không co duỗi được",
-      "pathway": "Từ Phong Long (ST40) nối sang Kinh Tỳ, nhánh dọc bờ ngoài xương chày lên cổ họng và đỉnh đầu."
-    },
-    {
-      "id": "luo_SP",
-      "channel": "Tỳ (Túc Thái Âm)",
-      "luo_point": "SP4",
-      "pair_point": "ST42",
-      "color": "#fb923c",
-      "excess": "Đau quặn ruột (trường trung thiết thống), khí nghịch thổ tả (hoắc loạn)",
-      "deficiency": "Bụng trướng đầy như trống (cổ trướng)",
-      "pathway": "Từ Công Tôn (SP4) nối sang Kinh Vị, nhánh vào ổ bụng liên lạc với trường vị."
-    },
-    {
-      "id": "luo_HT",
-      "channel": "Tâm (Thủ Thiếu Âm)",
-      "luo_point": "HT5",
-      "pair_point": "SI4",
-      "color": "#ef4444",
-      "excess": "Đầy tức căng thắt trong cơ hoành và ngực",
-      "deficiency": "Cứng lưỡi không nói được (thất ngữ)",
-      "pathway": "Từ Thông Lý (HT5) nối sang Kinh Tiểu Trường, nhánh theo kinh vào tâm hệ, lên gốc lưỡi và hệ mắt."
-    },
-    {
-      "id": "luo_SI",
-      "channel": "Tiểu Trường (Thủ Thái Dương)",
-      "luo_point": "SI7",
-      "pair_point": "HT7",
-      "color": "#f43f5e",
-      "excess": "Khớp lỏng lẻo, khuỷu tay yếu không co duỗi được",
-      "deficiency": "Nổi mụn cóc, u nhú nhỏ trên da",
-      "pathway": "Từ Chi Chính (SI7) nối sang Kinh Tâm, nhánh lên khuỷu tay nối vào Kiên Ngung (LI15)."
-    },
-    {
-      "id": "luo_BL",
-      "channel": "Bàng Quang (Túc Thái Dương)",
-      "luo_point": "BL58",
-      "pair_point": "KI3",
-      "color": "#00d4ff",
-      "excess": "Ngạt mũi, đau đầu, đau cứng lưng",
-      "deficiency": "Chảy nước mũi trong, chảy máu cam",
-      "pathway": "Từ Phi Dương (BL58) tách ngang sang nối với Kinh Thận."
-    },
-    {
-      "id": "luo_KI",
-      "channel": "Thận (Túc Thiếu Âm)",
-      "luo_point": "KI4",
-      "pair_point": "BL64",
-      "color": "#f472b6",
-      "excess": "Bí tiểu tiện (bế lung), khí nghịch gây phiền muộn",
-      "deficiency": "Đau mỏi thắt lưng (yêu thống)",
-      "pathway": "Từ Đại Chung (KI4) vòng sau gót nối sang Kinh Bàng Quang, nhánh theo kinh lên dưới Tâm bao và xuyên ra cột sống thắt lưng."
-    },
-    {
-      "id": "luo_PC",
-      "channel": "Tâm Bào (Thủ Quyết Âm)",
-      "luo_point": "PC6",
-      "pair_point": "TE4",
-      "color": "#d946ef",
-      "excess": "Đau vùng tim (Tâm thống)",
-      "deficiency": "Đầu gáy cứng đơ, phiền táo",
-      "pathway": "Từ Nội Quan (PC6) giữa hai gân cổ tay nối sang Kinh Tam Tiêu và đi lên liên hệ với Tâm hệ."
-    },
-    {
-      "id": "luo_TE",
-      "channel": "Tam Tiêu (Thủ Thiếu Dương)",
-      "luo_point": "TE5",
-      "pair_point": "PC7",
-      "color": "#f59e0b",
-      "excess": "Khớp khuỷu co quắp cứng đơ",
-      "deficiency": "Khớp khuỷu mềm yếu không gấp duỗi được",
-      "pathway": "Từ Ngoại Quan (TE5) vòng mặt ngoài cánh tay đổ vào ngực hợp với Kinh Tâm Bào."
-    },
-    {
-      "id": "luo_GB",
-      "channel": "Đởm (Túc Thiếu Dương)",
-      "luo_point": "GB37",
-      "pair_point": "LR3",
-      "color": "#10b981",
-      "excess": "Tứ chi quyết lạnh",
-      "deficiency": "Hai chân yếu mềm không đứng dậy ngồi xuống được",
-      "pathway": "Từ Quang Minh (GB37) tách sang nối với Kinh Can, đi xuống tỏa ra mu bàn chân."
-    },
-    {
-      "id": "luo_LR",
-      "channel": "Can (Túc Quyết Âm)",
-      "luo_point": "LR5",
-      "pair_point": "GB40",
-      "color": "#84cc16",
-      "excess": "Sưng đau tinh hoàn (đồi sán), khí nghịch gây cường dương bất thường",
-      "deficiency": "Ngứa dữ dội vùng sinh dục ngoài",
-      "pathway": "Từ Lãi Câu (LR5) nối sang Kinh Đởm, nhánh lên bám vào bộ phận sinh dục ngoài."
-    },
-    {
-      "id": "luo_CV",
-      "channel": "Nhâm Mạch Biệt Lạc",
-      "luo_point": "CV15",
-      "pair_point": "CV12",
-      "color": "#22d3ee",
-      "excess": "Đau rát da vùng bụng",
-      "deficiency": "Ngứa ngáy da vùng bụng",
-      "pathway": "Từ Cưu Vĩ (CV15) đi xuống tỏa rộng ra khắp vùng da bụng."
-    },
-    {
-      "id": "luo_GV",
-      "channel": "Đốc Mạch Biệt Lạc",
-      "luo_point": "GV1",
-      "pair_point": "GV14",
-      "color": "#6366f1",
-      "excess": "Cột sống cứng đơ khó cúi ngửa",
-      "deficiency": "Đầu nặng chóng mặt, lắc lư",
-      "pathway": "Từ Trường Cường (GV1) đi kẹp hai bên cột sống lên gáy, tỏa trên đầu và tách sang Kinh Bàng Quang."
-    },
-    {
-      "id": "luo_SP21",
-      "channel": "Tỳ Chi Đại Lạc (Đại Bao)",
-      "luo_point": "SP21",
-      "pair_point": "SP6",
-      "color": "#fb7185",
-      "excess": "Đau nhức toàn thân không rõ điểm cố định",
-      "deficiency": "Toàn bộ các khớp xương trong cơ thể đều lỏng lẻo rã rời",
-      "pathway": "Từ Đại Bao (SP21 — dưới nách 6 thốn) tỏa rộng ra khắp vùng ngực và mạng sườn, tổng quản toàn bộ lạc mạch Âm Dương."
     }
   ]
 }
