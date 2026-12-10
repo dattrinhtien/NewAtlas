@@ -8,10 +8,13 @@
       "coupled_point": "PC6",
       "color": "#ec4899",
       "label_points": [
-        "ST30",
-        "KI11",
-        "KI16",
         "CV24",
+        "CV22",
+        "KI21",
+        "KI16",
+        "ST30",
+        "KI10",
+        "KI3",
         "KI1"
       ],
       "branches": [
@@ -32,7 +35,9 @@
             "KI19",
             "KI20",
             "KI21",
-            "CV17",
+            "KI23",
+            "KI25",
+            "KI27",
             "CV22",
             "CV23",
             "CV24",
@@ -46,9 +51,12 @@
           "points": [
             "CV1",
             "GV1",
+            "GV2",
             "GV3",
             "GV4",
+            "GV6",
             "GV9",
+            "GV11",
             "GV14"
           ]
         },
@@ -57,9 +65,13 @@
           "label": "Nhánh 3 (Xuống chân theo Kinh Thận tới gan bàn chân)",
           "points": [
             "ST30",
+            "SP12",
             "SP11",
+            "SP10",
+            "LR8",
             "KI10",
-            "KI8",
+            "KI9",
+            "KI7",
             "KI3",
             "KI1"
           ]
@@ -69,13 +81,14 @@
           "label": "Nhánh 4 (Tách ra Mu bàn chân tới ngón cái)",
           "points": [
             "KI3",
+            "SP5",
             "LR4",
             "LR3",
             "SP1"
           ]
         }
       ],
-      "pathway": "Khởi từ Thận/Bào trung xuống Hội Âm (CV1) rồi chia 4 nhánh kinh điển: (1) Nhánh chính ra Khí Xung (ST30) đi dọc Kinh Thận (KI11–KI21) lên ngực, họng và vòng quanh môi; (2) Nhánh sau đi ngầm dọc mặt trong cột sống; (3) Nhánh xuống chân dọc mặt trong đùi–khoeo–mắt cá trong tới gan bàn chân (KI1); (4) Nhánh tách ra mu bàn chân tới ngón cái (SP1).",
+      "pathway": "Khởi từ Thận/Bào trung xuống Hội Âm (CV1) rồi chia 4 nhánh kinh điển: (1) Nhánh chính ra Khí Xung (ST30) đi dọc Kinh Thận (KI11–KI27) lên ngực, họng và vòng quanh môi; (2) Nhánh sau đi ngầm dọc mặt trong cột sống; (3) Nhánh xuống chân dọc mặt trong đùi–khoeo–mắt cá trong tới gan bàn chân (KI1); (4) Nhánh tách ra mu bàn chân tới ngón cái (SP1).",
       "clinical": "Khí nghịch thượng xung, đau bụng kinh, rối loạn kinh nguyệt, băng lậu, vô sinh, đau tức ngực bụng, đau cột sống thắt lưng, chân yếu lạnh.",
       "treatment": "Bát Mạch Giao Hội: Mở SP4 (Công Tôn) ⇄ Phối PC6 (Nội Quan) — chủ trị Tâm, Hung, Vị & Huyết hải.",
       "free_trial": true
@@ -89,10 +102,11 @@
       "color": "#10b981",
       "label_points": [
         "GV4",
+        "BL23",
         "LR13",
         "GB26",
-        "GB27",
-        "GB28"
+        "GB28",
+        "CV6"
       ],
       "branches": [
         {
@@ -106,6 +120,8 @@
             "GB26",
             "GB27",
             "GB28",
+            "ST28",
+            "KI14",
             "CV6"
           ]
         }
@@ -123,24 +139,35 @@
       "coupled_point": "LU7",
       "color": "#a855f7",
       "label_points": [
-        "KI2",
-        "KI6",
-        "KI8",
+        "BL1",
         "ST12",
-        "BL1"
+        "SP15",
+        "SP12",
+        "KI8",
+        "KI6"
       ],
       "branches": [
         {
           "type": "main",
-          "label": "Nhánh chính (Bàn chân trong → Bẹn → Cổ họng → Khóe mắt trong)",
+          "label": "Nhánh chính (Bàn chân trong → Đùi trong → Bụng ngực → Họng → Mắt)",
           "points": [
             "KI2",
             "KI6",
             "KI8",
+            "SP7",
+            "SP9",
+            "SP10",
+            "SP11",
             "SP12",
+            "SP14",
+            "SP15",
+            "SP17",
+            "ST16",
+            "ST13",
             "ST12",
             "ST9",
             "ST4",
+            "ST3",
             "BL1"
           ]
         },
@@ -149,11 +176,14 @@
           "label": "Nhánh nối vào não bộ (từ Tình Minh lên đỉnh đầu)",
           "points": [
             "BL1",
+            "BL2",
+            "GV24",
+            "GV22",
             "GV20"
           ]
         }
       ],
-      "pathway": "Khởi từ sau xương thuyền (Nhiên Cốc KI2), lên dưới mắt cá trong (Chiếu Hải KI6), qua Giao Tín (KI8), dọc mặt trong chi dưới lên bẹn (SP12), vào bụng ngực lên hố trên đòn (ST12), cổ họng (ST9) tới khóe mắt trong (Tình Minh BL1) hợp với Dương Kiều vào não.",
+      "pathway": "Khởi từ sau xương thuyền (Nhiên Cốc KI2), lên dưới mắt cá trong (Chiếu Hải KI6), qua Giao Tín (KI8), dọc mặt trong chi dưới lên bẹn (SP12), đi lên bụng ngực, hố trên đòn (ST12), cổ họng (ST9) tới khóe mắt trong (Tình Minh BL1) hợp với Dương Kiều vào não.",
       "clinical": "Ngủ li bì hoặc mất ngủ (Âm Kiều vượng thì muốn nhắm mắt ngủ), co cứng mặt trong chi dưới (bàn chân vẹo vào), đau họng khô cổ, động kinh phát ban đêm.",
       "treatment": "Bát Mạch Giao Hội: Mở KI6 (Chiếu Hải) ⇄ Phối LU7 (Liệt Khuyết) — chủ trị Phế, Hầu họng, Ngực hoành.",
       "free_trial": false
@@ -166,28 +196,38 @@
       "coupled_point": "SI3",
       "color": "#38bdf8",
       "label_points": [
-        "BL62",
-        "GB29",
-        "LI15",
+        "GB20",
         "BL1",
-        "GB20"
+        "LI15",
+        "GB29",
+        "BL59",
+        "BL62"
       ],
       "branches": [
         {
           "type": "main",
-          "label": "Nhánh chính (Mắt cá ngoài → Hông → Vai → Mặt → Mắt → Gáy)",
+          "label": "Nhánh chính (Mắt cá ngoài → Đùi ngoài → Hông → Vai → Mặt → Mắt → Gáy)",
           "points": [
             "BL62",
             "BL61",
             "BL59",
+            "GB34",
+            "GB31",
             "GB29",
+            "GB26",
+            "GB24",
+            "GB22",
+            "SI9",
             "SI10",
             "LI15",
             "LI16",
+            "ST12",
             "ST4",
             "ST3",
             "ST1",
             "BL1",
+            "GB14",
+            "GB17",
             "GB20"
           ]
         },
@@ -213,22 +253,29 @@
       "coupled_point": "SP4",
       "color": "#f43f5e",
       "label_points": [
-        "KI9",
-        "SP15",
-        "LR14",
+        "CV23",
         "CV22",
-        "CV23"
+        "LR14",
+        "SP15",
+        "SP13",
+        "KI9"
       ],
       "branches": [
         {
           "type": "main",
-          "label": "Nhánh chính (Trúc Tân → Bụng bên → Hạ sườn → Cổ họng)",
+          "label": "Nhánh chính (Trúc Tân → Mặt trong chân → Bụng bên → Hạ sườn → Cổ họng)",
           "points": [
             "KI9",
+            "SP9",
+            "SP10",
+            "SP11",
+            "SP12",
             "SP13",
             "SP15",
             "SP16",
             "LR14",
+            "ST16",
+            "ST13",
             "CV22",
             "CV23"
           ]
@@ -239,6 +286,7 @@
           "points": [
             "LR14",
             "CV17",
+            "CV20",
             "CV22"
           ]
         }
@@ -256,19 +304,24 @@
       "coupled_point": "GB41",
       "color": "#f59e0b",
       "label_points": [
-        "BL63",
-        "GB35",
-        "GB21",
+        "GV16",
         "GB14",
-        "GV16"
+        "GB21",
+        "GB35",
+        "BL63"
       ],
       "branches": [
         {
           "type": "main",
-          "label": "Nhánh chính (Kim Môn → Dương Giao → Vai → Đầu → Phong Phủ)",
+          "label": "Nhánh chính (Kim Môn → Dương Giao → Đùi ngoài → Vai → Đầu → Phong Phủ)",
           "points": [
             "BL63",
             "GB35",
+            "GB34",
+            "GB31",
+            "GB29",
+            "GB26",
+            "GB22",
             "SI10",
             "TE15",
             "GB21",
@@ -283,18 +336,9 @@
             "GV16",
             "GV15"
           ]
-        },
-        {
-          "type": "sub",
-          "label": "Nhánh nối qua hông sườn (Dương Giao → Cự Liêu → Nhu Du)",
-          "points": [
-            "GB35",
-            "GB29",
-            "SI10"
-          ]
         }
       ],
-      "pathway": "Khởi từ Kim Môn (BL63), lên mặt ngoài cẳng chân qua Dương Giao (GB35), đi qua hông sườn lên sau vai (SI10), Thiên Liêu (TE15), Kiên Tỉnh (GB21), lên trán và vòng qua tuyến Kinh Đởm trên đầu (GB13–GB20) hội với Đốc Mạch tại Phong Phủ (GV16) và Á Môn (GV15).",
+      "pathway": "Khởi từ Kim Môn (BL63), lên mặt ngoài cẳng chân qua Dương Giao (GB35), dọc mặt ngoài đùi–hông–mạn sườn lên sau vai (SI10), Thiên Liêu (TE15), Kiên Tỉnh (GB21), lên trán và vòng qua tuyến Kinh Đởm trên đầu (GB13–GB20) hội với Đốc Mạch tại Phong Phủ (GV16) và Á Môn (GV15).",
       "clinical": "Hàn nhiệt vãng lai (lúc nóng lúc lạnh), cảm mạo phong nhiệt, đau nửa đầu thái dương, ù tai, đau nhức cổ vai gáy & mạn sườn.",
       "treatment": "Bát Mạch Giao Hội: Mở TE5 (Ngoại Quan) ⇄ Phối GB41 (Túc Lâm Khấp) — phối hợp GB35 (Khích huyệt của Dương Duy).",
       "free_trial": false

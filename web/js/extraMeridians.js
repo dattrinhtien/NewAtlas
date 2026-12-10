@@ -11,7 +11,7 @@ let extraRaf = null;
 
 async function ensureExtraData() {
   if (evData.length > 0) return;
-  const res = await fetch('/data/extra_meridians.json?v=master_z97');
+  const res = await fetch('/data/extra_meridians.json?v=master_z98');
   if (res.ok) {
     const j = await res.json();
     evData = j.extra_vessels || [];
@@ -100,11 +100,10 @@ function renderExtraVessel3D(api, ev) {
         const px = pathPts[idx][0], py = pathPts[idx][1], pz = pathPts[idx][2];
         const knotKey = `${p.code}_${px >= 0 ? 1 : -1}`;
         const isKey = labelCodes.includes(p.code);
-        if (!addedKnots.has(knotKey) && (isMain || isKey)) {
+        if (!addedKnots.has(knotKey) && isKey) {
           addedKnots.add(knotKey);
-          const km = api.createKnotMesh(px, py, pz, isKey ? '#facc15' : ev.color);
-          const sc = isKey ? 1.05 : 0.65;
-          km.scale.set(sc, sc, sc);
+          const km = api.createKnotMesh(px, py, pz, '#facc15');
+          km.scale.set(1.05, 1.05, 1.05);
           scene.add(km);
           extraMeshes.push(km);
         }
