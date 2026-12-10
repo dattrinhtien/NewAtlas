@@ -17,7 +17,7 @@ function normKey(name) {
 async function ensureDataLoaded() {
   if (sinewData.length > 0) return;
   const [resSinew, resAnat] = await Promise.all([
-    fetch('/data/sinew_channels.json?v=master_z87'),
+    fetch('/data/sinew_channels.json?v=master_z88'),
     fetch('/data/anatomyDictionary.json')
   ]);
   if (resSinew.ok) sinewData = await resSinew.json();
@@ -263,7 +263,7 @@ export async function renderSinewTab() {
               ${sc.knots.map((k) => `
                 <button type="button" class="sinew-knot-btn" data-code="${k.code}">
                   <span class="knot-dot"></span>
-                  <span class="knot-main"><strong>${k.label}</strong><small>${k.note}</small></span>
+                  <span class="knot-main"><strong>${k.code} • ${k.label}</strong><small>${k.note}</small></span>
                 </button>
               `).join('')}
             </div>

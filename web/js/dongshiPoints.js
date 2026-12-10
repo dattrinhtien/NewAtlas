@@ -30,7 +30,7 @@ function normStr(s) {
 
 async function ensureDsData() {
   if (dsPoints.length > 0) return;
-  const res = await fetch('/data/dongshi_points.json?v=master_z87');
+  const res = await fetch('/data/dongshi_points.json?v=master_z88');
   if (res.ok) {
     const json = await res.json();
     dsPoints = json.points || [];
@@ -144,7 +144,18 @@ function showPointsOn3D(pointsList, bannerLabel) {
       if (s === 1 && vp) {
         const el = document.createElement('div');
         el.className = 'ds-3d-label';
+        el.style.pointerEvents = 'auto';
+        el.style.cursor = 'pointer';
         el.innerHTML = `<span class="ds-3d-code">${pt.code}</span><span>${pt.name_vi}</span>`;
+        el.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          ev.preventDefault();
+          activeCode = pt.code;
+          renderDongshiTab().then(() => {
+            const targetCard = document.querySelector(`.ds-card[data-code="${pt.code}"]`);
+            targetCard?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        });
         vp.appendChild(el);
         dsLabelEls.push({ el, x: x * s, y, z });
       }

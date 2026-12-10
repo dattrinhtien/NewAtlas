@@ -8,10 +8,13 @@ let dermList = [];
 let subMode = 'bibo'; // 'bibo' | 'dermatome'
 let activeId = null;
 let savedSkinProps = null;
+let dermMarkers = [];
+let dermLabelEls = [];
+let dermLabelRaf = null;
 
 async function ensureDermData() {
   if (biboList.length > 0) return;
-  const res = await fetch('/data/dermatomes_bibo.json?v=master_z87');
+  const res = await fetch('/data/dermatomes_bibo.json?v=master_z88');
   if (res.ok) {
     const json = await res.json();
     biboList = json.bibo || [];
@@ -43,8 +46,96 @@ function snapshotSkin(api) {
   }));
 }
 
+function clearDermMarkers() {
+  const api = window.__newAtlasApi;
+  const scene = api?.getScene();
+  if (scene) {
+    dermMarkers.forEach((m) => scene.remove(m));
+  }
+  dermMarkers = [];
+  dermLabelEls.forEach((o) => o.el.remove());
+  dermLabelEls = [];
+  if (dermLabelRaf) {
+    cancelAnimationFrame(dermLabelRaf);
+    dermLabelRaf = null;
+  }
+}
+
+function startDermLabelLoop() {
+  if (dermLabelRaf) cancelAnimationFrame(dermLabelRaf);
+  const tick = () => {
+    const api = window.__newAtlasApi;
+    if (!api || !api.projectToScreen || dermLabelEls.length === 0) {
+      dermLabelRaf = null;
+      return;
+    }
+    dermLabelEls.forEach((o) => {
+      const p = api.projectToScreen(o.x, o.y, o.z);
+      if (p && p.visible) {
+        o.el.style.display = 'inline-flex';
+        o.el.style.left = `${Math.round(p.x + 12)}px`;
+        o.el.style.top = `${Math.round(p.y - 12)}px`;
+      } else {
+        o.el.style.display = 'none';
+      }
+    });
+    dermLabelRaf = requestAnimationFrame(tick);
+  };
+  dermLabelRaf = requestAnimationFrame(tick);
+}
+
+function spawnDermPointMarkers(api, item) {
+  clearDermMarkers();
+  const scene = api?.getScene();
+  if (!scene || !item?.points?.length) return;
+  const ptMap = new Map((api.getAcupoints() || []).map((p) => [p.code, p]));
+  const vp = document.getElementById('canvasContainer');
+
+  item.points.forEach((code) => {
+    const pt = ptMap.get(code);
+    if (!pt || !pt.position) return;
+    const { x, y, z } = pt.position;
+    const sides = Math.abs(x) < 0.005 ? [1] : [1, -1];
+    sides.forEach((s) => {
+      const m = api.createKnotMesh(x * s, y, z, '#facc15');
+      m.scale.set(0.95, 0.95, 0.95);
+      m.userData.dermCode = code;
+      scene.add(m);
+      dermMarkers.push(m);
+      if (s === 1 && vp) {
+        const el = document.createElement('div');
+        el.className = 'ds-3d-label';
+        el.style.pointerEvents = 'auto';
+        el.style.cursor = 'pointer';
+        el.style.borderColor = item.color || '#facc15';
+        el.innerHTML = `<span class="ds-3d-code" style="background:${item.color || '#facc15'};color:#0f172a;">${code}</span><span>${pt.name_vi || code}</span>`;
+        el.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          ev.preventDefault();
+          highlightDermMarker(code);
+          api.focusPoint(code);
+        });
+        vp.appendChild(el);
+        dermLabelEls.push({ el, x: x * s, y, z, code });
+      }
+    });
+  });
+  if (dermLabelEls.length > 0) startDermLabelLoop();
+}
+
+function highlightDermMarker(code) {
+  dermMarkers.forEach((m) => {
+    const isHit = m.userData.dermCode === code;
+    m.scale.set(isHit ? 1.55 : 0.95, isHit ? 1.55 : 0.95, isHit ? 1.55 : 0.95);
+  });
+  dermLabelEls.forEach((o) => {
+    o.el.style.boxShadow = o.code === code ? '0 0 14px rgba(250,204,21,0.85)' : '';
+  });
+}
+
 export function exitDermatomeMode() {
   activeId = null;
+  clearDermMarkers();
   const api = window.__newAtlasApi;
   if (api && savedSkinProps) {
     savedSkinProps.forEach((st) => {
@@ -140,6 +231,7 @@ function paintSkinVertices(api, hexColor, testFn) {
 function activateBibo(item) {
   const api = window.__newAtlasApi;
   if (!api) return;
+  clearDermMarkers();
   const pts = (api.getAcupoints() || []).filter((p) => p.channel_id === item.channel_id);
   const coords = pts.map((p) => [Math.abs(p.position.x), p.position.y, p.position.z]);
 
@@ -172,6 +264,7 @@ function activateBibo(item) {
   });
 
   activeId = item.id;
+  spawnDermPointMarkers(api, item);
   if (item.camera) api.tweenCamera(item.camera.target, item.camera.pos);
   const banner = document.getElementById('dermActiveBanner');
   if (banner) {
@@ -228,6 +321,7 @@ function activateDermatome(item) {
   });
 
   activeId = item.id;
+  spawnDermPointMarkers(api, item);
   if (item.camera) api.tweenCamera(item.camera.target, item.camera.pos);
   const banner = document.getElementById('dermActiveBanner');
   if (banner) {
@@ -251,6 +345,7 @@ export async function renderDermatomeTab() {
 
   listEl.innerHTML = '';
   const items = subMode === 'bibo' ? biboList : dermList;
+  const ptMap = new Map((api.getAcupoints() || []).map((p) => [p.code, p]));
 
   items.forEach((item) => {
     const canAccess = vip || item.free_trial;
@@ -281,7 +376,11 @@ export async function renderDermatomeTab() {
           <div class="sinew-block sinew-pathology"><div class="sinew-block-title">⚡ Yếu cơ &amp; Phản xạ gân xương:</div><p>${item.motor_reflex}</p></div>
           <div class="sinew-block sinew-treatment"><div class="sinew-block-title">🏮 Đối chiếu Kinh Lạc &amp; Huyệt YHCT:</div><p>${item.tcm_map}</p>
             <div class="tp-points-wrap" style="margin-top:6px;">
-              ${item.points.map((c) => `<button type="button" class="tp-point-btn referred" data-code="${c}">🎯 ${c}</button>`).join('')}
+              ${item.points.map((c) => {
+                const pt = ptMap.get(c);
+                const lbl = pt?.name_vi ? `${c} • ${pt.name_vi}` : c;
+                return `<button type="button" class="tp-point-btn referred" data-code="${c}">🎯 ${lbl}</button>`;
+              }).join('')}
             </div>
           </div>
         `)
@@ -344,6 +443,7 @@ export async function renderDermatomeTab() {
     card.querySelectorAll('.tp-point-btn').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
+        highlightDermMarker(btn.dataset.code);
         api.focusPoint(btn.dataset.code);
       });
     });

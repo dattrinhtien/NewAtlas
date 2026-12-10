@@ -30,7 +30,7 @@ function normMeshKey(name) {
 
 async function ensureTpData() {
   if (tpData.length > 0) return;
-  const res = await fetch('/data/trigger_points.json?v=master_z87');
+  const res = await fetch('/data/trigger_points.json?v=master_z88');
   if (res.ok) tpData = await res.json();
 }
 
@@ -310,7 +310,7 @@ export async function renderTriggerTab() {
           <span class="tp-dot-icon">🎯</span>
           <div class="special-acc-info">
             <div class="special-acc-title">${tp.name_vi}</div>
-            <div class="special-acc-sub">${tp.muscle_vi} • Huyệt ${tp.anchor_point}</div>
+            <div class="special-acc-sub">${tp.muscle_vi} • Huyệt ${anchorLabel}</div>
           </div>
         </div>
         <div class="special-acc-right">
