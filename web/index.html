@@ -139,8 +139,8 @@
       document.documentElement.classList.add('pwa-standalone');
     }
   </script>
-  <script type="module" crossorigin src="/assets/index-CGRTTg94.js?v=master_z90"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z90">
+  <script type="module" crossorigin src="/assets/index-CGRTTg94.js?v=master_z95"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C5F3MQx3.css?v=master_z95">
 
   <!-- UI-UX Professional Upgrades -->
   <style>
@@ -150,6 +150,109 @@
     }
     .viewport-hints {
       display: none !important;
+    }
+
+    /* 6 Cụm Vi Giải Phẫu 360° (Đợt A) & Thanh Chuyển 3 Chế Độ Kinh Lạc (Đợt B) */
+    .micro-anatomy-box {
+      margin: 0 0 10px 0;
+      padding: 9px 10px;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+    }
+    .micro-box-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: #7dd3fc;
+      margin-bottom: 7px;
+      letter-spacing: 0.2px;
+    }
+    .micro-presets-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px;
+    }
+    .micro-preset-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      padding: 6px 7px;
+      border-radius: 7px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      background: rgba(30, 41, 59, 0.75);
+      color: #e2e8f0;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.16s ease;
+    }
+    .micro-preset-btn:hover {
+      border-color: #38bdf8;
+      background: rgba(14, 165, 233, 0.2);
+      color: #fff;
+    }
+    .micro-preset-btn.active {
+      border-color: #38bdf8;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.35), rgba(99, 102, 241, 0.35));
+      color: #fff;
+    }
+    .micro-free {
+      font-style: normal;
+      font-size: 9px;
+      font-weight: 800;
+      background: #10b981;
+      color: #052e16;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+    .micro-active-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 5px 8px;
+      margin-bottom: 7px;
+      border-radius: 7px;
+      background: rgba(14, 165, 233, 0.22);
+      border: 1px solid rgba(56, 189, 248, 0.55);
+      color: #e0f2fe;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .btn-exit-micro {
+      background: rgba(239, 68, 68, 0.25);
+      border: 1px solid rgba(248, 113, 113, 0.6);
+      color: #fecaca;
+      border-radius: 5px;
+      padding: 2px 7px;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .meridian-sub-switcher {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+      margin: 0 0 8px 0;
+    }
+    .meridian-sub-btn {
+      padding: 6px 4px;
+      border-radius: 8px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      background: rgba(30, 41, 59, 0.65);
+      color: #cbd5e1;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      white-space: nowrap;
+    }
+    .meridian-sub-btn.active {
+      background: rgba(14, 165, 233, 0.25);
+      border-color: #38bdf8;
+      color: #38bdf8;
     }
 
     body.hud-dots-only .ds-3d-label { opacity: 0 !important; pointer-events: none !important; }
@@ -1113,7 +1216,7 @@
           <button type="button" class="sidebar-group-btn" data-group="lookup">📚 Tra Cứu &amp; Bệnh Học</button>
         </div>
         <div class="sidebar-tabs" id="sidebarTabsGrid">
-          <button class="tab-btn active" data-tab="tabMeridians" data-group="3d">14 Kinh Lạc</button>
+          <button class="tab-btn active" data-tab="tabMeridians" data-group="3d">Kinh Lạc</button>
           <button class="tab-btn" data-tab="tabSinews" data-group="3d">12 Kinh Cân</button>
           <button class="tab-btn" data-tab="tabTriggers" data-group="3d">Điểm Đau</button>
           <button class="tab-btn" data-tab="tabDongshi" data-group="3d">Đổng Thị</button>
@@ -3145,10 +3248,12 @@
     })();
   </script>
 
-  <script type="module" src="/js/sinewChannels.js?v=master_z90"></script>
-  <script type="module" src="/js/triggerPoints.js?v=master_z90"></script>
-  <script type="module" src="/js/dongshiPoints.js?v=master_z90"></script>
-  <script type="module" src="/js/dermatomesBibo.js?v=master_z90"></script>
+  <script type="module" src="/js/sinewChannels.js?v=master_z95"></script>
+  <script type="module" src="/js/triggerPoints.js?v=master_z95"></script>
+  <script type="module" src="/js/dongshiPoints.js?v=master_z95"></script>
+  <script type="module" src="/js/dermatomesBibo.js?v=master_z95"></script>
+  <script type="module" src="/js/extraMeridians.js?v=master_z95"></script>
+  <script type="module" src="/js/visualAndMicroAnatomy.js?v=master_z95"></script>
 </body>
 
 </html>

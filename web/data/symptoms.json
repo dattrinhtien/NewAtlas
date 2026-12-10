@@ -2327,5 +2327,1137 @@
       }
     ],
     "classic_reference": "Thiên Kim Dưỡng Sinh Luận: 'Hàng ngày cứu Túc Tam Lý, Quan Nguyên thì trăm bệnh không sinh, sống lâu trăm tuổi'."
+  },
+  {
+    "id": "byt_gout_thong_phong",
+    "name": "Bệnh Gout (Thống Phong) [BYT Tập I]",
+    "category": "Cơ Xương Khớp & Thần Kinh",
+    "icd_code": "M10",
+    "description": "Bệnh khớp vi tinh thể do tăng acid uric máu gây sưng nóng đỏ đau dữ dội các khớp (đặc biệt khớp bàn ngón chân cái). Chuẩn hóa theo Hướng dẫn Bộ Y tế (Tập I — QĐ 5013/QĐ-BYT).",
+    "points": [
+      "SP3",
+      "SP6",
+      "SP9",
+      "ST36",
+      "ST40",
+      "ST44",
+      "LR3",
+      "LI11",
+      "LI4",
+      "BL23"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Thấp Nhiệt Uẩn Kết (Cơn Gout cấp)",
+        "symptoms": "Khớp bàn ngón chân cái hoặc cổ chân/gối sưng nóng đỏ đau dữ dội, thường khởi phát ban đêm, sợ chạm vào, miệng khát, tiểu vàng, rêu lưỡi vàng nhớt, mạch hoạt sác.",
+        "main_points": [
+          "SP3",
+          "SP9",
+          "ST44",
+          "LI11",
+          "LR3"
+        ],
+        "treatment_principle": "Thanh nhiệt trừ thấp, thông lạc chỉ thống.",
+        "adjunct_points": [
+          "SP6",
+          "LI4",
+          "ST40"
+        ],
+        "needle_technique": "Châm tả (KHÔNG châm trực tiếp vào ổ khớp đang sưng nóng đỏ cấp; ưu tiên châm các huyệt xa và dọc kinh Tỳ – Vị – Can).",
+        "clinical_notes": "Kết hợp chế độ ăn giảm purin, uống nhiều nước; phối hợp thuốc hạ acid uric theo chỉ định bác sĩ."
+      },
+      {
+        "syndrome_name": "Thể Đàm Thấp Ứ Trệ / Can Thận Hư (Gout mạn có hạt Tophi)",
+        "symptoms": "Đau khớp âm ỉ kéo dài, khớp biến dạng nổi cục tophi, cơ thể nặng nề, đau mỏi thắt lưng gối, chất lưỡi tối hoặc có điểm ứ huyết.",
+        "main_points": [
+          "ST40",
+          "SP9",
+          "SP6",
+          "BL23",
+          "ST36"
+        ],
+        "treatment_principle": "Hóa đàm trừ thấp, hoạt huyết thông lạc, bổ Can Thận.",
+        "adjunct_points": [
+          "LR3",
+          "SP3"
+        ],
+        "needle_technique": "Châm bình bổ bình tả; có thể cứu ấm vùng huyệt bổ Thận – Kiện Tỳ khi không có viêm cấp.",
+        "clinical_notes": "Theo dõi chức năng thận và chỉ số acid uric định kỳ."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh theo YHCT kết hợp YHHĐ (Tập I, 2020)"
+  },
+  {
+    "id": "byt_tang_huyet_ap",
+    "name": "Tăng Huyết Áp Vô Căn (Huyễn Vựng) [BYT Tập I]",
+    "category": "Tâm Thần Kinh & Giấc Ngủ",
+    "icd_code": "I10",
+    "description": "Huyết áp tâm thu ≥ 140 mmHg và/hoặc tâm trương ≥ 90 mmHg không rõ nguyên nhân thứ phát. Thuộc phạm vi chứng Huyễn vựng, Đầu thống trong YHCT.",
+    "points": [
+      "LR3",
+      "GB20",
+      "LI11",
+      "ST36",
+      "ST40",
+      "SP6",
+      "KI3",
+      "PC6",
+      "GV20",
+      "BL23"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Can Dương Thượng Cang",
+        "symptoms": "Đau đầu căng tức vùng đỉnh/thái dương, hoa mắt chóng mặt, mặt đỏ, dễ cáu gắt, miệng đắng, mất ngủ, lưỡi đỏ rêu vàng, mạch huyền hữu lực.",
+        "main_points": [
+          "LR3",
+          "GB20",
+          "LI11",
+          "GV20",
+          "KI3"
+        ],
+        "treatment_principle": "Bình Can tiềm dương, thanh hỏa tức phong.",
+        "adjunct_points": [
+          "PC6",
+          "SP6"
+        ],
+        "needle_technique": "Châm tả LR3, GB20, LI11; châm bổ KI3, SP6.",
+        "clinical_notes": "CẢNH BÁO: Duy trì thuốc hạ áp nền theo phác đồ; đo huyết áp trước và sau châm cứu."
+      },
+      {
+        "syndrome_name": "Thể Đàm Thấp Ứ Trệ",
+        "symptoms": "Đầu nặng như bó vải, chóng mặt, tức ngực, buồn nôn, thể trạng thừa cân, ăn kém, rêu lưỡi trắng dày nhớt, mạch nhu hoạt.",
+        "main_points": [
+          "ST40",
+          "ST36",
+          "PC6",
+          "GB20",
+          "LI11"
+        ],
+        "treatment_principle": "Kiện Tỳ hóa đàm, trừ thấp định huyễn.",
+        "adjunct_points": [
+          "SP6",
+          "GV20"
+        ],
+        "needle_technique": "Châm bình bổ bình tả; chú trọng Phong Long (ST40) hóa đàm trọc.",
+        "clinical_notes": "Kết hợp giảm muối < 5g/ngày, vận động đều đặn."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh theo YHCT kết hợp YHHĐ (Tập I, 2020)"
+  },
+  {
+    "id": "byt_roi_loan_lipid_mau",
+    "name": "Rối Loạn Chuyển Hóa Lipid Máu (Chứng Đàm) [BYT Tập I]",
+    "category": "Tiêu Hóa",
+    "icd_code": "E78",
+    "description": "Tăng cholesterol toàn phần, LDL-C, triglycerid và/hoặc giảm HDL-C máu. YHCT quy vào chứng Đàm trọc, Cao lâm do Tỳ vận hóa kém sinh đàm thấp ứ trệ huyết mạch.",
+    "points": [
+      "ST40",
+      "ST36",
+      "SP6",
+      "SP9",
+      "CV12",
+      "ST25",
+      "LR3",
+      "PC6",
+      "BL20"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Đàm Trọc Trở Trệ",
+        "symptoms": "Thân hình béo bệu, đầu nặng chóng mặt, tức ngực, hay mệt mỏi buồn ngủ sau ăn, rêu lưỡi trắng nhớt, mạch hoạt.",
+        "main_points": [
+          "ST40",
+          "ST36",
+          "CV12",
+          "SP9",
+          "ST25"
+        ],
+        "treatment_principle": "Kiện Tỳ trừ thấp, hóa đàm giáng trọc.",
+        "adjunct_points": [
+          "PC6",
+          "BL20"
+        ],
+        "needle_technique": "Châm bình bổ bình tả hoặc điện châm tần số thấp 20 phút.",
+        "clinical_notes": "Phối hợp tiết chế mỡ bão hòa, đường tinh luyện và theo dõi bilan lipid mỗi 3 tháng."
+      },
+      {
+        "syndrome_name": "Thể Khí Trệ Huyết Ứ",
+        "symptoms": "Tức nặng vùng ngực sườn, tê bì đầu chi, chất lưỡi tím tối có điểm ứ huyết, mạch huyền sáp.",
+        "main_points": [
+          "PC6",
+          "LR3",
+          "SP6",
+          "ST40",
+          "ST36"
+        ],
+        "treatment_principle": "Hành khí hoạt huyết, hóa đàm thông lạc.",
+        "adjunct_points": [
+          "ST25"
+        ],
+        "needle_technique": "Châm tả LR3, PC6; bình bổ bình tả ST40, SP6.",
+        "clinical_notes": "Kết hợp vận động hiếu khí ≥ 150 phút/tuần."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh theo YHCT kết hợp YHHĐ (Tập I, 2020)"
+  },
+  {
+    "id": "byt_dau_tk_lien_suon",
+    "name": "Đau Dây Thần Kinh Liên Sườn (Hiếp Thống) [BYT Tập I]",
+    "category": "Cơ Xương Khớp & Thần Kinh",
+    "icd_code": "G58.0",
+    "description": "Đau dọc theo một hoặc nhiều khoang liên sườn từ cột sống ngực vòng ra trước ngực, thường do thoái hóa cột sống ngực, lạnh hoặc sau Zona thần kinh.",
+    "points": [
+      "TE6",
+      "GB34",
+      "LR3",
+      "LR14",
+      "PC6",
+      "BL17",
+      "BL18",
+      "GB40"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Can Khí Uất Kết / Huyết Ứ",
+        "symptoms": "Đau nhói hoặc căng tức dọc mạn sườn một bên, đau tăng khi hít sâu, ho hoặc xoay người; thở dài dễ chịu hơn, mạch huyền.",
+        "main_points": [
+          "TE6",
+          "GB34",
+          "LR3",
+          "PC6",
+          "BL17"
+        ],
+        "treatment_principle": "Sơ Can lý khí, hoạt huyết thông lạc chỉ thống.",
+        "adjunct_points": [
+          "LR14",
+          "BL18",
+          "GB40"
+        ],
+        "needle_technique": "Châm tả TE6 (Chi Câu) + GB34 (Dương Lăng Tuyền — cặp huyệt kinh điển trị Hiếp thống); các huyệt ngực lưng (LR14, BL17, BL18) BẮT BUỘC châm xiên nông 0.3–0.5 thốn tránh tràn khí màng phổi!",
+        "clinical_notes": "Loại trừ nguyên nhân tim mạch, phổi màng phổi hoặc tổn thương đốt sống ác tính trước khi châm."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh theo YHCT kết hợp YHHĐ (Tập I, 2020)"
+  },
+  {
+    "id": "byt_bai_nao_tre_em",
+    "name": "Bại Não Trẻ Em — Hỗ Trợ Phục Hồi (Ngũ Trì) [BYT Tập I]",
+    "category": "Da Liễu & Dưỡng Sinh",
+    "icd_code": "G80",
+    "description": "Rối loạn vận động và tư thế không tiến triển do tổn thương não sớm. YHCT quy vào chứng Ngũ trì (chậm đứng, chậm đi, chậm mọc tóc, chậm mọc răng, chậm nói), Ngũ nhuyễn.",
+    "points": [
+      "GV20",
+      "EX-HN1",
+      "GB20",
+      "LI11",
+      "LI4",
+      "ST36",
+      "GB34",
+      "SP6",
+      "KI3",
+      "BL23"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Can Thận Bất Túc / Tỳ Vị Hư Nhược",
+        "symptoms": "Trẻ chậm phát triển vận động (chậm lẫy, ngồi, đứng, đi), tăng hoặc giảm trương lực cơ tứ chi, chậm nói, ăn kém, sắc mặt nhợt.",
+        "main_points": [
+          "GV20",
+          "EX-HN1",
+          "ST36",
+          "GB34",
+          "SP6",
+          "KI3"
+        ],
+        "treatment_principle": "Bổ ích Can Thận, kiện Tỳ ích khí, khai khiếu tỉnh thần.",
+        "adjunct_points": [
+          "LI11",
+          "LI4",
+          "BL23",
+          "GB20"
+        ],
+        "needle_technique": "Châm nông nhẹ nhàng không lưu kim (hoặc thủy châm / xoa bóp bấm huyệt phục hồi chức năng) kết hợp vật lý trị liệu tích cực.",
+        "clinical_notes": "Cần phối hợp đa chuyên khoa (Phục hồi chức năng, Ngôn ngữ trị liệu, Dinh dưỡng)."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh theo YHCT kết hợp YHHĐ (Tập I, 2020)"
+  },
+  {
+    "id": "byt_di_chung_viem_nao",
+    "name": "Di Chứng Viêm Não Do Virus (Ôn Bệnh) [BYT Tập I]",
+    "category": "Tâm Thần Kinh & Giấc Ngủ",
+    "icd_code": "B94.1",
+    "description": "Các di chứng thần kinh sau giai đoạn cấp của viêm não virus: yếu liệt chi, rối loạn ngôn ngữ, co cứng cơ, suy giảm trí nhớ.",
+    "points": [
+      "GV20",
+      "GV26",
+      "PC6",
+      "LI11",
+      "LI4",
+      "ST36",
+      "GB34",
+      "SP6",
+      "HT7",
+      "CV23"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Đàm Ứ Bế Lạc / Khí Âm Lưỡng Hư",
+        "symptoms": "Yếu liệt chi thể, nói khó/nói ngọng, phản xạ chậm, cơ bắp co cứng hoặc teo yếu, ngủ kém.",
+        "main_points": [
+          "GV20",
+          "PC6",
+          "LI11",
+          "ST36",
+          "GB34",
+          "SP6"
+        ],
+        "treatment_principle": "Hóa đàm khai khiếu, hoạt huyết thông lạc, ích khí dưỡng âm.",
+        "adjunct_points": [
+          "CV23",
+          "HT7",
+          "LI4"
+        ],
+        "needle_technique": "Châm bình bổ bình tả kết hợp điện châm phục hồi vận động & châm Liêm Tuyền (CV23) khi nói khó.",
+        "clinical_notes": "Can thiệp phục hồi chức năng càng sớm sau giai đoạn cấp hiệu quả càng cao."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh theo YHCT kết hợp YHHĐ (Tập I, 2020)"
+  },
+  {
+    "id": "byt_viem_gan_virus_man",
+    "name": "Viêm Gan Virus Mạn — Hỗ Trợ (Hiếp Thống) [BYT Tập I]",
+    "category": "Tiêu Hóa",
+    "icd_code": "B18",
+    "description": "Tình trạng viêm gan kéo dài > 6 tháng (HBV/HCV), thường biểu hiện mệt mỏi, tức hạ sườn phải, chán ăn. YHCT hỗ trợ nâng thể trạng, bảo vệ tế bào gan song song phác đồ kháng virus.",
+    "points": [
+      "LR14",
+      "LR3",
+      "GB34",
+      "BL18",
+      "BL20",
+      "ST36",
+      "SP6",
+      "CV12"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Can Uất Tỳ Hư",
+        "symptoms": "Đau tức âm ỉ hạ sườn phải, mệt mỏi, chán ăn, đầy bụng, phân nát, rêu lưỡi trắng mỏng, mạch huyền tế.",
+        "main_points": [
+          "LR14",
+          "LR3",
+          "ST36",
+          "SP6",
+          "BL18"
+        ],
+        "treatment_principle": "Sơ Can giải uất, kiện Tỳ hòa vị.",
+        "adjunct_points": [
+          "BL20",
+          "GB34",
+          "CV12"
+        ],
+        "needle_technique": "Châm bình bổ bình tả; lưu ý LR14 và BL18 châm xiên nông 0.4–0.5 thốn tránh tổn thương gan/phổi.",
+        "clinical_notes": "Tuân thủ tuyệt đối thuốc kháng virus và theo dõi men gan/tải lượng virus định kỳ."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh theo YHCT kết hợp YHHĐ (Tập I, 2020)"
+  },
+  {
+    "id": "byt_copd_khai_suyen",
+    "name": "Bệnh Phổi Tắc Nghẽn Mạn Tính — COPD (Khái Suyễn) [BYT Tập I]",
+    "category": "Hô Hấp",
+    "icd_code": "J44",
+    "description": "Hạn chế luồng khí thở ra mạn tính tiến triển, ho khạc đờm kéo dài và khó thở gắng sức. Châm cứu & cứu ngải hỗ trợ cải thiện chức năng hô hấp ở giai đoạn ổn định.",
+    "points": [
+      "BL13",
+      "EX-B1",
+      "CV17",
+      "CV22",
+      "LU7",
+      "LU9",
+      "ST40",
+      "ST36",
+      "BL23",
+      "KI3"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Phế Thận Khí Hư (Giai đoạn ổn định)",
+        "symptoms": "Khó thở tăng khi gắng sức, hụt hơi, ho đờm loãng, tiếng nói nhỏ, sợ gió dễ cảm lạnh, đau mỏi lưng gối, lưỡi nhạt.",
+        "main_points": [
+          "BL13",
+          "BL23",
+          "LU9",
+          "KI3",
+          "ST36",
+          "CV17"
+        ],
+        "treatment_principle": "Bổ Phế ích Thận, nạp khí bình suyễn.",
+        "adjunct_points": [
+          "EX-B1",
+          "ST40",
+          "LU7"
+        ],
+        "needle_technique": "Châm bổ kết hợp cứu ngải ấm BL13, BL23, ST36; lưu ý BL13/EX-B1 châm xiên nông 0.4–0.5 thốn tránh tràn khí màng phổi!",
+        "clinical_notes": "Bắt buộc cai thuốc lá và duy trì thuốc giãn phế quản dạng hít theo bậc nặng GOLD."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh theo YHCT kết hợp YHHĐ (Tập I, 2020)"
+  },
+  {
+    "id": "byt_benh_tri",
+    "name": "Bệnh Trĩ (Hạ Trĩ) [BYT Tập I]",
+    "category": "Tiêu Hóa",
+    "icd_code": "K64",
+    "description": "Giãn tĩnh mạch đám rối trĩ vùng hậu môn trực tràng gây đại tiện ra máu tươi, sa búi trĩ và đau rát hậu môn.",
+    "points": [
+      "BL57",
+      "GV1",
+      "GV20",
+      "BL32",
+      "SP6",
+      "ST36",
+      "ST25",
+      "TE6"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Thấp Nhiệt Hạ Chú (Trĩ sưng đau chảy máu)",
+        "symptoms": "Đại tiện ra máu đỏ tươi, búi trĩ sưng đau nóng rát, táo bón, tiểu vàng, rêu lưỡi vàng nhớt.",
+        "main_points": [
+          "BL57",
+          "GV1",
+          "BL32",
+          "ST25",
+          "TE6"
+        ],
+        "treatment_principle": "Thanh nhiệt lợi thấp, lương huyết chỉ huyết.",
+        "adjunct_points": [
+          "SP6"
+        ],
+        "needle_technique": "Châm tả Thừa Sơn (BL57 — kinh nghiệm huyệt đặc trị trĩ) & Trường Cường (GV1 châm xiên nông dọc xương cụt, không đâm vào trực tràng!).",
+        "clinical_notes": "Kết hợp ngâm rửa thảo dược ấm, ăn giàu chất xơ, tránh rặn lâu."
+      },
+      {
+        "syndrome_name": "Thể Tỳ Hư Khí Hãm (Sa búi trĩ mạn)",
+        "symptoms": "Búi trĩ sa ra ngoài khó tự co, mệt mỏi, sắc mặt nhợt, ăn kém, lưỡi nhạt.",
+        "main_points": [
+          "GV20",
+          "ST36",
+          "SP6",
+          "BL57",
+          "BL32"
+        ],
+        "treatment_principle": "Ích khí thăng đề, kiện Tỳ cố thoát.",
+        "adjunct_points": [
+          "GV1"
+        ],
+        "needle_technique": "Châm bổ + cứu ấm Bách Hội (GV20) và Túc Tam Lý (ST36) để thăng dương khí.",
+        "clinical_notes": "Trĩ độ IV hoặc tắc mạch nặng cần hội chẩn ngoại khoa."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh theo YHCT kết hợp YHHĐ (Tập I, 2020)"
+  },
+  {
+    "id": "byt2_sot_xuat_huyet_phuc_hoi",
+    "name": "Sốt Xuất Huyết Dengue — Hỗ Trợ Phục Hồi (Ôn Bệnh) [BYT Tập II 2025]",
+    "category": "Da Liễu & Dưỡng Sinh",
+    "icd_code": "A97",
+    "description": "Hướng dẫn hỗ trợ phục hồi thể trạng sau giai đoạn nguy hiểm của sốt xuất huyết Dengue (KHÔNG châm cứu khi tiểu cầu đang giảm thấp < 100 G/L hoặc có dấu hiệu xuất huyết!).",
+    "points": [
+      "ST36",
+      "SP6",
+      "PC6",
+      "LI11",
+      "CV12",
+      "HT7"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Giai đoạn Hồi phục — Khí Âm Lưỡng Hư",
+        "symptoms": "Hết sốt, tiểu cầu đã hồi phục an toàn, nhưng còn mệt mỏi kiệt sức, chán ăn, miệng khô, ngủ kém.",
+        "main_points": [
+          "ST36",
+          "SP6",
+          "PC6",
+          "CV12"
+        ],
+        "treatment_principle": "Ích khí dưỡng âm, kiện Tỳ hòa vị.",
+        "adjunct_points": [
+          "HT7"
+        ],
+        "needle_technique": "CHỈ thực hiện xoa bóp bấm huyệt nhẹ nhàng hoặc châm bổ khi tiểu cầu đã bình thường; TUYỆT ĐỐI KHÔNG châm cứu hay cạo gió trong giai đoạn sốt cấp/giảm tiểu cầu!",
+        "clinical_notes": "Theo dõi chặt các dấu hiệu cảnh báo sốt xuất huyết theo phác đồ Bộ Y tế."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — QĐ 3991/QĐ-BYT (Tập II, 29/12/2025)"
+  },
+  {
+    "id": "byt2_gerd_trao_nguoc",
+    "name": "Bệnh Trào Ngược Dạ Dày – Thực Quản (GERD / Vị Khí Nghịch) [BYT Tập II 2025]",
+    "category": "Tiêu Hóa",
+    "icd_code": "K21",
+    "description": "Dịch vị trào ngược lên thực quản gây ợ nóng, ợ chua, nóng rát sau xương ức, vướng họng. Chuẩn hóa theo QĐ 3991/QĐ-BYT (Tập II, 2025).",
+    "points": [
+      "PC6",
+      "CV12",
+      "ST36",
+      "LR3",
+      "CV17",
+      "BL21",
+      "SP4",
+      "ST44"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Can Vị Bất Hòa (Phổ biến nhất)",
+        "symptoms": "Ợ nóng, ợ chua, đau tức thượng vị lan hai mạng sườn, triệu chứng nặng hơn khi căng thẳng lo âu, mạch huyền.",
+        "main_points": [
+          "PC6",
+          "CV12",
+          "ST36",
+          "LR3",
+          "CV17"
+        ],
+        "treatment_principle": "Sơ Can hòa Vị, giáng nghịch chỉ ẩu.",
+        "adjunct_points": [
+          "SP4",
+          "BL21"
+        ],
+        "needle_technique": "Châm bình bổ bình tả PC6 + SP4 (cặp Bát Mạch Giao Hội chủ Tâm–Hung–Vị), châm tả LR3, bổ ST36.",
+        "clinical_notes": "Nâng cao đầu giường 15cm, không ăn trong vòng 3 giờ trước khi ngủ, tránh cà phê/đồ chua cay."
+      },
+      {
+        "syndrome_name": "Thể Tỳ Vị Hư Nhược",
+        "symptoms": "Ợ hơi, đầy chướng thượng vị sau ăn, ăn ít mau no, mệt mỏi, đại tiện phân nát, lưỡi nhạt có dấu răng.",
+        "main_points": [
+          "CV12",
+          "ST36",
+          "PC6",
+          "BL21",
+          "SP4"
+        ],
+        "treatment_principle": "Kiện Tỳ ích khí, hòa Vị giáng nghịch.",
+        "adjunct_points": [
+          "CV17"
+        ],
+        "needle_technique": "Châm bổ kết hợp cứu ấm Trung Quản (CV12) và Túc Tam Lý (ST36).",
+        "clinical_notes": "Nội soi thực quản dạ dày nếu có dấu hiệu nuốt nghẹn, sụt cân hoặc triệu chứng kéo dài."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — QĐ 3991/QĐ-BYT (Tập II, 29/12/2025)"
+  },
+  {
+    "id": "byt2_ibs_ruot_kich_thich",
+    "name": "Hội Chứng Ruột Kích Thích — IBS (Tiết Tả / Táo Bón) [BYT Tập II 2025]",
+    "category": "Tiêu Hóa",
+    "icd_code": "K58",
+    "description": "Rối loạn chức năng ruột mạn tính tái phát với đau bụng liên quan đại tiện và thay đổi khuôn phân (thể tiêu chảy, thể táo bón hoặc xen kẽ) theo QĐ 3991/QĐ-BYT.",
+    "points": [
+      "ST25",
+      "ST36",
+      "ST37",
+      "LR3",
+      "SP6",
+      "CV12",
+      "BL25",
+      "TE6"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Can Uất Thừa Tỳ (Đau bụng – Tiêu chảy khi stress)",
+        "symptoms": "Đau quặn bụng dưới muốn đi đại tiện ngay, đi xong đỡ đau, tái phát mạnh khi căng thẳng lo lắng, đầy hơi sôi bụng.",
+        "main_points": [
+          "ST25",
+          "ST37",
+          "LR3",
+          "ST36",
+          "SP6"
+        ],
+        "treatment_principle": "Ức Can phù Tỳ, lý khí chỉ tả.",
+        "adjunct_points": [
+          "CV12",
+          "BL25"
+        ],
+        "needle_technique": "Châm tả LR3, bình bổ bình tả ST25 (Mộ huyệt Đại Trường) & ST37 (Hạ Hợp huyệt Đại Trường).",
+        "clinical_notes": "Kết hợp chế độ ăn ít FODMAP và quản lý căng thẳng tâm lý."
+      },
+      {
+        "syndrome_name": "Thể Khí Trệ Táo Bón",
+        "symptoms": "Đau âm ỉ bụng dưới, đại tiện táo khó đi, nhiều ngày mới đi một lần, bụng trướng.",
+        "main_points": [
+          "ST25",
+          "TE6",
+          "ST37",
+          "BL25",
+          "LR3"
+        ],
+        "treatment_principle": "Hành khí đạo trệ, nhuận tràng thông tiện.",
+        "adjunct_points": [
+          "ST36"
+        ],
+        "needle_technique": "Châm tả TE6 (Chi Câu) + ST25 (Thiên Khu) giúp kích thích nhu động đại tràng.",
+        "clinical_notes": "Tăng cường chất xơ hòa tan và uống đủ nước."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — QĐ 3991/QĐ-BYT (Tập II, 29/12/2025)"
+  },
+  {
+    "id": "byt2_soi_tiet_nieu",
+    "name": "Sỏi Tiết Niệu — Hỗ Trợ Tống Sỏi (Thạch Lâm) [BYT Tập II 2025]",
+    "category": "Tiết Niệu - Sinh Dục & Nam Khoa",
+    "icd_code": "N20",
+    "description": "Sỏi thận, sỏi niệu quản hoặc bàng quang gây đau âm ỉ/cơn đau quặn thận, tiểu buốt, tiểu máu. Áp dụng YHCT cho sỏi nhỏ (< 6–7mm) không tắc nghẽn nhiễm khuẩn nặng.",
+    "points": [
+      "BL23",
+      "BL28",
+      "SP6",
+      "SP9",
+      "KI3",
+      "CV3",
+      "BL39",
+      "LR3"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Thấp Nhiệt Hạ Chú (Sỏi di chuyển gây đau)",
+        "symptoms": "Đau quặn vùng thắt lưng lan xuống hố chậu và bẹn, tiểu buốt rắt, tiểu đục hoặc tiểu máu vi thể, rêu lưỡi vàng nhớt.",
+        "main_points": [
+          "BL23",
+          "BL28",
+          "SP6",
+          "SP9",
+          "CV3"
+        ],
+        "treatment_principle": "Thanh nhiệt lợi thấp, thông lâm bài thạch, chỉ thống.",
+        "adjunct_points": [
+          "KI3",
+          "LR3",
+          "BL39"
+        ],
+        "needle_technique": "Châm tả SP9, SP6, CV3 giúp giãn cơ trơn niệu quản giảm cơn đau quặn; BL23 châm thẳng vừa phải 0.8–1.0 thốn.",
+        "clinical_notes": "Uống 2–2.5 lít nước/ngày; chuyển cấp cứu tiết niệu nếu sốt cao rét run hoặc vô niệu."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — QĐ 3991/QĐ-BYT (Tập II, 29/12/2025)"
+  },
+  {
+    "id": "byt2_loang_xuong",
+    "name": "Loãng Xương Không Kèm Gãy Xương (Cốt Tý) [BYT Tập II 2025]",
+    "category": "Cơ Xương Khớp & Thần Kinh",
+    "icd_code": "M81",
+    "description": "Giảm mật độ khoáng xương (T-score ≤ -2.5) gây đau mỏi xương toàn thân, đau cột sống mạn tính ở người cao tuổi và phụ nữ sau mãn kinh.",
+    "points": [
+      "BL11",
+      "BL23",
+      "GB39",
+      "ST36",
+      "SP6",
+      "KI3",
+      "GV4",
+      "BL20"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Thận Tinh Hư Suy / Tỳ Thận Dương Hư",
+        "symptoms": "Đau mỏi âm ỉ cột sống và các xương dài, lưng gối yếu mỏi, sợ lạnh, răng lung lay, mệt mỏi, lưỡi nhạt rêu trắng.",
+        "main_points": [
+          "BL11",
+          "GB39",
+          "BL23",
+          "KI3",
+          "ST36"
+        ],
+        "treatment_principle": "Bổ Thận điền tinh, kiện Tỳ ích khí, cường cân tráng cốt.",
+        "adjunct_points": [
+          "SP6",
+          "GV4",
+          "BL20"
+        ],
+        "needle_technique": "Châm bổ kết hợp cứu ngải ấm BL11 (Cốt Hội), GB39 (Tủy Hội), BL23, ST36; tránh ấn nắn cột sống thô bạo gây lún đốt sống!",
+        "clinical_notes": "Phối hợp bổ sung Canxi, Vitamin D3 và thuốc chống hủy xương theo phác đồ YHHĐ."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — QĐ 3991/QĐ-BYT (Tập II, 29/12/2025)"
+  },
+  {
+    "id": "byt2_dai_thao_duong",
+    "name": "Đái Tháo Đường Type 2 — Hỗ Trợ (Tiêu Khát) [BYT Tập II 2025]",
+    "category": "Tiêu Hóa",
+    "icd_code": "E11",
+    "description": "Rối loạn chuyển hóa glucose mạn tính (ăn nhiều, uống nhiều, tiểu nhiều, gầy sút hoặc biến chứng tê bì chân tay). YHCT hỗ trợ kiểm soát triệu chứng & biến chứng thần kinh ngoại biên.",
+    "points": [
+      "BL20",
+      "BL23",
+      "SP6",
+      "ST36",
+      "KI3",
+      "CV12",
+      "LU10",
+      "LI11",
+      "EX-B3"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Âm Hư Táo Nhiệt / Khí Âm Lưỡng Hư",
+        "symptoms": "Khát nước uống nhiều, tiểu nhiều, mệt mỏi, lòng bàn tay chân nóng, tê bì đầu ngón chân tay (biến chứng TK ngoại biên), lưỡi đỏ ít rêu.",
+        "main_points": [
+          "BL20",
+          "BL23",
+          "SP6",
+          "KI3",
+          "ST36"
+        ],
+        "treatment_principle": "Ích khí dưỡng âm, thanh nhiệt sinh tân, hoạt huyết thông lạc.",
+        "adjunct_points": [
+          "CV12",
+          "LU10",
+          "LI11"
+        ],
+        "needle_technique": "Châm bình bổ bình tả; ĐẶC BIỆT CẨN TRỌNG vô khuẩn và không cứu quá nóng ở bàn chân người tiểu đường để tránh bỏng loét khó lành!",
+        "clinical_notes": "Tuyệt đối không tự ý bỏ thuốc hạ đường huyết/insulin; kiểm tra HbA1c định kỳ."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — QĐ 3991/QĐ-BYT (Tập II, 29/12/2025)"
+  },
+  {
+    "id": "byt3_mach_vanh_man",
+    "name": "Hội Chứng Mạch Vành Mạn — Hỗ Trợ (Tâm Thống / Hung Tý) [BYT Tập III 2026]",
+    "category": "Tâm Thần Kinh & Giấc Ngủ",
+    "icd_code": "I25",
+    "description": "Đau thắt ngực ổn định do thiếu máu cơ tim mạn tính (giai đoạn ổn định, hỗ trợ giảm tần suất cơn đau song song phác đồ tim mạch YHHĐ theo Hướng dẫn Bộ Y tế 2026).",
+    "points": [
+      "PC6",
+      "CV17",
+      "BL15",
+      "BL14",
+      "HT7",
+      "SP6",
+      "ST40",
+      "LR3"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Tâm Huyết Ứ Trệ / Đàm Trọc Úng Tắc",
+        "symptoms": "Đau tức hoặc cảm giác đè nặng sau xương ức khi gắng sức, hồi hộp đoản khí, đỡ khi nghỉ, chất lưỡi tím tối hoặc rêu nhớt.",
+        "main_points": [
+          "PC6",
+          "CV17",
+          "BL15",
+          "HT7",
+          "SP6"
+        ],
+        "treatment_principle": "Hoạt huyết hóa ứ, thông dương tiết trọc, khoan hung chỉ thống.",
+        "adjunct_points": [
+          "BL14",
+          "ST40",
+          "LR3"
+        ],
+        "needle_technique": "Châm nhẹ nhàng PC6 (Nội Quan) & CV17 (châm ngang dưới da), BL15 châm xiên nông 0.4 thốn; KHÔNG kích thích điện châm mạnh qua vùng tim!",
+        "clinical_notes": "CẢNH BÁO CẤP CỨU: Nếu đau ngực dữ dội > 15 phút, vã mồ hôi lạnh, khó thở -> chuyển cấp cứu tim mạch ngay!"
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
+  },
+  {
+    "id": "byt3_suy_tinh_mach_chi_duoi",
+    "name": "Bệnh Tĩnh Mạch Mạn Tính Chi Dưới (Cân Lựu / Mạch Tý) [BYT Tập III 2026]",
+    "category": "Cơ Xương Khớp & Thần Kinh",
+    "icd_code": "I87.2",
+    "description": "Suy van tĩnh mạch nông/sâu chi dưới gây nặng mỏi chân về chiều, phù mắt cá chân, chuột rút ban đêm và nổi tĩnh mạch ngoằn ngoèo.",
+    "points": [
+      "SP6",
+      "SP9",
+      "SP10",
+      "ST36",
+      "BL57",
+      "BL40",
+      "GB34",
+      "KI3"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Khí Hư Huyết Ứ / Thấp Trệ Chi Dưới",
+        "symptoms": "Nặng tức bắp chân tăng khi đứng lâu, phù nhẹ vùng mắt cá về chiều, chuột rút về đêm, tĩnh mạch nông nổi xanh.",
+        "main_points": [
+          "SP6",
+          "SP9",
+          "SP10",
+          "ST36",
+          "BL57"
+        ],
+        "treatment_principle": "Ích khí hoạt huyết, lợi thấp thông mạch.",
+        "adjunct_points": [
+          "GB34",
+          "KI3"
+        ],
+        "needle_technique": "Châm bình bổ bình tả; TUYỆT ĐỐI KHÔNG châm xuyên trực tiếp vào búi tĩnh mạch đang giãn phồng (tránh chảy máu tụ máu)!",
+        "clinical_notes": "Kết hợp mang vớ áp lực y khoa, kê cao chân khi ngủ, tránh đứng ngồi bất động lâu."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
+  },
+  {
+    "id": "byt3_tang_tiet_mo_hoi",
+    "name": "Tăng Tiết Mồ Hôi Nguyên Phát (Chứng Hãn) [BYT Tập III 2026]",
+    "category": "Da Liễu & Dưỡng Sinh",
+    "icd_code": "R61",
+    "description": "Ra mồ hôi quá mức tại lòng bàn tay, bàn chân, nách hoặc toàn thân không do bệnh lý nền. YHCT phân thành Tự hãn (ban ngày, khí hư) và Đạo hãn (ban đêm, âm hư).",
+    "points": [
+      "KI7",
+      "LI4",
+      "HT6",
+      "PC6",
+      "PC8",
+      "ST36",
+      "SP6",
+      "BL13"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Phế Vệ Khí Hư (Tự hãn)",
+        "symptoms": "Tự ra mồ hôi ban ngày, tăng mạnh khi vận động nhẹ, dễ cảm lạnh, hụt hơi mệt mỏi, lưỡi nhạt.",
+        "main_points": [
+          "KI7",
+          "LI4",
+          "BL13",
+          "ST36"
+        ],
+        "treatment_principle": "Ích khí cố biểu, chỉ hãn.",
+        "adjunct_points": [
+          "PC6",
+          "PC8"
+        ],
+        "needle_technique": "Cặp huyệt kinh điển trị mồ hôi: Bổ Phục Lưu (KI7) + Tả Hợp Cốc (LI4).",
+        "clinical_notes": "Kết hợp ngâm tay chân lá lốt/ngải cứu ấm."
+      },
+      {
+        "syndrome_name": "Thể Âm Hư Hỏa Vượng (Đạo hãn / Mồ hôi tay chân nóng)",
+        "symptoms": "Ra mồ hôi trộm khi ngủ, lòng bàn tay chân nóng ẩm, hồi hộp, miệng khô, lưỡi đỏ ít rêu.",
+        "main_points": [
+          "HT6",
+          "KI7",
+          "SP6",
+          "PC8"
+        ],
+        "treatment_principle": "Tư âm giáng hỏa, liễm hãn.",
+        "adjunct_points": [
+          "LI4"
+        ],
+        "needle_technique": "Châm bổ Âm Khích (HT6 — Khích huyệt Kinh Tâm trị đạo hãn) + Phục Lưu (KI7) + Tam Âm Giao (SP6).",
+        "clinical_notes": "Loại trừ cường giáp hoặc lao phổi khi có ra mồ hôi trộm kèm sụt cân."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
+  },
+  {
+    "id": "byt3_thoai_hoa_cot_song",
+    "name": "Thoái Hóa Cột Sống Cổ & Thắt Lưng (Chứng Tý) [BYT Tập III 2026]",
+    "category": "Cơ Xương Khớp & Thần Kinh",
+    "icd_code": "M47",
+    "description": "Tổn thương thoái hóa sụn khớp, đĩa đệm và thân đốt sống mạn tính gây đau cột sống kiểu cơ học, hạn chế vận động và nguy cơ chèn ép rễ thần kinh.",
+    "points": [
+      "GV14",
+      "GB20",
+      "GB21",
+      "SI3",
+      "BL23",
+      "BL25",
+      "GV3",
+      "BL40",
+      "GB34",
+      "KI3"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Phong Hàn Thấp / Huyết Ứ (Đợt đau cấp)",
+        "symptoms": "Đau cứng cột sống cổ hoặc thắt lưng tăng khi trời lạnh hoặc vận động mạnh, co cứng cơ cạnh sống, ấn đau rõ.",
+        "main_points": [
+          "GV14",
+          "GB20",
+          "BL23",
+          "BL25",
+          "BL40",
+          "GB34"
+        ],
+        "treatment_principle": "Khu phong tán hàn, trừ thấp, hoạt huyết thông lạc.",
+        "adjunct_points": [
+          "SI3",
+          "GV3"
+        ],
+        "needle_technique": "Châm bình bổ bình tả kết hợp ôn châm/điện châm và xoa bóp giãn cơ cạnh sống.",
+        "clinical_notes": "Kết hợp bài tập tăng cường cơ lõi cột sống và giữ tư thế đúng."
+      },
+      {
+        "syndrome_name": "Thể Can Thận Hư (Đau âm ỉ mạn tính)",
+        "symptoms": "Đau mỏi cột sống kéo dài, tăng khi đứng/ngồi lâu, đỡ khi nằm nghỉ, ù tai, gối mỏi.",
+        "main_points": [
+          "BL23",
+          "KI3",
+          "GB34",
+          "GV3",
+          "BL40"
+        ],
+        "treatment_principle": "Bổ ích Can Thận, cường cân tráng cốt.",
+        "adjunct_points": [
+          "SI3",
+          "GV14"
+        ],
+        "needle_technique": "Châm bổ kết hợp cứu ngải ấm BL23, GV3, KI3.",
+        "clinical_notes": "Đánh giá dấu hiệu rễ thần kinh bằng Tab 15 Tiết Đoạn TK Da C4–S2."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
+  },
+  {
+    "id": "byt3_viem_gan_got_achilles",
+    "name": "Viêm Gân Gót Achilles (Cước Tý) [BYT Tập III 2026]",
+    "category": "Cơ Xương Khớp & Thần Kinh",
+    "icd_code": "M76.6",
+    "description": "Viêm hoặc thoái hóa gân gót Achilles do quá tải vận động, chạy bộ hoặc đi giày cứng gây đau cứng sau gót chân, đặc biệt vào buổi sáng.",
+    "points": [
+      "BL60",
+      "KI3",
+      "BL57",
+      "BL58",
+      "BL61",
+      "KI4",
+      "GB34"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Khí Trệ Huyết Ứ / Can Thận Hư",
+        "symptoms": "Đau nhức vùng gân gót trên xương gót 2–6 cm, sưng nhẹ dọc gân, cứng gót buổi sáng và đau khi kiễng chân.",
+        "main_points": [
+          "BL60",
+          "KI3",
+          "BL57",
+          "GB34"
+        ],
+        "treatment_principle": "Hoạt huyết thông lạc, thư cân chỉ thống, bổ Can Thận.",
+        "adjunct_points": [
+          "BL58",
+          "BL61",
+          "KI4"
+        ],
+        "needle_technique": "Châm thấu Côn Lôn (BL60) ⇄ Thái Khê (KI3) phía trước gân gót (KHÔNG đâm xuyên trực tiếp vào sợi gân Achilles đang viêm!), phối hợp giải cơ bụng chân – cơ dép (BL57, BL58).",
+        "clinical_notes": "Kết hợp bài tập giãn cơ bụng chân và giảm tải chạy nhảy trong 2–4 tuần."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
+  },
+  {
+    "id": "byt3_hoai_tu_chom_xuong_dui",
+    "name": "Hoại Tử Vô Khuẩn Chỏm Xương Đùi — Hỗ Trợ (Cốt Tý) [BYT Tập III 2026]",
+    "category": "Cơ Xương Khớp & Thần Kinh",
+    "icd_code": "M87",
+    "description": "Thiếu máu nuôi dưỡng chỏm xương đùi (giai đoạn sớm I–II) gây đau sâu vùng bẹn – khớp háng lan xuống mặt trước trong đùi, hạn chế xoay trong khớp háng.",
+    "points": [
+      "GB30",
+      "GB29",
+      "ST31",
+      "SP12",
+      "GB34",
+      "GB39",
+      "BL23",
+      "KI3"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Khí Trệ Huyết Ứ / Thận Hư Cốt Tý",
+        "symptoms": "Đau sâu vùng bẹn và khớp háng, đi khập khiễng, hạn chế giạng và xoay trong đùi, đau tăng khi đi lại mang vác.",
+        "main_points": [
+          "GB30",
+          "GB29",
+          "ST31",
+          "GB34",
+          "BL23"
+        ],
+        "treatment_principle": "Hoạt huyết hóa ứ, thông lạc chỉ thống, bổ Thận tráng cốt.",
+        "adjunct_points": [
+          "GB39",
+          "KI3",
+          "SP12"
+        ],
+        "needle_technique": "Châm bình bổ bình tả kết hợp ôn châm vùng khớp háng; lưu ý SP12/ST31 tránh động mạch đùi vùng bẹn.",
+        "clinical_notes": "Bắt buộc ngưng rượu bia/corticoid kéo dài và theo dõi MRI khớp háng định kỳ; giai đoạn III–IV cần hội chẩn chấn thương chỉnh hình."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
+  },
+  {
+    "id": "byt3_huyet_ap_thap",
+    "name": "Huyết Áp Thấp (Huyễn Vựng) [BYT Tập III 2026]",
+    "category": "Tâm Thần Kinh & Giấc Ngủ",
+    "icd_code": "I95",
+    "description": "Huyết áp tâm thu < 90 mmHg và/hoặc tâm trương < 60 mmHg kèm hoa mắt chóng mặt khi đứng dậy đột ngột, mệt mỏi, lạnh tay chân.",
+    "points": [
+      "GV20",
+      "ST36",
+      "PC6",
+      "CV6",
+      "CV4",
+      "SP6",
+      "BL20",
+      "BL23"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Khí Huyết Lưỡng Hư / Tâm Tỳ Dương Hư",
+        "symptoms": "Hoa mắt chóng mặt khi thay đổi tư thế, hồi hộp, mệt mỏi, sắc mặt nhợt, tay chân lạnh, lưỡi nhạt, mạch trầm tế nhược.",
+        "main_points": [
+          "GV20",
+          "ST36",
+          "PC6",
+          "CV6",
+          "SP6"
+        ],
+        "treatment_principle": "Ích khí dưỡng huyết, ôn dương thăng áp.",
+        "adjunct_points": [
+          "CV4",
+          "BL20",
+          "BL23"
+        ],
+        "needle_technique": "Châm bổ nhẹ nhàng kết hợp cứu ngải ấm Bách Hội (GV20), Khí Hải (CV6) và Túc Tam Lý (ST36); cho bệnh nhân nằm thoải mái khi châm tránh vựng châm!",
+        "clinical_notes": "Uống đủ nước, không bỏ bữa sáng, đứng dậy từ từ khi ngủ dậy."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
+  },
+  {
+    "id": "byt3_viem_truc_trang_sau_xa",
+    "name": "Viêm Trực Tràng Chảy Máu Sau Tia Xạ — Hỗ Trợ (Tiện Huyết) [BYT Tập III 2026]",
+    "category": "Tiêu Hóa",
+    "icd_code": "K62.7",
+    "description": "Biến chứng niêm mạc trực tràng sau xạ trị vùng tiểu khung gây đại tiện ra máu, mót rặn, đau bụng dưới.",
+    "points": [
+      "SP6",
+      "SP10",
+      "ST36",
+      "ST37",
+      "ST25",
+      "BL32",
+      "CV6"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Nhiệt Độc Thương Âm / Tỳ Hư Bất Nhiếp Huyết",
+        "symptoms": "Đại tiện có máu tươi hoặc nhầy máu, mót rặn, mệt mỏi thiếu máu, miệng khô hoặc ăn kém.",
+        "main_points": [
+          "SP6",
+          "SP10",
+          "ST36",
+          "ST37",
+          "BL32"
+        ],
+        "treatment_principle": "Thanh nhiệt lương huyết, kiện Tỳ nhiếp huyết.",
+        "adjunct_points": [
+          "ST25",
+          "CV6"
+        ],
+        "needle_technique": "Châm bình bổ bình tả ở các huyệt tứ chi và vùng cùng; tránh châm sâu vùng bụng dưới đang tổn thương mô sau xạ.",
+        "clinical_notes": "Theo dõi công thức máu và phối hợp chặt chẽ bác sĩ chuyên khoa Ung bướu – Tiêu hóa."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
+  },
+  {
+    "id": "byt3_beo_phi",
+    "name": "Béo Phì (Phì Quý Nhân) [BYT Tập III 2026]",
+    "category": "Da Liễu & Dưỡng Sinh",
+    "icd_code": "E66",
+    "description": "Tích tụ mỡ thừa bất thường (BMI ≥ 25 theo chuẩn châu Á) ảnh hưởng sức khỏe chuyển hóa. YHCT điều trị kết hợp châm cứu / cấy chỉ điều hòa Tỳ Vị và chuyển hóa.",
+    "points": [
+      "CV12",
+      "ST25",
+      "CV6",
+      "CV4",
+      "ST36",
+      "ST40",
+      "SP6",
+      "SP9",
+      "LI11",
+      "ST44"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Vị Nhiệt Thấp Trở (Thèm ăn nhiều)",
+        "symptoms": "Ăn khỏe mau đói, bụng to chắc, hay khát thích uống lạnh, táo bón, rêu lưỡi vàng nhớt.",
+        "main_points": [
+          "CV12",
+          "ST25",
+          "ST44",
+          "LI11",
+          "ST40"
+        ],
+        "treatment_principle": "Thanh Vị tả hỏa, hóa thấp tiêu trệ.",
+        "adjunct_points": [
+          "SP9",
+          "ST36"
+        ],
+        "needle_technique": "Châm tả ST44, LI11, ST40; có thể kết hợp điện châm vùng bụng (CV12, ST25) hoặc cấy chỉ định kỳ 14 ngày/lần.",
+        "clinical_notes": "Bắt buộc phối hợp thâm hụt calo khoa học và tập luyện đều đặn."
+      },
+      {
+        "syndrome_name": "Thể Tỳ Hư Đàm Thấp (Béo bệu mệt mỏi)",
+        "symptoms": "Người nặng nề mệt mỏi, ăn không nhiều nhưng dễ tăng cân, phù nhẹ, phân nát, lưỡi bệu có dấu răng.",
+        "main_points": [
+          "ST36",
+          "SP9",
+          "ST40",
+          "CV6",
+          "ST25"
+        ],
+        "treatment_principle": "Kiện Tỳ ích khí, trừ thấp hóa đàm.",
+        "adjunct_points": [
+          "SP6",
+          "CV4"
+        ],
+        "needle_technique": "Châm bổ ST36, CV6 kết hợp bình tả SP9, ST40; cứu ấm vùng bụng dưới.",
+        "clinical_notes": "Tầm soát kèm đái tháo đường, gan nhiễm mỡ và rối loạn lipid máu."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
+  },
+  {
+    "id": "byt3_trung_ca",
+    "name": "Trứng Cá (Phấn Thích) [BYT Tập III 2026]",
+    "category": "Da Liễu & Dưỡng Sinh",
+    "icd_code": "L70",
+    "description": "Bệnh viêm mạn tính đơn vị nang lông – tuyến bã vùng mặt, ngực, lưng trên. Chuẩn hóa theo Hướng dẫn Bộ Y tế Tập III (2026).",
+    "points": [
+      "LI11",
+      "LI4",
+      "ST44",
+      "SP10",
+      "SP6",
+      "BL13",
+      "GV14",
+      "ST36"
+    ],
+    "syndromes": [
+      {
+        "syndrome_name": "Thể Phế Kinh Phong Nhiệt / Tỳ Vị Thấp Nhiệt",
+        "symptoms": "Mụn sẩn đỏ, mụn mủ vùng trán, má, quanh mũi miệng, da mặt bóng dầu, miệng khô hoặc táo bón, lưỡi đỏ rêu vàng.",
+        "main_points": [
+          "LI11",
+          "LI4",
+          "ST44",
+          "SP10",
+          "GV14"
+        ],
+        "treatment_principle": "Thanh Phế lương huyết, thanh nhiệt hóa thấp giải độc.",
+        "adjunct_points": [
+          "BL13",
+          "SP6",
+          "ST36"
+        ],
+        "needle_technique": "Châm tả LI11, LI4, ST44; có thể chích lể giác hơi nhẹ Đại Chùy (GV14) hoặc Phế Du (BL13) để thanh nhiệt lương huyết.",
+        "clinical_notes": "Hạn chế đường ngọt, sữa bò và thức khuya; giữ vệ sinh da mặt đúng cách."
+      }
+    ],
+    "classic_reference": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị YHCT kết hợp YHHĐ (Tập III, 2026)"
   }
 ]

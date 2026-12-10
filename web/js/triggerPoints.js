@@ -30,7 +30,7 @@ function normMeshKey(name) {
 
 async function ensureTpData() {
   if (tpData.length > 0) return;
-  const res = await fetch('/data/trigger_points.json?v=master_z88');
+  const res = await fetch('/data/trigger_points.json?v=master_z92');
   if (res.ok) tpData = await res.json();
 }
 

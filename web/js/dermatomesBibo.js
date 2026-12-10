@@ -14,7 +14,7 @@ let dermLabelRaf = null;
 
 async function ensureDermData() {
   if (biboList.length > 0) return;
-  const res = await fetch('/data/dermatomes_bibo.json?v=master_z89');
+  const res = await fetch('/data/dermatomes_bibo.json?v=master_z92');
   if (res.ok) {
     const json = await res.json();
     biboList = json.bibo || [];

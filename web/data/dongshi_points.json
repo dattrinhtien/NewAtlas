@@ -70,6 +70,31 @@
       "indications": "Phá ứ tiêu hạch: trúng phong liệt nửa người, liệt mặt, đau nửa đầu, u tuyến giáp, hạch cổ.",
       "note": "Đảo Mã 3 huyệt mặt ngoài cẳng chân.",
       "free_trial": false
+    },
+    {
+      "id": "combo_tu_ma",
+      "name": "Tứ Mã (Thượng – Trung – Hạ — Đệ Nhất Phế & Da Liễu)",
+      "codes": [
+        "88.18",
+        "88.17",
+        "88.19"
+      ],
+      "indications": "Viêm mũi dị ứng, hen suyễn, vẩy nến, chàm, mề đay, đau mạng sườn, ù tai, liệt mặt.",
+      "note": "Đảo Mã 3 kim mặt trước ngoài đùi; dùng thử miễn phí!",
+      "free_trial": true
+    },
+    {
+      "id": "combo_ngoai_tam_quan",
+      "name": "Ngoại Tam Quan + Tam Trọng (Tiêu U Hạch & Bướu Cổ)",
+      "codes": [
+        "77.27",
+        "77.05",
+        "77.06",
+        "77.07"
+      ],
+      "indications": "U tuyến giáp, bướu cổ, viêm amidan mạn, hạch cổ, liệt nửa người, đau nửa đầu.",
+      "note": "Phối hợp dọc bờ ngoài xương mác tăng lực phá ứ tán kết.",
+      "free_trial": false
     }
   ],
   "points": [
@@ -86,7 +111,10 @@
       "location": "Mặt gan tay đốt gần ngón trỏ, chính giữa bờ quay.",
       "indications": "Bệnh tim, đau đầu gối, thoát vị bẹn (sán khí), đau mắt.",
       "puncture_guide": "Châm 0.1–0.2 thốn bằng kim hào châm nhỏ; tránh châm 2 tay cùng lúc.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Châm 0.1–0.2 thốn bằng kim hào châm nhỏ; tránh châm 2 tay cùng lúc.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "11.02",
@@ -101,7 +129,10 @@
       "location": "Trên Đại Gian 0.2 thốn (về phía đầu ngón trỏ), mặt gan tay bờ quay.",
       "indications": "Viêm phế quản, hen suyễn, khạc đờm vàng, đau khớp gối, đau khóe mắt.",
       "puncture_guide": "Thường Đảo Mã cùng Đại Gian (11.01) trị bệnh hô hấp & thoát vị bẹn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Thường Đảo Mã cùng Đại Gian (11.01) trị bệnh hô hấp & thoát vị bẹn.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "11.03",
@@ -116,7 +147,10 @@
       "location": "Mặt gan tay đốt giữa ngón trỏ, bờ quay, trên Tiểu Gian 0.2 thốn.",
       "indications": "Viêm niệu đạo, đau răng, đau dạ dày, thoát vị bẹn.",
       "puncture_guide": "Châm 0.1–0.2 thốn, phối hợp nhóm Ngũ Gian.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Châm 0.1–0.2 thốn, phối hợp nhóm Ngũ Gian.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "11.04",
@@ -131,7 +165,10 @@
       "location": "Chính giữa mặt gan tay đốt gần ngón trỏ.",
       "indications": "Hồi hộp đánh trống ngực, tức ngực, đau khớp gối, chóng mặt, đau lưng.",
       "puncture_guide": "Châm 0.1–0.2 thốn, hiệu quả cao trong bệnh lý tâm mạch & khớp gối.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Châm 0.1–0.2 thốn, hiệu quả cao trong bệnh lý tâm mạch & khớp gối.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "11.05",
@@ -146,7 +183,10 @@
       "location": "Chính giữa mặt gan tay đốt giữa ngón trỏ.",
       "indications": "Đau dạ dày, viêm niệu đạo, đau răng, tiểu buốt.",
       "puncture_guide": "Châm nông 0.1–0.2 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Châm nông 0.1–0.2 thốn.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "11.06",
@@ -161,7 +201,10 @@
       "location": "Mặt gan tay đốt giữa ngón áp út, bờ trụ.",
       "indications": "Đau tử cung, rối loạn kinh nguyệt, khí hư, vô sinh nữ, tiểu buốt.",
       "puncture_guide": "Châm 0.1–0.2 thốn, thường phối hợp Phụ Khoa (11.24) ở tay đối bên.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Châm 0.1–0.2 thốn, thường phối hợp Phụ Khoa (11.24) ở tay đối bên.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "11.17",
@@ -176,7 +219,10 @@
       "location": "Mặt gan tay đốt gần ngón trỏ, bờ trụ (đối diện Đại Gian).",
       "indications": "Can hỏa vượng, dễ cáu gắt, chảy nước mắt sống, mồ hôi tay, chàm da tay, cảm mạo sổ mũi.",
       "puncture_guide": "Đặc hiệu trị bệnh Can & da liễu bàn tay; châm 0.1–0.2 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Đặc hiệu trị bệnh Can & da liễu bàn tay; châm 0.1–0.2 thốn.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "11.24",
@@ -191,7 +237,10 @@
       "location": "Bờ trụ mặt mu đốt gần ngón cái (gồm 2 huyệt chia 3 phần đốt gần).",
       "indications": "Huyệt Đệ Nhất Phụ Khoa của Đổng Thị: đau bụng kinh, u xơ tử cung, rối loạn kinh nguyệt, vô sinh.",
       "puncture_guide": "Châm sát xương 0.2 thốn (2 huyệt Đảo Mã), phối Hoàn Sào (11.06) tay đối bên.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Châm sát xương 0.2 thốn (2 huyệt Đảo Mã), phối Hoàn Sào (11.06) tay đối bên.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "11.25",
@@ -206,7 +255,10 @@
       "location": "Chính giữa mặt mu đốt gần ngón cái (3 điểm thẳng hàng).",
       "indications": "Vết thương lâu lành, loét da tiểu đường, mụn nhọt mưng mủ không vỡ.",
       "puncture_guide": "Dùng kim tam lăng chích nặn 2–3 giọt máu đen — hiệu quả lành thương kinh ngạc.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Dùng kim tam lăng chích nặn 2–3 giọt máu đen — hiệu quả lành thương kinh ngạc.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "11.27",
@@ -221,7 +273,10 @@
       "location": "Đường tiếp giáp da gan – mu bờ quay đốt gần ngón cái (5 điểm đều nhau).",
       "indications": "Ngũ Hổ 1 trị đau ngón tay; 3 trị đau ngón chân; 4 trị đau mu chân; 5 trị đau gót chân & gai gót!",
       "puncture_guide": "Châm sát xương 0.2 thốn, bấm tìm điểm đau nhất trên chuỗi Ngũ Hổ.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Ngũ Tạng toàn tức trên đốt ngón tay (Tâm – Phế – Can – Thận).",
+      "depth_dongkhi": "Châm sát xương 0.2 thốn, bấm tìm điểm đau nhất trên chuỗi Ngũ Hổ.",
+      "safety": "Ngón tay giàu đầu mút thần kinh, châm gọn tay dứt khoát; sát khuẩn kỹ."
     },
     {
       "code": "22.01",
@@ -236,7 +291,10 @@
       "location": "Ô mô cái mặt gan tay, dưới kẽ xương bàn tay 1–2 khoảng 1 thốn.",
       "indications": "Đau lưng trên (vùng Cao Hoang), viêm phổi, cảm ho, đau khớp gối.",
       "puncture_guide": "Đảo Mã cùng Trọng Tiên (22.02) trị đau lưng trên & bệnh Phế cực mạnh.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Cột sống, Khí huyết & Phế – Thận trên xương bàn tay.",
+      "depth_dongkhi": "Đảo Mã cùng Trọng Tiên (22.02) trị đau lưng trên & bệnh Phế cực mạnh.",
+      "safety": "Linh Cốt – Đại Bạch CẤM phụ nữ có thai; tránh mạch máu mu tay."
     },
     {
       "code": "22.02",
@@ -251,7 +309,10 @@
       "location": "Ô mô cái mặt gan tay, tại chỗ giao xương bàn tay 1 và 2 (trên Trọng Tử 1 thốn).",
       "indications": "Đau lưng trên, viêm phế quản, hen suyễn, đau gối, hồi hộp.",
       "puncture_guide": "Châm 0.5–1.0 thốn hướng về mu tay, luôn phối Trọng Tử (22.01).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Cột sống, Khí huyết & Phế – Thận trên xương bàn tay.",
+      "depth_dongkhi": "Châm 0.5–1.0 thốn hướng về mu tay, luôn phối Trọng Tử (22.01).",
+      "safety": "Linh Cốt – Đại Bạch CẤM phụ nữ có thai; tránh mạch máu mu tay."
     },
     {
       "code": "22.04",
@@ -266,7 +327,10 @@
       "location": "Mu bàn tay, sát bờ quay xương bàn tay 2, chỗ lõm sau khớp bàn ngón (gần Tam Gian LI3).",
       "indications": "Đau thần kinh tọa, đau lưng cấp, sốt cao ở trẻ em, đau đầu, hen suyễn.",
       "puncture_guide": "Luôn phối Đảo Mã với Linh Cốt (22.05) — bộ huyệt số 1 của Đổng Thị! (Cấm phụ nữ có thai).",
-      "free_trial": true
+      "free_trial": true,
+      "reaction_area": "Khu phản ứng Cột sống, Khí huyết & Phế – Thận trên xương bàn tay.",
+      "depth_dongkhi": "Luôn phối Đảo Mã với Linh Cốt (22.05) — bộ huyệt số 1 của Đổng Thị! (Cấm phụ nữ có thai).",
+      "safety": "Linh Cốt – Đại Bạch CẤM phụ nữ có thai; tránh mạch máu mu tay."
     },
     {
       "code": "22.05",
@@ -281,7 +345,10 @@
       "location": "Mu bàn tay, ngay góc nhọn giao nhau giữa xương bàn tay 1 và 2 (sau Hợp Cốc LI4 ~1 thốn).",
       "indications": "Huyệt Đại Bổ Khí số 1 của Đổng Thị: đau thần kinh tọa, đau lưng, liệt nửa người, đau đầu, ù tai, đau bụng kinh.",
       "puncture_guide": "Châm sâu 1.0–1.5 thốn sát xương (có thể thấu về Trọng Tiên). Phối Đại Bạch (22.04) hiệu quả cắt đau tức thì! (Cấm có thai).",
-      "free_trial": true
+      "free_trial": true,
+      "reaction_area": "Khu phản ứng Cột sống, Khí huyết & Phế – Thận trên xương bàn tay.",
+      "depth_dongkhi": "Châm sâu 1.0–1.5 thốn sát xương (có thể thấu về Trọng Tiên). Phối Đại Bạch (22.04) hiệu quả cắt đau tức thì! (Cấm có thai).",
+      "safety": "Linh Cốt – Đại Bạch CẤM phụ nữ có thai; tránh mạch máu mu tay."
     },
     {
       "code": "22.06",
@@ -296,7 +363,10 @@
       "location": "Mu bàn tay, khe xương bàn tay 4–5, sau khớp bàn ngón 0.5 thốn (gần Trung Chử TE3).",
       "indications": "Đau lưng do Thận hư, đau thần kinh tọa, chóng mặt, mỏi mắt, tiểu đêm, phù chi dưới.",
       "puncture_guide": "Châm 0.3–0.5 thốn; phối Hạ Bạch (22.07) thành cặp bổ Thận trị đau lưng.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Cột sống, Khí huyết & Phế – Thận trên xương bàn tay.",
+      "depth_dongkhi": "Châm 0.3–0.5 thốn; phối Hạ Bạch (22.07) thành cặp bổ Thận trị đau lưng.",
+      "safety": "Linh Cốt – Đại Bạch CẤM phụ nữ có thai; tránh mạch máu mu tay."
     },
     {
       "code": "22.07",
@@ -311,7 +381,10 @@
       "location": "Mu bàn tay, khe xương bàn tay 4–5, trên Trung Bạch 1 thốn.",
       "indications": "Đau lưng, răng ê buốt, đau sườn, chóng mặt, suy nhược cơ thể.",
       "puncture_guide": "Đảo Mã cùng Trung Bạch (22.06).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Cột sống, Khí huyết & Phế – Thận trên xương bàn tay.",
+      "depth_dongkhi": "Đảo Mã cùng Trung Bạch (22.06).",
+      "safety": "Linh Cốt – Đại Bạch CẤM phụ nữ có thai; tránh mạch máu mu tay."
     },
     {
       "code": "22.08",
@@ -326,7 +399,10 @@
       "location": "Bờ trụ bàn tay, trước cổ tay 2.5 thốn, sát bờ dưới xương bàn tay 5 (gần Hậu Khê SI3).",
       "indications": "Bổ Thận cực mạnh: đau thắt lưng, ù tai, đau đầu, mỏi mắt, đau thần kinh tọa, tiểu đêm.",
       "puncture_guide": "Châm sát xương 0.5–1.0 thốn, phối Uyển Thuận Nhị (22.09).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Cột sống, Khí huyết & Phế – Thận trên xương bàn tay.",
+      "depth_dongkhi": "Châm sát xương 0.5–1.0 thốn, phối Uyển Thuận Nhị (22.09).",
+      "safety": "Linh Cốt – Đại Bạch CẤM phụ nữ có thai; tránh mạch máu mu tay."
     },
     {
       "code": "22.09",
@@ -341,7 +417,10 @@
       "location": "Bờ trụ bàn tay, trước cổ tay 1.5 thốn, trên Uyển Thuận Nhất 1 thốn.",
       "indications": "Đau thắt lưng, đau vai gáy, chảy máu cam, tiểu khó.",
       "puncture_guide": "Châm sát xương 0.5–1.0 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Cột sống, Khí huyết & Phế – Thận trên xương bàn tay.",
+      "depth_dongkhi": "Châm sát xương 0.5–1.0 thốn.",
+      "safety": "Linh Cốt – Đại Bạch CẤM phụ nữ có thai; tránh mạch máu mu tay."
     },
     {
       "code": "33.01",
@@ -356,7 +435,10 @@
       "location": "Mặt sau bờ quay cẳng tay, trên cổ tay 2 thốn, sát bờ xương quay.",
       "indications": "Trĩ nội/ngoại, sa trực tràng, táo bón, đau bụng kinh, viêm niệu đạo.",
       "puncture_guide": "Châm xiên 0.5–0.8 thốn, phối bộ Tam Kỳ (Kỳ Môn – Kỳ Giác – Kỳ Chính).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Can – Tâm – Phế – Tỳ dọc trục xương quay/trụ cẳng tay.",
+      "depth_dongkhi": "Châm xiên 0.5–0.8 thốn, phối bộ Tam Kỳ (Kỳ Môn – Kỳ Giác – Kỳ Chính).",
+      "safety": "Tránh châm mạnh vào dây thần kinh giữa và động mạch quay/trụ."
     },
     {
       "code": "33.02",
@@ -371,7 +453,10 @@
       "location": "Trên Kỳ Môn 2 thốn (trên cổ tay 4 thốn), dọc đường nối LI5–LI11.",
       "indications": "Trĩ, táo bón, đau vùng hậu môn trực tràng, đau bụng dưới.",
       "puncture_guide": "Đảo Mã cùng Kỳ Môn (33.01) & Kỳ Chính (33.03).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Can – Tâm – Phế – Tỳ dọc trục xương quay/trụ cẳng tay.",
+      "depth_dongkhi": "Đảo Mã cùng Kỳ Môn (33.01) & Kỳ Chính (33.03).",
+      "safety": "Tránh châm mạnh vào dây thần kinh giữa và động mạch quay/trụ."
     },
     {
       "code": "33.03",
@@ -386,7 +471,10 @@
       "location": "Trên Kỳ Giác 2 thốn (trên cổ tay 6 thốn), chính giữa cẳng tay bờ quay.",
       "indications": "Trĩ, viêm trực tràng, táo bón mạn tính.",
       "puncture_guide": "Bộ Tam Kỳ chuyên trị bệnh đại trường & trĩ.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Can – Tâm – Phế – Tỳ dọc trục xương quay/trụ cẳng tay.",
+      "depth_dongkhi": "Bộ Tam Kỳ chuyên trị bệnh đại trường & trĩ.",
+      "safety": "Tránh châm mạnh vào dây thần kinh giữa và động mạch quay/trụ."
     },
     {
       "code": "33.04",
@@ -401,7 +489,10 @@
       "location": "Mặt sau cẳng tay, trên nếp cổ tay 3 thốn (vị trí Chi Câu TE6).",
       "indications": "Táo bón, hồi hộp tức ngực, đau hông sườn, đau cẳng tay.",
       "puncture_guide": "Đảo Mã cùng Hỏa Lăng (33.05) & Hỏa Sơn (33.06) trị đau sườn & táo bón.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Can – Tâm – Phế – Tỳ dọc trục xương quay/trụ cẳng tay.",
+      "depth_dongkhi": "Đảo Mã cùng Hỏa Lăng (33.05) & Hỏa Sơn (33.06) trị đau sườn & táo bón.",
+      "safety": "Tránh châm mạnh vào dây thần kinh giữa và động mạch quay/trụ."
     },
     {
       "code": "33.05",
@@ -416,7 +507,10 @@
       "location": "Mặt sau cẳng tay, trên nếp cổ tay 5 thốn (trên Hỏa Xuyến 2 thốn).",
       "indications": "Tức ngực, đau thắt ngực, co rút bàn tay.",
       "puncture_guide": "Châm 0.5–1.0 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Can – Tâm – Phế – Tỳ dọc trục xương quay/trụ cẳng tay.",
+      "depth_dongkhi": "Châm 0.5–1.0 thốn.",
+      "safety": "Tránh châm mạnh vào dây thần kinh giữa và động mạch quay/trụ."
     },
     {
       "code": "33.06",
@@ -431,7 +525,10 @@
       "location": "Mặt sau cẳng tay, trên nếp cổ tay 6.5 thốn (trên Hỏa Lăng 1.5 thốn).",
       "indications": "Đau ngực, chuột rút, đau cẳng tay.",
       "puncture_guide": "Châm 0.8–1.2 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Can – Tâm – Phế – Tỳ dọc trục xương quay/trụ cẳng tay.",
+      "depth_dongkhi": "Châm 0.8–1.2 thốn.",
+      "safety": "Tránh châm mạnh vào dây thần kinh giữa và động mạch quay/trụ."
     },
     {
       "code": "33.08",
@@ -446,7 +543,10 @@
       "location": "Mặt sau ngoài cẳng tay, trên cổ tay 6.5 thốn, bờ ngoài xương quay.",
       "indications": "Đau thần kinh tọa, đau bụng dưới, tê chân, viêm họng, hóc xương cá.",
       "puncture_guide": "Luôn phối Đảo Mã với Thủ Thiên Kim (33.09) trị đau thần kinh tọa & họng.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Can – Tâm – Phế – Tỳ dọc trục xương quay/trụ cẳng tay.",
+      "depth_dongkhi": "Luôn phối Đảo Mã với Thủ Thiên Kim (33.09) trị đau thần kinh tọa & họng.",
+      "safety": "Tránh châm mạnh vào dây thần kinh giữa và động mạch quay/trụ."
     },
     {
       "code": "33.09",
@@ -461,7 +561,10 @@
       "location": "Trên Thủ Ngũ Kim 1.5 thốn (trên cổ tay 8 thốn).",
       "indications": "Đau thần kinh tọa, đau bả vai, viêm amidan, tuyến giáp.",
       "puncture_guide": "Châm 0.5–1.0 thốn, phối Thủ Ngũ Kim (33.08).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Can – Tâm – Phế – Tỳ dọc trục xương quay/trụ cẳng tay.",
+      "depth_dongkhi": "Châm 0.5–1.0 thốn, phối Thủ Ngũ Kim (33.08).",
+      "safety": "Tránh châm mạnh vào dây thần kinh giữa và động mạch quay/trụ."
     },
     {
       "code": "44.02",
@@ -476,7 +579,10 @@
       "location": "Mặt ngoài cánh tay, trên khuỷu tay 2 thốn (vùng kinh Đại Trường).",
       "indications": "Đau cột sống, thoái hóa đốt sống cổ – thắt lưng, đau thần kinh tọa.",
       "puncture_guide": "Phối bộ Chính Tích 1–2–3 Đảo Mã trị đau cột sống.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Khớp vai, Phế – Can – Thận trên cánh tay.",
+      "depth_dongkhi": "Phối bộ Chính Tích 1–2–3 Đảo Mã trị đau cột sống.",
+      "safety": "Tránh đâm quá sâu vùng rãnh nhị đầu trong (bó mạch thần kinh cánh tay)."
     },
     {
       "code": "44.04",
@@ -491,7 +597,10 @@
       "location": "Mặt sau cánh tay, trên mỏm khuỷu 2.5 thốn (vùng cơ tam đầu).",
       "indications": "Thoái hóa đốt sống, đau lưng, viêm thận.",
       "puncture_guide": "Châm 0.5–0.8 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Khớp vai, Phế – Can – Thận trên cánh tay.",
+      "depth_dongkhi": "Châm 0.5–0.8 thốn.",
+      "safety": "Tránh đâm quá sâu vùng rãnh nhị đầu trong (bó mạch thần kinh cánh tay)."
     },
     {
       "code": "44.06",
@@ -506,7 +615,10 @@
       "location": "Chính giữa cơ delta, dưới mỏm cùng vai (LI15) 2.5 thốn.",
       "indications": "Đau khớp gối (châm tay đối bên trị gối cực hay!), liệt nửa người, đau vai, chảy máu cam, xơ cứng động mạch.",
       "puncture_guide": "Châm 0.8–1.2 thốn; rất nổi tiếng trong phép 'thượng bệnh hạ thủ / đối bên trị đau gối'.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Khớp vai, Phế – Can – Thận trên cánh tay.",
+      "depth_dongkhi": "Châm 0.8–1.2 thốn; rất nổi tiếng trong phép 'thượng bệnh hạ thủ / đối bên trị đau gối'.",
+      "safety": "Tránh đâm quá sâu vùng rãnh nhị đầu trong (bó mạch thần kinh cánh tay)."
     },
     {
       "code": "44.08",
@@ -521,7 +633,10 @@
       "location": "Mặt trước cánh tay, trên nếp khuỷu 3 thốn (giữa cơ nhị đầu).",
       "indications": "Hồi hộp, khó thở, đau cánh tay, phù nề, vàng da.",
       "puncture_guide": "Phối Địa Tông (44.09) & Thiên Tông (44.10) thành bộ Tam Tông.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Khớp vai, Phế – Can – Thận trên cánh tay.",
+      "depth_dongkhi": "Phối Địa Tông (44.09) & Thiên Tông (44.10) thành bộ Tam Tông.",
+      "safety": "Tránh đâm quá sâu vùng rãnh nhị đầu trong (bó mạch thần kinh cánh tay)."
     },
     {
       "code": "44.09",
@@ -536,7 +651,10 @@
       "location": "Trên Nhân Tông 3 thốn (trên nếp khuỷu 6 thốn).",
       "indications": "Cấp cứu suy tim, xơ vữa mạch vành, hồi sức tuần hoàn.",
       "puncture_guide": "Châm 1.0–1.5 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Khớp vai, Phế – Can – Thận trên cánh tay.",
+      "depth_dongkhi": "Châm 1.0–1.5 thốn.",
+      "safety": "Tránh đâm quá sâu vùng rãnh nhị đầu trong (bó mạch thần kinh cánh tay)."
     },
     {
       "code": "44.10",
@@ -551,7 +669,10 @@
       "location": "Trên Địa Tông 3 thốn (trên nếp khuỷu 9 thốn).",
       "indications": "Đau cẳng chân, tiểu đường, bệnh phụ khoa.",
       "puncture_guide": "Châm 1.0–1.5 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Khớp vai, Phế – Can – Thận trên cánh tay.",
+      "depth_dongkhi": "Châm 1.0–1.5 thốn.",
+      "safety": "Tránh đâm quá sâu vùng rãnh nhị đầu trong (bó mạch thần kinh cánh tay)."
     },
     {
       "code": "55.01",
@@ -566,7 +687,10 @@
       "location": "Chính giữa nếp gấp đốt 2 mặt gan ngón chân thứ 2.",
       "indications": "Đau thắt ngực, bệnh tim, nhau thai không ra, đau đầu do gan.",
       "puncture_guide": "Chích nặn máu hoặc châm 0.1–0.2 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Não bộ, Tâm – Can – Tỳ – Vị trên bàn chân.",
+      "depth_dongkhi": "Chích nặn máu hoặc châm 0.1–0.2 thốn.",
+      "safety": "Cẩn trọng ở bệnh nhân tiểu đường có biến chứng mạch máu bàn chân."
     },
     {
       "code": "55.02",
@@ -581,7 +705,10 @@
       "location": "Gan bàn chân, khe xương bàn chân 1–2.",
       "indications": "Đau mắt, chảy nước mắt, sợ ánh sáng, đau mũi, đau răng.",
       "puncture_guide": "Châm 0.5–0.8 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Não bộ, Tâm – Can – Tỳ – Vị trên bàn chân.",
+      "depth_dongkhi": "Châm 0.5–0.8 thốn.",
+      "safety": "Cẩn trọng ở bệnh nhân tiểu đường có biến chứng mạch máu bàn chân."
     },
     {
       "code": "66.03",
@@ -596,7 +723,10 @@
       "location": "Mu bàn chân, khe xương bàn chân 1–2, sau kẽ ngón 0.5 thốn (gần Hành Gian LR2).",
       "indications": "Hồi hộp, chóng mặt, đau hàm, nhau thai sót, hoa mắt.",
       "puncture_guide": "Đảo Mã cùng Hỏa Chủ (66.04) thanh Can hỏa & dưỡng Tâm.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Não bộ, Tâm – Can – Tỳ – Vị trên bàn chân.",
+      "depth_dongkhi": "Đảo Mã cùng Hỏa Chủ (66.04) thanh Can hỏa & dưỡng Tâm.",
+      "safety": "Cẩn trọng ở bệnh nhân tiểu đường có biến chứng mạch máu bàn chân."
     },
     {
       "code": "66.04",
@@ -611,7 +741,10 @@
       "location": "Mu bàn chân, góc giao xương bàn chân 1–2 (sau Thái Xung LR3 ~0.5 thốn).",
       "indications": "Đau đầu, đau dây thần kinh, bệnh tim, đau dạ dày, đau bụng kinh, khó sinh, đau vai tay.",
       "puncture_guide": "Huyệt lớn của Đổng Thị (tương tự Linh Cốt ở chân)! Châm 0.5–0.8 thốn (cấm có thai).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Não bộ, Tâm – Can – Tỳ – Vị trên bàn chân.",
+      "depth_dongkhi": "Huyệt lớn của Đổng Thị (tương tự Linh Cốt ở chân)! Châm 0.5–0.8 thốn (cấm có thai).",
+      "safety": "Cẩn trọng ở bệnh nhân tiểu đường có biến chứng mạch máu bàn chân."
     },
     {
       "code": "66.05",
@@ -626,7 +759,10 @@
       "location": "Mu bàn chân, góc giao xương bàn chân 2–3 (gần Hãm Cốc ST43).",
       "indications": "Viêm dạ dày ruột cấp/mạn, tiêu chảy, đau nửa đầu (Migraine), đau bụng kinh, nghẹt mũi.",
       "puncture_guide": "Đặc trị đau đầu & bệnh tiêu hóa! Châm 0.5–0.8 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Não bộ, Tâm – Can – Tỳ – Vị trên bàn chân.",
+      "depth_dongkhi": "Đặc trị đau đầu & bệnh tiêu hóa! Châm 0.5–0.8 thốn.",
+      "safety": "Cẩn trọng ở bệnh nhân tiểu đường có biến chứng mạch máu bàn chân."
     },
     {
       "code": "66.06",
@@ -641,7 +777,10 @@
       "location": "Mu bàn chân, khe xương bàn chân 3–4, sau kẽ ngón 2.5 thốn.",
       "indications": "Bạch cầu giảm, bệnh gan, tiêu hóa kém, đau nhức khớp, tê chân.",
       "puncture_guide": "Phối Mộc Đẩu (66.07) Đảo Mã trị bệnh Can Tỳ.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Não bộ, Tâm – Can – Tỳ – Vị trên bàn chân.",
+      "depth_dongkhi": "Phối Mộc Đẩu (66.07) Đảo Mã trị bệnh Can Tỳ.",
+      "safety": "Cẩn trọng ở bệnh nhân tiểu đường có biến chứng mạch máu bàn chân."
     },
     {
       "code": "66.07",
@@ -656,7 +795,10 @@
       "location": "Mu bàn chân, khe xương bàn chân 3–4, sau kẽ ngón 1.5 thốn.",
       "indications": "Bệnh Tỳ Vị, bệnh gan, mệt mỏi suy nhược.",
       "puncture_guide": "Châm 0.3–0.5 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Não bộ, Tâm – Can – Tỳ – Vị trên bàn chân.",
+      "depth_dongkhi": "Châm 0.3–0.5 thốn.",
+      "safety": "Cẩn trọng ở bệnh nhân tiểu đường có biến chứng mạch máu bàn chân."
     },
     {
       "code": "66.09",
@@ -671,7 +813,10 @@
       "location": "Mu bàn chân, khe xương bàn chân 4–5, sau Túc Lâm Khấp (GB41) ~1 thốn.",
       "indications": "Đau thắt lưng, phù tứ chi, đau cổ vai gáy, đau thần kinh tọa.",
       "puncture_guide": "Châm 0.5–0.8 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Não bộ, Tâm – Can – Tỳ – Vị trên bàn chân.",
+      "depth_dongkhi": "Châm 0.5–0.8 thốn.",
+      "safety": "Cẩn trọng ở bệnh nhân tiểu đường có biến chứng mạch máu bàn chân."
     },
     {
       "code": "77.01",
@@ -686,7 +831,10 @@
       "location": "Chính giữa gân gót (Achilles), trên gót chân 3.5 thốn.",
       "indications": "Đau cứng cổ gáy, thoái hóa đốt sống cổ/thắt lưng, chấn thương sọ não, đau lưng.",
       "puncture_guide": "Châm xuyên qua gân gót 0.5–0.8 thốn, Đảo Mã cùng Chính Tông (77.02) — cực mạnh trị đau cổ gáy!",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Châm xuyên qua gân gót 0.5–0.8 thốn, Đảo Mã cùng Chính Tông (77.02) — cực mạnh trị đau cổ gáy!",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.02",
@@ -701,7 +849,10 @@
       "location": "Chính giữa gân gót, trên Chính Cân (77.01) 2 thốn.",
       "indications": "Cứng gáy, đau cột sống, đau thần kinh tọa.",
       "puncture_guide": "Luôn phối Đảo Mã với Chính Cân (77.01).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Luôn phối Đảo Mã với Chính Cân (77.01).",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.05",
@@ -716,7 +867,10 @@
       "location": "Mặt ngoài cẳng chân, trên mắt cá ngoài 3 thốn, dịch ra trước 1 thốn.",
       "indications": "Cường giáp, bướu cổ, trúng phong liệt nửa người, đau nửa đầu, u xơ, viêm hạch.",
       "puncture_guide": "Châm 1.0–1.5 thốn, phối bộ Tam Trọng 1–2–3 Đảo Mã phá ứ tiêu kết.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Châm 1.0–1.5 thốn, phối bộ Tam Trọng 1–2–3 Đảo Mã phá ứ tiêu kết.",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.06",
@@ -731,7 +885,10 @@
       "location": "Trên Tam Trọng Nhất (77.05) 2 thốn (trên mắt cá ngoài 5 thốn).",
       "indications": "Trúng phong, liệt mặt, u tuyến giáp, viêm gan, đau nửa đầu.",
       "puncture_guide": "Châm 1.0–1.5 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Châm 1.0–1.5 thốn.",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.07",
@@ -746,7 +903,10 @@
       "location": "Trên Tam Trọng Nhị (77.06) 2 thốn (trên mắt cá ngoài 7 thốn).",
       "indications": "Phá huyết ứ, bệnh não, liệt nửa người, u hạch.",
       "puncture_guide": "Châm 1.0–1.5 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Châm 1.0–1.5 thốn.",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.08",
@@ -761,7 +921,10 @@
       "location": "Dưới Độc Tỵ (ST35) 3 thốn, sát bờ ngoài xương chày (vị trí Túc Tam Lý ST36).",
       "indications": "Hen suyễn, đau răng, hồi hộp, bệnh tim, đau dạ dày, đau vai cánh tay.",
       "puncture_guide": "Phối bộ Tứ Hoa Thượng – Trung – Hạ trị bệnh Tâm Phế Vị mạn tính.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Phối bộ Tứ Hoa Thượng – Trung – Hạ trị bệnh Tâm Phế Vị mạn tính.",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.09",
@@ -776,7 +939,10 @@
       "location": "Dưới Tứ Hoa Thượng 4.5 thốn (dưới ST35 7.5 thốn), sát bờ ngoài xương chày.",
       "indications": "Hen suyễn, đau nhãn cầu, bệnh tim, xơ cứng động mạch, đau dạ dày.",
       "puncture_guide": "Châm 1.5–2.0 thốn hoặc chích lể nặn máu trị bệnh tim phổi mạn!",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Châm 1.5–2.0 thốn hoặc chích lể nặn máu trị bệnh tim phổi mạn!",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.11",
@@ -791,7 +957,10 @@
       "location": "Dưới Tứ Hoa Trung 5 thốn (dưới ST35 12.5 thốn), sát bờ ngoài xương chày.",
       "indications": "Viêm ruột, đầy bụng, phù thũng, nghiến răng.",
       "puncture_guide": "Châm 0.8–1.2 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Châm 0.8–1.2 thốn.",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.18",
@@ -806,7 +975,10 @@
       "location": "Mặt trong cẳng chân, dưới Thiên Hoàng (vùng Âm Lăng Tuyền SP9) 1.5–2.5 thốn, sát bờ sau xương chày.",
       "indications": "Huyệt Bổ Thận Đệ Nhất của Đổng Thị: đau lưng, tiểu đêm, đái tháo đường, đau khớp vai (châm đối bên!), trào ngược dạ dày, hoa mắt chóng mặt.",
       "puncture_guide": "Châm thẳng 1.0–1.5 thốn sát bờ xương chày; phối Địa Hoàng (77.19) & Nhân Hoàng (77.21) thành bộ Hạ Tam Hoàng!",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Châm thẳng 1.0–1.5 thốn sát bờ xương chày; phối Địa Hoàng (77.19) & Nhân Hoàng (77.21) thành bộ Hạ Tam Hoàng!",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.19",
@@ -821,7 +993,10 @@
       "location": "Mặt trong cẳng chân, trên mắt cá trong 7 thốn, sát bờ sau xương chày.",
       "indications": "Thận hư, đái tháo đường, tiểu đêm, đau lưng, phù chân, rối loạn kinh nguyệt.",
       "puncture_guide": "Nằm trong bộ Hạ Tam Hoàng (77.18 – 77.19 – 77.21). (Cấm có thai).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Nằm trong bộ Hạ Tam Hoàng (77.18 – 77.19 – 77.21). (Cấm có thai).",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "77.21",
@@ -836,7 +1011,10 @@
       "location": "Mặt trong cẳng chân, trên mắt cá trong 3 thốn (vị trí Tam Âm Giao SP6).",
       "indications": "Tiểu đêm, di tinh, đau lưng, đái tháo đường, bệnh phụ khoa, mất ngủ.",
       "puncture_guide": "Huyệt cuối của bộ Hạ Tam Hoàng. (Cấm phụ nữ có thai).",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Thận – Tỳ – Tâm – Phế dọc trục xương chày & xương mác.",
+      "depth_dongkhi": "Huyệt cuối của bộ Hạ Tam Hoàng. (Cấm phụ nữ có thai).",
+      "safety": "Hạ Tam Hoàng (77.17–21) CẤM phụ nữ có thai; tránh TK mác chung ở chỏm mác."
     },
     {
       "code": "88.01",
@@ -851,7 +1029,10 @@
       "location": "Chính giữa mặt trước đùi, trên bờ trên xương bánh chè 5 thốn.",
       "indications": "Bệnh tim, đau thắt ngực, hồi hộp, chóng mặt, đau dạ dày, liệt nửa người.",
       "puncture_guide": "Bộ Thông Quan – Thông Sơn – Thông Thiên hoạt huyết dưỡng Tâm cực mạnh!",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Tâm – Can – Phế – Thận (Tạng Phủ lớn) dọc trục xương đùi.",
+      "depth_dongkhi": "Bộ Thông Quan – Thông Sơn – Thông Thiên hoạt huyết dưỡng Tâm cực mạnh!",
+      "safety": "Vùng cơ đùi dày, an toàn; tránh bó mạch đùi ở vùng tam giác Scarpa."
     },
     {
       "code": "88.02",
@@ -866,7 +1047,10 @@
       "location": "Chính giữa mặt trước đùi, trên Thông Quan (88.01) 2 thốn (trên bánh chè 7 thốn).",
       "indications": "Bệnh mạch vành, hở van tim, đau đầu gối, tê chân.",
       "puncture_guide": "Châm 1.0–1.5 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Tâm – Can – Phế – Thận (Tạng Phủ lớn) dọc trục xương đùi.",
+      "depth_dongkhi": "Châm 1.0–1.5 thốn.",
+      "safety": "Vùng cơ đùi dày, an toàn; tránh bó mạch đùi ở vùng tam giác Scarpa."
     },
     {
       "code": "88.03",
@@ -881,7 +1065,10 @@
       "location": "Chính giữa mặt trước đùi, trên Thông Sơn (88.02) 2 thốn (trên bánh chè 9 thốn).",
       "indications": "Tăng huyết áp, bệnh tim, phù chi dưới, di chứng tai biến.",
       "puncture_guide": "Châm 1.0–1.5 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Tâm – Can – Phế – Thận (Tạng Phủ lớn) dọc trục xương đùi.",
+      "depth_dongkhi": "Châm 1.0–1.5 thốn.",
+      "safety": "Vùng cơ đùi dày, an toàn; tránh bó mạch đùi ở vùng tam giác Scarpa."
     },
     {
       "code": "88.12",
@@ -896,7 +1083,10 @@
       "location": "Chính giữa đường dọc mặt trong đùi (điểm giữa từ gối trong lên nếp bẹn).",
       "indications": "Huyệt chính bộ Thượng Tam Hoàng: viêm gan, xơ gan, gan nhiễm mỡ, đau hông sườn, mất ngủ, mỏi mắt, đau lưng.",
       "puncture_guide": "Châm 1.5–2.5 thốn, phối Thiên Hoàng (88.13) & Kỳ Hoàng (88.14) Đảo Mã sơ Can lợi Đởm.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Tâm – Can – Phế – Thận (Tạng Phủ lớn) dọc trục xương đùi.",
+      "depth_dongkhi": "Châm 1.5–2.5 thốn, phối Thiên Hoàng (88.13) & Kỳ Hoàng (88.14) Đảo Mã sơ Can lợi Đởm.",
+      "safety": "Vùng cơ đùi dày, an toàn; tránh bó mạch đùi ở vùng tam giác Scarpa."
     },
     {
       "code": "88.13",
@@ -911,7 +1101,10 @@
       "location": "Mặt trong đùi, trên Minh Hoàng (88.12) 3 thốn.",
       "indications": "Viêm gan, gan nhiễm mỡ, bệnh túi mật, đau sườn, mất ngủ.",
       "puncture_guide": "Châm 1.5–2.5 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Tâm – Can – Phế – Thận (Tạng Phủ lớn) dọc trục xương đùi.",
+      "depth_dongkhi": "Châm 1.5–2.5 thốn.",
+      "safety": "Vùng cơ đùi dày, an toàn; tránh bó mạch đùi ở vùng tam giác Scarpa."
     },
     {
       "code": "88.14",
@@ -926,7 +1119,10 @@
       "location": "Mặt trong đùi, dưới Minh Hoàng (88.12) 3 thốn.",
       "indications": "Bệnh gan mật, vàng da, đau nhức khớp, chóng mặt.",
       "puncture_guide": "Châm 1.5–2.0 thốn.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Tâm – Can – Phế – Thận (Tạng Phủ lớn) dọc trục xương đùi.",
+      "depth_dongkhi": "Châm 1.5–2.0 thốn.",
+      "safety": "Vùng cơ đùi dày, an toàn; tránh bó mạch đùi ở vùng tam giác Scarpa."
     },
     {
       "code": "1010.01",
@@ -941,7 +1137,10 @@
       "location": "Chính giữa đỉnh đầu (vị trí Bách Hội GV20).",
       "indications": "Trúng phong liệt nửa người, run tay chân (Parkinson), đau đầu, mất ngủ, trẻ em kinh phong.",
       "puncture_guide": "Châm ngang 0.3–0.5 thốn, thường phối Tiền Hội & Hậu Hội Đảo Mã.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Trung khu Thần kinh, Đầu mặt & Thận trên đỉnh đầu – trán – gò má.",
+      "depth_dongkhi": "Châm ngang 0.3–0.5 thốn, thường phối Tiền Hội & Hậu Hội Đảo Mã.",
+      "safety": "Không châm thẳng sâu vùng đầu mặt; tránh động mạch dưới ổ mắt."
     },
     {
       "code": "1010.08",
@@ -956,7 +1155,10 @@
       "location": "Trên Ấn Đường (GV24+) 0.3 thốn, chính giữa đường giữa trán.",
       "indications": "Mất ngủ, rối loạn lo âu, hồi hộp, trẻ em khóc đêm, đau đầu trán.",
       "puncture_guide": "Châm ngang hướng xuống 0.3–0.5 thốn an thần cực nhanh.",
-      "free_trial": false
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Trung khu Thần kinh, Đầu mặt & Thận trên đỉnh đầu – trán – gò má.",
+      "depth_dongkhi": "Châm ngang hướng xuống 0.3–0.5 thốn an thần cực nhanh.",
+      "safety": "Không châm thẳng sâu vùng đầu mặt; tránh động mạch dưới ổ mắt."
     },
     {
       "code": "1010.13",
@@ -971,6 +1173,441 @@
       "location": "Chỗ lõm bờ dưới xương gò má (gần Quyền Liêu SI18).",
       "indications": "Sỏi thận, đau lưng cấp (cấp cứu đau thắt lưng!), viêm mũi, đau thần kinh tọa.",
       "puncture_guide": "Châm 0.3–0.5 thốn; phối Mã Khoái Thủy (1010.14) Đảo Mã trị sỏi thận & đau lưng cấp.",
+      "free_trial": false,
+      "reaction_area": "Khu phản ứng Trung khu Thần kinh, Đầu mặt & Thận trên đỉnh đầu – trán – gò má.",
+      "depth_dongkhi": "Châm 0.3–0.5 thốn; phối Mã Khoái Thủy (1010.14) Đảo Mã trị sỏi thận & đau lưng cấp.",
+      "safety": "Không châm thẳng sâu vùng đầu mặt; tránh động mạch dưới ổ mắt."
+    },
+    {
+      "code": "99.01",
+      "zone": "99_ear",
+      "name_vi": "Nhĩ Hoàn",
+      "name_cn": "耳环",
+      "position": {
+        "x": 0.07966,
+        "y": 1.60113,
+        "z": -0.01527
+      },
+      "location": "Chính giữa dái tai (vị trí đeo khuyên tai).",
+      "indications": "Giải rượu, nôn mửa, đau đầu, ù tai, đau răng.",
+      "puncture_guide": "Châm nông 0.1–0.2 thốn hoặc chích lể 1 giọt máu.",
+      "reaction_area": "Khu phản ứng Thận & Tiền đình – Giải độc.",
+      "depth_dongkhi": "Châm thẳng nông 0.1–0.2 thốn hoặc bấm day dái tai.",
+      "safety": "Sát khuẩn kỹ sụn tai, tránh nhiễm trùng vành tai.",
+      "free_trial": false
+    },
+    {
+      "code": "99.02",
+      "zone": "99_ear",
+      "name_vi": "Mộc Nhĩ",
+      "name_cn": "木耳",
+      "position": {
+        "x": 0.08841,
+        "y": 1.63628,
+        "z": -0.02813
+      },
+      "location": "Mặt sau vành tai, bờ trên sụn tai phần 1/3 trên (khu Can).",
+      "indications": "Bệnh gan mật, xơ gan, đau mạng sườn, mệt mỏi, mắt mờ.",
+      "puncture_guide": "Châm xiên nông 0.1–0.2 thốn dọc mặt sau sụn tai.",
+      "reaction_area": "Khu phản ứng Can Đởm tại mặt sau vành tai.",
+      "depth_dongkhi": "Châm xiên nông dưới da 0.1–0.2 thốn, không xuyên thủng sụn.",
+      "safety": "Sát khuẩn cồn 70° kỹ trước khi châm vùng vành tai.",
+      "free_trial": false
+    },
+    {
+      "code": "99.03",
+      "zone": "99_ear",
+      "name_vi": "Hỏa Nhĩ",
+      "name_cn": "火耳",
+      "position": {
+        "x": 0.08715,
+        "y": 1.62992,
+        "z": -0.03226
+      },
+      "location": "Mặt sau vành tai, chính giữa mặt sau sụn tai (khu Tâm).",
+      "indications": "Đau thắt ngực, hồi hộp, đau khớp gối, đau tứ chi do huyết ứ.",
+      "puncture_guide": "Châm xiên nông 0.1–0.2 thốn hoặc chích lể nhẹ tĩnh mạch sau tai.",
+      "reaction_area": "Khu phản ứng Tâm & Tuần hoàn.",
+      "depth_dongkhi": "Châm nông 0.1–0.2 thốn hoặc day ấn mạnh.",
+      "safety": "Tránh châm xuyên sụn tai gây viêm sụn vành tai.",
+      "free_trial": false
+    },
+    {
+      "code": "99.04",
+      "zone": "99_ear",
+      "name_vi": "Thổ Nhĩ",
+      "name_cn": "土耳",
+      "position": {
+        "x": 0.08483,
+        "y": 1.61897,
+        "z": -0.02348
+      },
+      "location": "Mặt sau vành tai, giữa đoạn dưới Hỏa Nhĩ (khu Tỳ Vị).",
+      "indications": "Suy nhược cơ thể, hồng cầu thấp, đau dạ dày, rối loạn tiêu hóa.",
+      "puncture_guide": "Châm xiên nông 0.1–0.2 thốn.",
+      "reaction_area": "Khu phản ứng Tỳ Vị & Tạo huyết.",
+      "depth_dongkhi": "Châm nông dưới da 0.1–0.2 thốn.",
+      "safety": "Sát khuẩn kỹ, ưu tiên bấm huyệt ở bệnh nhân đái tháo đường.",
+      "free_trial": false
+    },
+    {
+      "code": "99.05",
+      "zone": "99_ear",
+      "name_vi": "Kim Nhĩ",
+      "name_cn": "金耳",
+      "position": {
+        "x": 0.08486,
+        "y": 1.65819,
+        "z": -0.02268
+      },
+      "location": "Mặt sau đỉnh vành tai, bờ trên ngoài sụn tai (khu Phế).",
+      "indications": "Đau thần kinh tọa do Phế hư, vẹo cột sống, cảm mạo dị ứng.",
+      "puncture_guide": "Châm xiên nông 0.1–0.2 thốn hoặc chích lể đỉnh tai (Nhĩ Tiêm).",
+      "reaction_area": "Khu phản ứng Phế & Cột sống.",
+      "depth_dongkhi": "Chích lể 2–3 giọt máu đỉnh tai hạ sốt/giảm dị ứng rất nhanh.",
+      "safety": "Đảm bảo vô khuẩn tuyệt đối khi chích lể.",
+      "free_trial": false
+    },
+    {
+      "code": "99.06",
+      "zone": "99_ear",
+      "name_vi": "Thủy Nhĩ",
+      "name_cn": "水耳",
+      "position": {
+        "x": 0.08186,
+        "y": 1.61102,
+        "z": -0.02313
+      },
+      "location": "Mặt sau vành tai, phần dưới sát rãnh sau dái tai (khu Thận).",
+      "indications": "Đau lưng do Thận hư, suy thận nhẹ, tiểu đêm, ù tai.",
+      "puncture_guide": "Châm nông 0.1–0.2 thốn dọc rãnh sau tai.",
+      "reaction_area": "Khu phản ứng Thận & Thắt lưng.",
+      "depth_dongkhi": "Châm nông 0.1–0.2 thốn hoặc cứu ấm nhẹ sau tai.",
+      "safety": "Tránh đâm sâu vào mạch sau tai.",
+      "free_trial": false
+    },
+    {
+      "code": "VT.01",
+      "zone": "vt_back",
+      "name_vi": "Phân Chi Thượng",
+      "name_cn": "分枝上",
+      "position": {
+        "x": 0.1456,
+        "y": 1.37493,
+        "z": -0.08774
+      },
+      "location": "Mặt sau khớp vai, chỗ giao bờ ngoài xương bả vai và đầu trên xương cánh tay.",
+      "indications": "Giải độc thực phẩm/thuốc, ngộ độc, viêm da dị ứng, côn trùng cắn, hôi miệng.",
+      "puncture_guide": "Châm thẳng 0.5–1.0 thốn hoặc chích lể giải độc.",
+      "reaction_area": "Khu phản ứng Giải độc toàn thân & Phế – Đại Trường.",
+      "depth_dongkhi": "Châm thẳng 0.5–0.8 thốn hoặc chích lể 3–5 giọt máu.",
+      "safety": "Tránh châm quá sâu hướng vào khoang lồng ngực.",
+      "free_trial": false
+    },
+    {
+      "code": "VT.02",
+      "zone": "vt_back",
+      "name_vi": "Phân Chi Hạ",
+      "name_cn": "分枝下",
+      "position": {
+        "x": 0.11597,
+        "y": 1.33843,
+        "z": -0.10171
+      },
+      "location": "Dưới Phân Chi Thượng (VT.01) 1.5 thốn và dịch vào trong 0.5 thốn.",
+      "indications": "Đảo Mã cùng Phân Chi Thượng giải độc, hạ sốt cao, viêm vú, đau họng cấp.",
+      "puncture_guide": "Châm xiên 0.5–0.8 thốn hướng ra ngoài hoặc chích lể.",
+      "reaction_area": "Khu phản ứng Giải độc & Thanh nhiệt.",
+      "depth_dongkhi": "Châm xiên 0.5–0.8 thốn hoặc chích lể.",
+      "safety": "TUYỆT ĐỐI không châm thẳng sâu vào khoang màng phổi!",
+      "free_trial": false
+    },
+    {
+      "code": "VT.03",
+      "zone": "vt_back",
+      "name_vi": "Thất Tinh",
+      "name_cn": "七星",
+      "position": {
+        "x": -0.00112,
+        "y": 1.52286,
+        "z": -0.0742
+      },
+      "location": "7 điểm chích lể vùng chẩm gáy dọc đường giữa và 2 bên chân tóc sau gáy.",
+      "indications": "Cấp cứu nôn mửa, cảm nắng (trúng thử), sốt cao, đau đầu dữ dội, trẻ em kinh phong.",
+      "puncture_guide": "Chuyên dùng kim tam lăng chích lể nặn 2–3 giọt máu (KHÔNG lưu kim sâu).",
+      "reaction_area": "Khu phản ứng Hành não & Thanh nhiệt giải biểu.",
+      "depth_dongkhi": "Chích lể nông vùng da gáy bằng kim tam lăng vô khuẩn.",
+      "safety": "CHỈ chích lể nông ngoài da, không châm sâu vùng lỗ chẩm!",
+      "free_trial": false
+    },
+    {
+      "code": "VT.04",
+      "zone": "vt_back",
+      "name_vi": "Ngũ Lĩnh",
+      "name_cn": "五岭",
+      "position": {
+        "x": 0.03157,
+        "y": 1.34128,
+        "z": -0.12678
+      },
+      "location": "5 tuyến dọc lưng từ ngang T1 đến T10 (gồm tuyến Đốc mạch & 2 cặp tuyến Bàng Quang).",
+      "indications": "Tăng huyết áp, đau thắt ngực, cảm sốt cao, bệnh tim mạch, đau lưng trên, viêm dạ dày cấp.",
+      "puncture_guide": "Chuyên dùng chích lể + giác hơi (đặc trị bệnh mạn tính & cấp cứu huyết ứ vùng lưng).",
+      "reaction_area": "Tổng khu phản ứng Ngũ Tạng (Tâm – Phế – Can – Tỳ – Thận).",
+      "depth_dongkhi": "Chích lể nông điểm ứ huyết/nốt đỏ kết hợp giác hơi 5 phút.",
+      "safety": "Không áp dụng cho bệnh nhân rối loạn đông máu hoặc đang dùng thuốc chống đông liều cao.",
+      "free_trial": false
+    },
+    {
+      "code": "VT.05",
+      "zone": "vt_back",
+      "name_vi": "Song Phượng",
+      "name_cn": "双凤",
+      "position": {
+        "x": 0.03431,
+        "y": 1.40184,
+        "z": -0.12327
+      },
+      "location": "Cách đường giữa lưng 1.5 thốn, 7 điểm đối xứng hai bên từ ngang T2 đến T8.",
+      "indications": "Đau nhức xương khớp tay chân, tê bì tứ chi, đau vai lưng, viêm khớp dạng thấp.",
+      "puncture_guide": "Chuyên dùng chích lể xuất huyết nhẹ (cắt cơn đau tê tứ chi rất nhanh).",
+      "reaction_area": "Khu phản ứng Tứ Chi & Tuần hoàn ngoại biên.",
+      "depth_dongkhi": "Chích lể nông 1–2mm tại điểm có tĩnh mạch nổi/điểm ấn đau.",
+      "safety": "Tránh châm sâu vào khoang liên sườn gây tràn khí màng phổi!",
+      "free_trial": false
+    },
+    {
+      "code": "VT.06",
+      "zone": "vt_back",
+      "name_vi": "Cửu Hầu",
+      "name_cn": "九猴",
+      "position": {
+        "x": 0.10671,
+        "y": 1.36721,
+        "z": -0.12424
+      },
+      "location": "9 điểm chích lể vùng mặt sau xương bả vai (vùng cơ dưới gai – bả vai).",
+      "indications": "Trị bệnh sởi, sốt phát ban, viêm da mạn tính, đau quanh khớp vai lâu ngày.",
+      "puncture_guide": "Chích lể nông vùng da trên xương bả vai.",
+      "reaction_area": "Khu phản ứng Phế & Da liễu – Khớp vai.",
+      "depth_dongkhi": "Chích lể nông, an toàn nhờ có nền xương bả vai bên dưới.",
+      "safety": "Tránh chích quá bờ trong/dưới xương bả vai.",
+      "free_trial": false
+    },
+    {
+      "code": "VT.07",
+      "zone": "vt_back",
+      "name_vi": "Tam Kim",
+      "name_cn": "三金",
+      "position": {
+        "x": 0.06475,
+        "y": 1.38104,
+        "z": -0.13251
+      },
+      "location": "3 điểm thẳng hàng cách đường giữa lưng 3 thốn ngang T3–T4–T5 (vùng Cao Hoang).",
+      "indications": "Đau khớp gối mạn tính lâu năm (hiệu quả đặc biệt cho thoái hóa khớp gối!).",
+      "puncture_guide": "Chuyên dùng kim tam lăng chích lể 3 điểm (đối bên hoặc cả 2 bên).",
+      "reaction_area": "Khu phản ứng Khớp gối theo tương ứng toàn tức lưng–gối.",
+      "depth_dongkhi": "Chích lể nông ngoài da, kết hợp cho bệnh nhân co duỗi gối (Động Khí).",
+      "safety": "CHỈ chích lể nông 1–2mm, tuyệt đối không châm thẳng sâu vào phổi!",
+      "free_trial": false
+    },
+    {
+      "code": "DT.01",
+      "zone": "dt_front",
+      "name_vi": "Hầu Nga Cửu",
+      "name_cn": "喉蛾九",
+      "position": {
+        "x": 0.0274,
+        "y": 1.46815,
+        "z": 0.04761
+      },
+      "location": "9 điểm nhỏ phân bố quanh sụn giáp (yết hầu) vùng cổ trước.",
+      "indications": "Viêm amidan cấp, đau rát họng nặng, khàn tiếng, cảm giác hóc nghẹn cổ họng (mai hạch khí).",
+      "puncture_guide": "Chích lể thật nông (hoặc cạo gió nhẹ vùng cổ trước).",
+      "reaction_area": "Khu phản ứng Hầu họng – Thanh quản.",
+      "depth_dongkhi": "Chỉ dùng kim tam lăng chích lể cực nông 1mm vùng da cổ.",
+      "safety": "TUYỆT ĐỐI không châm sâu vào khí quản và động mạch cảnh!",
+      "free_trial": false
+    },
+    {
+      "code": "DT.02",
+      "zone": "dt_front",
+      "name_vi": "Thập Nhị Hầu",
+      "name_cn": "十二猴",
+      "position": {
+        "x": 0.06112,
+        "y": 1.35787,
+        "z": 0.11017
+      },
+      "location": "12 điểm chích lể hai bên vùng dưới xương đòn (khoang liên sườn 1–2).",
+      "indications": "Hen suyễn cấp, ho gà, tức ngực khó thở, cảm lạnh phổi.",
+      "puncture_guide": "Chuyên dùng chích lể cực nông ngoài da ngực trên.",
+      "reaction_area": "Khu phản ứng Phế & Phế quản.",
+      "depth_dongkhi": "Chích lể cực nông 1mm trên bề mặt da (tuyệt đối không đâm sâu).",
+      "safety": "Nguy cơ tràn khí màng phổi nếu đâm sâu — chỉ chích lể nông hoặc ấn day!",
+      "free_trial": false
+    },
+    {
+      "code": "DT.03",
+      "zone": "dt_front",
+      "name_vi": "Kim Ngũ",
+      "name_cn": "金五",
+      "position": {
+        "x": -0.00579,
+        "y": 1.33789,
+        "z": 0.1076
+      },
+      "location": "5 điểm thẳng hàng dọc giữa xương ức từ ngang liên sườn 2 xuống liên sườn 5.",
+      "indications": "Đau tức ngực, khó tiêu, nghẹn thực quản, đau dạ dày cấp, cảm nắng.",
+      "puncture_guide": "Chích lể cực nông hoặc cạo gió dọc xương ức.",
+      "reaction_area": "Khu phản ứng Tâm – Phế – Thực quản.",
+      "depth_dongkhi": "Chích lể nông hoặc day ấn dọc xương ức.",
+      "safety": "Không châm sâu qua khe xương ức.",
+      "free_trial": false
+    },
+    {
+      "code": "77.17",
+      "zone": "77",
+      "name_vi": "Thiên Hoàng",
+      "name_cn": "天皇",
+      "position": {
+        "x": 0.04126,
+        "y": 0.38965,
+        "z": -0.02908
+      },
+      "location": "Mặt trong cẳng chân, chỗ lõm dưới lồi cầu trong xương chày ~1 thốn (vùng Âm Lăng Tuyền SP9).",
+      "indications": "Huyệt đầu bộ Hạ Tam Hoàng: viêm thận, phù thũng, đái tháo đường, tăng huyết áp, đau khớp gối, dư axit dạ dày.",
+      "puncture_guide": "Châm thẳng 1.0–1.5 thốn sát bờ sau xương chày; Đảo Mã cùng Thận Quan, Địa Hoàng, Nhân Hoàng.",
+      "reaction_area": "Khu phản ứng Thận & Tỳ Vị – Điều hòa thủy dịch.",
+      "depth_dongkhi": "Châm thẳng 1.0–1.5 thốn sát bờ sau trong xương chày.",
+      "safety": "Cấm phụ nữ có thai (khi phối đủ bộ Hạ Tam Hoàng)!",
+      "free_trial": false
+    },
+    {
+      "code": "77.26",
+      "zone": "77",
+      "name_vi": "Thất Hổ",
+      "name_cn": "七虎",
+      "position": {
+        "x": 0.11977,
+        "y": 0.13667,
+        "z": -0.05428
+      },
+      "location": "Mặt ngoài cẳng chân, sau mắt cá ngoài 1.5 thốn đi thẳng lên 2–4–6 thốn (3 điểm thẳng hàng).",
+      "indications": "Đau xương đòn, đau ngực sườn (viêm màng phổi), đau vai lan cổ, đau gáy.",
+      "puncture_guide": "Châm thẳng 0.5–0.8 thốn (Đảo Mã 3 kim).",
+      "reaction_area": "Khu phản ứng Xương đòn – Ngực sườn – Phế.",
+      "depth_dongkhi": "Châm thẳng 0.5–0.8 thốn, kết hợp hít thở sâu (Động Khí).",
+      "safety": "Tránh châm mạnh vào gân gót.",
+      "free_trial": false
+    },
+    {
+      "code": "77.27",
+      "zone": "77",
+      "name_vi": "Ngoại Tam Quan",
+      "name_cn": "外三关",
+      "position": {
+        "x": 0.12707,
+        "y": 0.25021,
+        "z": -0.03442
+      },
+      "location": "3 điểm chia đều 4 phần trên đường nối đỉnh mắt cá ngoài lên đầu xương mác.",
+      "indications": "Huyệt đặc trị U bướu & Hạch (bướu cổ, u tuyến giáp, viêm amidan, ung thư hầu họng hỗ trợ, đau vai tay).",
+      "puncture_guide": "Châm thẳng 1.0–1.5 thốn (Đảo Mã 3 kim dọc bờ xương mác).",
+      "reaction_area": "Khu phản ứng Phế & Hệ miễn dịch – Tiêu u tán kết.",
+      "depth_dongkhi": "Châm thẳng 1.0–1.5 thốn dọc bờ ngoài xương mác.",
+      "safety": "Tránh chạm dây thần kinh mác chung ở sát chỏm xương mác.",
+      "free_trial": false
+    },
+    {
+      "code": "88.17",
+      "zone": "88",
+      "name_vi": "Tứ Mã Trung",
+      "name_cn": "驷马中",
+      "position": {
+        "x": 0.15951,
+        "y": 0.61307,
+        "z": 0.00581
+      },
+      "location": "Mặt trước ngoài đùi: đứng thẳng buông tay sát đùi, từ đầu ngón giữa (Phong Thị GB31) dịch ra trước 3 thốn.",
+      "indications": "Huyệt Đệ Nhất Phế & Da Liễu của Đổng Thị: viêm mũi dị ứng, hen suyễn, vẩy nến, chàm, mề đay, đau mạng sườn, ù tai.",
+      "puncture_guide": "Châm thẳng 1.0–2.0 thốn; Đảo Mã 3 huyệt Tứ Mã (Trung – Thượng – Hạ) hiệu quả cực mạnh!",
+      "reaction_area": "Khu phản ứng Phế (Phế chủ bì mao) & Đởm.",
+      "depth_dongkhi": "Châm thẳng 1.0–2.0 thốn vào cơ rộng ngoài, kết hợp hít sâu.",
+      "safety": "Vùng cơ rộng ngoài dày, rất an toàn khi châm thẳng.",
+      "free_trial": true
+    },
+    {
+      "code": "88.18",
+      "zone": "88",
+      "name_vi": "Tứ Mã Thượng",
+      "name_cn": "驷马上",
+      "position": {
+        "x": 0.16474,
+        "y": 0.65376,
+        "z": 0.01295
+      },
+      "location": "Mặt trước ngoài đùi, trên Tứ Mã Trung (88.17) 2 thốn.",
+      "indications": "Đảo Mã bộ Tứ Mã: trị bệnh phổi, viêm xoang, dị ứng da, đau sườn, viêm tuyến vú.",
+      "puncture_guide": "Châm thẳng 1.0–2.0 thốn.",
+      "reaction_area": "Khu phản ứng Phế & Hệ da liễu.",
+      "depth_dongkhi": "Châm thẳng 1.0–2.0 thốn cùng Tứ Mã Trung & Hạ.",
+      "safety": "Châm đối bên hoặc hai bên tùy thể bệnh.",
+      "free_trial": true
+    },
+    {
+      "code": "88.19",
+      "zone": "88",
+      "name_vi": "Tứ Mã Hạ",
+      "name_cn": "驷马下",
+      "position": {
+        "x": 0.14943,
+        "y": 0.56705,
+        "z": 0.01696
+      },
+      "location": "Mặt trước ngoài đùi, dưới Tứ Mã Trung (88.17) 2 thốn.",
+      "indications": "Đảo Mã bộ Tứ Mã: trị hen phế quản, dị ứng, mẩn ngứa toàn thân, điếc tai, liệt mặt.",
+      "puncture_guide": "Châm thẳng 1.0–2.0 thốn.",
+      "reaction_area": "Khu phản ứng Phế & Da liễu.",
+      "depth_dongkhi": "Châm thẳng 1.0–2.0 thốn.",
+      "safety": "Tránh châm khi da vùng đùi đang viêm nhiễm.",
+      "free_trial": true
+    },
+    {
+      "code": "33.16",
+      "zone": "33",
+      "name_vi": "Khúc Lăng",
+      "name_cn": "曲陵",
+      "position": {
+        "x": 0.23869,
+        "y": 1.11965,
+        "z": -0.00467
+      },
+      "location": "Mặt trước khuỷu tay, ngoài gân cơ nhị đầu (vùng Xích Trạch LU5).",
+      "indications": "Chuột rút, hen suyễn, đau khuỷu tay, hồi hộp đánh trống ngực.",
+      "puncture_guide": "Châm thẳng 0.3–0.5 thốn hoặc chích lể tĩnh mạch nếp khuỷu.",
+      "reaction_area": "Khu phản ứng Phế & Tâm.",
+      "depth_dongkhi": "Châm thẳng 0.3–0.5 thốn.",
+      "safety": "Tránh đâm sâu vào động mạch cánh tay ở nếp khuỷu.",
+      "free_trial": false
+    },
+    {
+      "code": "33.17",
+      "zone": "33",
+      "name_vi": "Tâm Linh",
+      "name_cn": "心灵",
+      "position": {
+        "x": 0.25617,
+        "y": 0.93043,
+        "z": 0.03224
+      },
+      "location": "Mặt trước cẳng tay, trên nếp cổ tay 1.5–2.5–3.5 thốn giữa 2 gân (vùng Nội Quan PC6).",
+      "indications": "Đau thắt ngực, rối loạn nhịp tim, hồi hộp, đau đầu chóng mặt, đau dạ dày.",
+      "puncture_guide": "Châm thẳng 0.5–1.0 thốn (Đảo Mã Tâm Linh 1–2–3).",
+      "reaction_area": "Khu phản ứng Tâm & Thần kinh giữa.",
+      "depth_dongkhi": "Châm thẳng 0.5–1.0 thốn giữa gân gấp cổ tay quay và gan tay dài.",
+      "safety": "Tránh vê kim mạnh gây kích thích dây thần kinh giữa.",
       "free_trial": false
     }
   ]

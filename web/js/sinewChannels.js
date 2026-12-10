@@ -17,7 +17,7 @@ function normKey(name) {
 async function ensureDataLoaded() {
   if (sinewData.length > 0) return;
   const [resSinew, resAnat] = await Promise.all([
-    fetch('/data/sinew_channels.json?v=master_z88'),
+    fetch('/data/sinew_channels.json?v=master_z92'),
     fetch('/data/anatomyDictionary.json')
   ]);
   if (resSinew.ok) sinewData = await resSinew.json();

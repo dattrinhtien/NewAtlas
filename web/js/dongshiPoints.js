@@ -21,7 +21,10 @@ const ZONES = [
   { id: '55_66', label: '55-66 Bàn chân' },
   { id: '77', label: '77 Cẳng chân' },
   { id: '88', label: '88 Đùi' },
-  { id: '99_1010', label: '99-1010 Đầu' }
+  { id: '99_ear', label: '99 Tai' },
+  { id: '99_1010', label: '1010 Đầu mặt' },
+  { id: 'vt_back', label: 'VT Lưng (Lể)' },
+  { id: 'dt_front', label: 'DT Ngực Bụng' }
 ];
 
 function normStr(s) {
@@ -30,7 +33,7 @@ function normStr(s) {
 
 async function ensureDsData() {
   if (dsPoints.length > 0) return;
-  const res = await fetch('/data/dongshi_points.json?v=master_z88');
+  const res = await fetch('/data/dongshi_points.json?v=master_z92');
   if (res.ok) {
     const json = await res.json();
     dsPoints = json.points || [];
@@ -279,19 +282,30 @@ export async function renderDongshiTab() {
           <div class="sinew-block-title">📍 Vị trí giải phẫu:</div>
           <p>${pt.location}</p>
         </div>
+        ${pt.reaction_area ? `
+        <div class="sinew-block">
+          <div class="sinew-block-title">🧠 Giải phẫu &amp; Khu phản ứng Đổng Thị:</div>
+          <p>${pt.reaction_area}</p>
+        </div>` : ''}
         <div class="sinew-block sinew-pathology">
           <div class="sinew-block-title">🩺 Chủ trị lâm sàng:</div>
           <p>${pt.indications}</p>
         </div>
         <div class="sinew-block sinew-treatment">
-          <div class="sinew-block-title">💉 Kỹ thuật châm &amp; Phối Đảo Mã:</div>
+          <div class="sinew-block-title">💉 Kỹ thuật châm, Động Khí &amp; Phối Đảo Mã:</div>
           <p>${pt.puncture_guide}</p>
+          ${pt.depth_dongkhi && pt.depth_dongkhi !== pt.puncture_guide ? `<p style="margin-top:4px;opacity:0.9;"><strong>Độ sâu / Thao tác:</strong> ${pt.depth_dongkhi}</p>` : ''}
         </div>
+        ${pt.safety ? `
+        <div class="sinew-block" style="border-left:3px solid #f59e0b;background:rgba(245,158,11,0.08);">
+          <div class="sinew-block-title" style="color:#fbbf24;">⚠️ Lưu ý an toàn &amp; Chống chỉ định:</div>
+          <p>${pt.safety}</p>
+        </div>` : ''}
       `
       : `
         <div class="vip-feature-gate">
           <div class="vip-gate-icon">👑</div>
-          <div class="vip-gate-title">Hệ 60 Đổng Thị Kỳ Huyệt 3D</div>
+          <div class="vip-gate-title">Hệ 84 Đổng Thị Kỳ Huyệt 3D (Đủ 11 Phân Khu)</div>
           <div class="vip-gate-desc">
             Xem định vị 3D bám da chuẩn xác của <strong>${pt.code} ${pt.name_vi} (${pt.name_cn})</strong>, chủ trị thực chiến &amp; kỹ thuật Đảo Mã dành cho tài khoản VIP.
           </div>
