@@ -8,10 +8,71 @@ let activeExtraId = null;
 let extraMeshes = [];
 let extraLabelEls = [];
 let extraRaf = null;
+let cachedSkinVerts = null;
+
+function getSkinVerts(skinObj) {
+  if (cachedSkinVerts) return cachedSkinVerts;
+  if (!skinObj) return null;
+  const pts = [];
+  skinObj.traverse((o) => {
+    if (!o.isMesh || !o.geometry || !o.geometry.attributes.position) return;
+    o.updateMatrixWorld(true);
+    const pos = o.geometry.attributes.position;
+    const nrm = o.geometry.attributes.normal;
+    const e = o.matrixWorld.elements;
+    for (let i = 0; i < pos.count; i++) {
+      const lx = pos.getX(i), ly = pos.getY(i), lz = pos.getZ(i);
+      const wx = e[0]*lx + e[4]*ly + e[8]*lz + e[12];
+      const wy = e[1]*lx + e[5]*ly + e[9]*lz + e[13];
+      const wz = e[2]*lx + e[6]*ly + e[10]*lz + e[14];
+      let wnx = 0, wny = 0, wnz = 0;
+      if (nrm) {
+        const nx = nrm.getX(i), ny = nrm.getY(i), nz = nrm.getZ(i);
+        wnx = e[0]*nx + e[4]*ny + e[8]*nz;
+        wny = e[1]*nx + e[5]*ny + e[9]*nz;
+        wnz = e[2]*nx + e[6]*ny + e[10]*nz;
+        const nl = Math.hypot(wnx, wny, wnz) || 1;
+        wnx /= nl; wny /= nl; wnz /= nl;
+      }
+      pts.push(wx, wy, wz, wnx, wny, wnz);
+    }
+  });
+  cachedSkinVerts = new Float32Array(pts);
+  return cachedSkinVerts;
+}
+
+function snapPathToSkin(rawPts, skinObj, offset = 0.0045) {
+  const sv = getSkinVerts(skinObj);
+  if (!sv || sv.length === 0 || rawPts.length < 2) return rawPts;
+  const n = sv.length;
+  const snapOne = (px, py, pz) => {
+    let bi = 0, bd = 1e9;
+    for (let i = 0; i < n; i += 6) {
+      const dx = sv[i] - px, dy = sv[i+1] - py, dz = sv[i+2] - pz;
+      const d2 = dx*dx + dy*dy + dz*dz;
+      if (d2 < bd) { bd = d2; bi = i; }
+    }
+    return [sv[bi] + sv[bi+3]*offset, sv[bi+1] + sv[bi+4]*offset, sv[bi+2] + sv[bi+5]*offset];
+  };
+  const out = [];
+  for (let i = 0; i < rawPts.length - 1; i++) {
+    const a = rawPts[i], b = rawPts[i+1];
+    const dist = Math.hypot(b[0]-a[0], b[1]-a[1], b[2]-a[2]);
+    const steps = Math.max(1, Math.min(12, Math.ceil(dist / 0.028)));
+    for (let k = 0; k < steps; k++) {
+      const t = k / steps;
+      const sx = a[0] + (b[0]-a[0])*t, sy = a[1] + (b[1]-a[1])*t, sz = a[2] + (b[2]-a[2])*t;
+      out.push(snapOne(sx, sy, sz));
+    }
+  }
+  const last = rawPts[rawPts.length - 1];
+  out.push(snapOne(last[0], last[1], last[2]));
+  return out;
+}
 
 async function ensureExtraData() {
   if (evData.length > 0) return;
-  const res = await fetch('/data/extra_meridians.json?v=master_z98');
+  const res = await fetch('/data/extra_meridians.json?v=master_z99');
   if (res.ok) {
     const j = await res.json();
     evData = j.extra_vessels || [];
@@ -91,7 +152,8 @@ function renderExtraVessel3D(api, ev) {
         p.position.z
       ]);
       if (pathPts.length >= 2 && api.createCurveTube) {
-        const tube = api.createCurveTube(pathPts, isMain ? 0.0048 : 0.0030, ev.color, isMain ? 0.94 : 0.56);
+        const snappedPts = snapPathToSkin(pathPts, api.getSkin(), isMain ? 0.005 : 0.0038);
+        const tube = api.createCurveTube(snappedPts, isMain ? 0.0046 : 0.0029, ev.color, isMain ? 0.94 : 0.58);
         scene.add(tube);
         extraMeshes.push(tube);
       }
