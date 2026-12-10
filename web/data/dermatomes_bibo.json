@@ -5,7 +5,7 @@
       "channel_id": "BL",
       "name_vi": "Túc Thái Dương Bì Bộ",
       "name_cn": "足太阳皮部",
-      "classic_name": "Quan Xu (关枢)",
+      "classic_name": "Quan Khu (关枢)",
       "color": "#00d4ff",
       "zone_desc": "Toàn bộ vùng da mặt sau lưng, gáy chẩm, mông, mặt sau đùi – bắp chân đến bờ ngoài bàn chân.",
       "clinical": "Cảm phong hàn (sợ lạnh gai rét lưng), Zona thần kinh dọc lưng, đau rát da vùng thắt lưng – mông – chân sau.",
@@ -29,7 +29,7 @@
       "channel_id": "GB",
       "name_vi": "Túc Thiếu Dương Bì Bộ",
       "name_cn": "足少阳皮部",
-      "classic_name": "Xu Trì (枢持)",
+      "classic_name": "Khu Trì (枢持)",
       "color": "#10b981",
       "zone_desc": "Vùng da mặt bên cơ thể: thái dương, cổ bên, mạng sườn hông, mặt ngoài đùi – cẳng chân đến ngón chân 4.",
       "clinical": "Zona mạng sườn (hay gặp nhất!), đau rát da mặt ngoài đùi (viêm TK bì đùi ngoài), ngứa chàm mặt bên.",
@@ -101,7 +101,7 @@
       "channel_id": "KI",
       "name_vi": "Túc Thiếu Âm Bì Bộ",
       "name_cn": "足少阴皮部",
-      "classic_name": "Xu Nho (枢儒)",
+      "classic_name": "Khu Nho (枢儒)",
       "color": "#f472b6",
       "zone_desc": "Vùng da gan bàn chân, sau mắt cá trong, mặt sau trong cẳng chân – đùi và dọc cạnh đường giữa bụng ngực.",
       "clinical": "Nóng rát gan bàn chân (ngũ tâm phiền nhiệt), lạnh buốt chi dưới, nứt gót chân, sạm da vùng mắt.",
@@ -125,7 +125,7 @@
       "channel_id": "LR",
       "name_vi": "Túc Quyết Âm Bì Bộ",
       "name_cn": "足厥阴皮部",
-      "classic_name": "Hại Quát (害括)",
+      "classic_name": "Hại Kiên (害肩)",
       "color": "#a3e635",
       "zone_desc": "Vùng da mu ngón chân cái, trước mắt cá trong, mặt trong cẳng chân – đùi trong, vùng bẹn sinh dục và hạ sườn.",
       "clinical": "Ngứa vùng bẹn/sinh dục ngoài, Zona vùng bẹn – hạ sườn, nám má (Can uất huyết ứ).",
@@ -149,7 +149,7 @@
       "channel_id": "SI",
       "name_vi": "Thủ Thái Dương Bì Bộ",
       "name_cn": "手太阳皮部",
-      "classic_name": "Quan Xu (关枢)",
+      "classic_name": "Quan Khu (关枢)",
       "color": "#f43f5e",
       "zone_desc": "Vùng da bờ trụ ngón út, bờ sau trong cẳng tay – cánh tay, vùng xương bả vai và cạnh cổ – gò má.",
       "clinical": "Tê bì ngón 4–5 (chèn ép thần kinh trụ / rễ C8), đau rát da vùng bả vai – sau vai.",
@@ -173,7 +173,7 @@
       "channel_id": "TE",
       "name_vi": "Thủ Thiếu Dương Bì Bộ",
       "name_cn": "手少阳皮部",
-      "classic_name": "Xu Trì (枢持)",
+      "classic_name": "Khu Trì (枢持)",
       "color": "#f59e0b",
       "zone_desc": "Vùng da mu ngón áp út, giữa mặt sau cẳng tay – cánh tay, sau vai, cổ bên và quanh vành tai.",
       "clinical": "Zona vùng tai (Hội chứng Ramsay Hunt!), đau rát mặt sau cánh tay, chàm sau tai.",
@@ -245,7 +245,7 @@
       "channel_id": "PC",
       "name_vi": "Thủ Quyết Âm Bì Bộ",
       "name_cn": "手厥阴皮部",
-      "classic_name": "Hại Quát (害括)",
+      "classic_name": "Hại Kiên (害肩)",
       "color": "#d946ef",
       "zone_desc": "Vùng da lòng bàn tay, ngón giữa, chính giữa mặt trước cẳng tay – cánh tay và thành ngực trước.",
       "clinical": "Tê bì lòng bàn tay & 3 ngón giữa (hội chứng ống cổ tay — TK giữa), đổ mồ hôi lòng bàn tay.",
@@ -269,7 +269,7 @@
       "channel_id": "HT",
       "name_vi": "Thủ Thiếu Âm Bì Bộ",
       "name_cn": "手少阴皮部",
-      "classic_name": "Xu Nho (枢儒)",
+      "classic_name": "Khu Nho (枢儒)",
       "color": "#ff3b30",
       "zone_desc": "Vùng da bờ trong ngón út, mặt trước trong cẳng tay – cánh tay và vùng hố nách.",
       "clinical": "Tê đau mặt trong cánh tay lan ngón út (rễ T1 / đau thắt ngực lan tay trái!), nóng rát lòng bàn tay.",
@@ -646,6 +646,82 @@
           0.65,
           0.94,
           -1.35
+        ]
+      },
+      "free_trial": false
+    },
+    {
+      "id": "derm_T1",
+      "root": "T1",
+      "region": "Mặt trong Cánh tay & Cẳng tay trên",
+      "color": "#14b8a6",
+      "disc": "Thoát vị T1–T2 / Hội chứng lỗ thoát ngực",
+      "territory": "Mặt trong cánh tay (từ hố nách xuống mặt trong khuỷu) và 1/3 trên mặt trong cẳng tay.",
+      "motor_reflex": "Yếu cơ nội tại bàn tay (giạng/khép ngón); có thể kèm hội chứng Horner (sụp mí, co đồng tử) nếu tổn thương hạch sao.",
+      "tcm_map": "Tương ứng Kinh Tâm: HT1 (Cực Tuyền), HT2 (Thanh Linh), HT3 (Thiếu Hải) — lưu ý phân biệt đau thắt ngực lan tay trái!",
+      "points": [
+        "HT1",
+        "HT2",
+        "HT3"
+      ],
+      "zone": {
+        "type": "segments",
+        "segs": [
+          [
+            [
+              0.165,
+              1.32,
+              -0.01
+            ],
+            [
+              0.188,
+              1.19,
+              -0.015
+            ],
+            0.036
+          ],
+          [
+            [
+              0.188,
+              1.19,
+              -0.015
+            ],
+            [
+              0.205,
+              1.07,
+              -0.005
+            ],
+            0.032
+          ],
+          [
+            [
+              0.205,
+              1.07,
+              -0.005
+            ],
+            [
+              0.225,
+              0.96,
+              0.01
+            ],
+            0.028
+          ]
+        ],
+        "minX": 0.155,
+        "maxX": 0.245,
+        "minOutX": -1.0,
+        "maxY": 1.355
+      },
+      "camera": {
+        "target": [
+          0.2,
+          1.15,
+          0
+        ],
+        "pos": [
+          0.55,
+          1.18,
+          1.35
         ]
       },
       "free_trial": false

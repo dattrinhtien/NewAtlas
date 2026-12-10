@@ -37,7 +37,7 @@
     "sinew_name": "Thủ Thái Dương Kinh Cân",
     "pain_pattern": "Cứng cổ vẹo cổ cấp (lạc chẩm), không quay được đầu sang bên đau; đau nhói góc trên trong xương bả vai.",
     "causes": "Ngủ sai gối, lạnh gáy, nhìn màn hình lệch một bên lâu ngày.",
-    "clinical_tip": "Trùng SI14 (Kiên Ngoại Du) & SI15. Châm xiên nông vào thân cơ dọc bờ trong bả vai, kết hợp vận động cổ nhẹ (động khí châm).",
+    "clinical_tip": "Trùng SI14 (Kiên Ngoại Du) & SI15. Châm xiên nông 0.4–0.6 thốn vào thân cơ dọc bờ trong góc trên bả vai kết hợp động khí cổ; CẢNH BÁO vùng sát đỉnh phổi, không châm thẳng sâu gây tràn khí màng phổi!",
     "free_trial": false
   },
   {
@@ -97,7 +97,7 @@
     "sinew_name": "Túc Thái Dương Kinh Cân",
     "pain_pattern": "Đau nhức buốt xuyên thẳng lên đỉnh đầu (Bách Hội GV20) và vùng chẩm.",
     "causes": "Cúi cổ lâu, gió lạnh lùa gáy, căng thẳng thị giác.",
-    "clinical_tip": "Trùng BL10 (Thiên Trụ) & GB20 (Phong Trì). Châm GB20 hướng về đầu mũi/hốc mắt đối bên, độ sâu 0.8–1.2 thốn.",
+    "clinical_tip": "Trùng BL10 (Thiên Trụ) & GB20 (Phong Trì). Châm GB20 hướng về đầu mũi/hốc mắt đối bên, độ sâu tối đa 0.5–0.8 thốn. TUYỆT ĐỐI không hướng mũi kim lên trên – vào trong về phía lỗ chẩm (tránh hành tủy & động mạch đốt sống)!",
     "free_trial": false
   },
   {
@@ -117,7 +117,7 @@
     "sinew_name": "Túc Thiếu Dương Kinh Cân",
     "pain_pattern": "Đau xuyên từ sau gáy vòng qua đầu vào sâu sau hốc mắt, kèm mờ mắt nhẹ và cứng gáy.",
     "causes": "Tư thế cổ gập trước kéo dài, lái xe đường dài.",
-    "clinical_tip": "Phối hợp GB20 + BL10 + cứu ấm vùng chẩm gáy.",
+    "clinical_tip": "Phối hợp GB20 + BL10 + cứu ấm vùng chẩm gáy. CẢNH BÁO: vùng GB20 sâu tối đa 0.5–0.8 thốn, hướng mũi/hốc mắt đối bên, TUYỆT ĐỐI không hướng lên trên – vào trong về phía lỗ chẩm và động mạch đốt sống!",
     "free_trial": false
   },
   {
@@ -260,7 +260,7 @@
     "sinew_name": "Thủ Thái Dương Kinh Cân",
     "pain_pattern": "Đau sâu mặt TRƯỚC khớp vai (bệnh nhân tưởng đau trước vai nhưng gốc nằm ở sau bả vai!), đau lan cánh tay ngoài; không cài được khuy áo sau lưng.",
     "causes": "Ngủ nghiêng đè vai, với tay ra sau, gõ bàn phím không kê khuỷu tay.",
-    "clinical_tip": "Trùng chính xác SI11 (Thiên Tông)! Châm thẳng 0.5–1.0 thốn chạm xương bả vai rất an toàn, hiệu quả cắt đau vai trước tức thì.",
+    "clinical_tip": "Trùng chính xác SI11 (Thiên Tông). Tương đối an toàn khi châm vuông góc 0.5–1.0 thốn chạm thân xương bả vai; tránh châm vượt quá bờ trong hoặc bờ dưới xương bả vai vào khoang lồng ngực.",
     "free_trial": true
   },
   {
@@ -299,7 +299,7 @@
     "sinew_name": "Thủ Thái Dương Kinh Cân",
     "pain_pattern": "Đau nhói khu trú rất rõ ở mặt sau khớp vai, đôi khi kèm tê nhẹ ngón 4–5.",
     "causes": "Vận động ném bóng, với tay lên cao và ra sau.",
-    "clinical_tip": "Trùng SI9 (Kiên Trinh) & SI10 (Nhu Du). Châm thẳng 1.0–1.5 thốn, giải cơ rất hiệu quả cho viêm quanh khớp vai thể sau.",
+    "clinical_tip": "Trùng SI9 (Kiên Trinh) & SI10 (Nhu Du). Châm thẳng 0.8–1.2 thốn vào bụng cơ; CẢNH BÁO tránh châm quá sâu xuống dưới – vào trong vùng khoang tứ giác (chứa dây thần kinh nách & động mạch mũ cánh tay sau).",
     "free_trial": false
   },
   {
@@ -358,7 +358,7 @@
     "sinew_name": "Thủ Thiếu Dương Kinh Cân",
     "pain_pattern": "Đau mặt sau vai lan xuống mặt sau cánh tay khi đưa tay ngang ngực.",
     "causes": "Chống đẩy sai tư thế, mang vác nặng lệch vai.",
-    "clinical_tip": "Trùng TE14 (Kiên Liêu). Châm thẳng hoặc xiên vào khớp vai 1.0–1.2 thốn.",
+    "clinical_tip": "Trùng TE14 (Kiên Liêu). Châm thẳng hoặc xiên nông 0.8–1.0 thốn vào bụng cơ delta sau; không đâm sâu xuyên vào bao khớp vai.",
     "free_trial": false
   },
   {
@@ -569,7 +569,7 @@
     "muscle": "flexor-carpi-ulnaris",
     "muscle_vi": "Cơ gấp cổ tay trụ",
     "muscle_lat": "Musculus flexor carpi ulnaris",
-    "name_vi": "TrP Cơ gấp cổ tay trụ (Thiếu Hải — Golfer's Elbow)",
+    "name_vi": "TrP Cơ gấp cổ tay trụ (Thiếu Hải — Mặt trong khuỷu)",
     "anchor_point": "HT3",
     "referred_points": [
       "HT7",
@@ -578,7 +578,7 @@
     ],
     "sinew_id": "ht_sinew",
     "sinew_name": "Thủ Thiếu Âm Kinh Cân",
-    "pain_pattern": "Đau mặt trong khuỷu tay (Golfer's Elbow) lan dọc bờ trụ xuống xương đậu cổ tay.",
+    "pain_pattern": "Đau mặt trong khuỷu tay lan dọc bờ trụ cẳng tay xuống xương đậu cổ tay (thường phối hợp cùng cơ sấp tròn & gấp cổ tay quay trong hội chứng Golfer's Elbow).",
     "causes": "Cầm nắm chặt kéo dài, đánh golf, vung búa, xách đồ nặng.",
     "clinical_tip": "Trùng HT3 (Thiếu Hải) & HT4–HT7. Châm thẳng 0.5–0.8 thốn, tránh rãnh thần kinh trụ.",
     "free_trial": false
@@ -699,7 +699,7 @@
     "sinew_name": "Túc Thái Dương Kinh Cân",
     "pain_pattern": "Đau thắt lưng âm ỉ lan xuống mông dưới, cứng lưng sáng sớm khó cúi buộc dây giày.",
     "causes": "Ngồi lâu không tựa lưng, đứng lâu, bê vác nặng sai tư thế.",
-    "clinical_tip": "Trùng BL23 (Thận Du) & BL25 (Đại Trường Du). Châm thẳng 1.0–1.5 thốn, kết hợp điện châm & cứu ấm.",
+    "clinical_tip": "Trùng BL23 (Thận Du) & BL25 (Đại Trường Du). Châm thẳng 0.8–1.2 thốn kết hợp điện châm & cứu ấm; CẢNH BÁO không châm quá sâu tại BL23 (đặc biệt ở người gầy) để tránh tổn thương thận!",
     "free_trial": false
   },
   {
@@ -719,7 +719,7 @@
     "sinew_name": "Túc Thái Dương Kinh Cân",
     "pain_pattern": "Đau nhói sâu sát gai sống thắt lưng lan xuống vùng xương cùng và mặt sau đùi (giả thoát vị đĩa đệm).",
     "causes": "Thoái hóa cột sống, chấn thương lưng, mất vững đốt sống.",
-    "clinical_tip": "Tương ứng hệ Hoa Đà Giáp Tích (cách Đốc mạch 0.5 thốn). Châm xiên nhẹ hướng vào thân đốt sống 1.0–1.2 thốn.",
+    "clinical_tip": "Tương ứng hệ Hoa Đà Giáp Tích (cách Đốc mạch 0.5 thốn). Châm xiên nhẹ hướng vào mỏm gai / cung sau đốt sống 0.8–1.2 thốn; tránh châm thẳng quá sâu vùng ngực (nguy cơ tràn khí màng phổi) hoặc vùng thắt lưng cao (gần thận).",
     "free_trial": false
   },
   {
@@ -859,9 +859,9 @@
     ],
     "sinew_id": "gb_sinew",
     "sinew_name": "Túc Thiếu Dương Kinh Cân",
-    "pain_pattern": "Hội chứng cơ hình lê: đau buốt sâu giữa mông lan dọc mặt sau đùi xuống bắp chân (chèn ép trực tiếp dây thần kinh tọa!), đau tăng khi ngồi lâu hoặc bắt chéo chân.",
+    "pain_pattern": "Đau lan đặc trưng của cơ hình lê tập trung ở khớp cùng chậu, sâu giữa mông và mặt sau trên đùi; khi cơ co thắt mạnh gây chèn ép thứ phát thân dây thần kinh tọa mới đau buốt lan xuống mặt sau đùi và bắp chân (tăng khi ngồi lâu hoặc bắt chéo chân).",
     "causes": "Ngồi ví dày túi quần sau, lái xe lâu, chạy bộ, chấn thương mông.",
-    "clinical_tip": "Trùng chính xác GB30 (Hoàn Khiêu)! Châm sâu 2.0–3.0 thốn (kim dài) đến khi đắc khí tê giật nhẹ lan xuống chân, kết hợp giãn cơ hình lê.",
+    "clinical_tip": "Trùng vị trí GB30 (Hoàn Khiêu). Dùng kim dài châm thận trọng vào bụng cơ (bệnh nhân gầy giảm độ sâu); ưu tiên giải phóng co thắt tại bụng cơ, TRÁNH cố ý châm chạm trực tiếp thân dây thần kinh tọa gây tê giật điện lan xuống chân (nên kết hợp giãn cơ hình lê & hướng dẫn siêu âm nếu có).",
     "free_trial": true
   },
   {
@@ -881,7 +881,7 @@
     "sinew_name": "Túc Thiếu Dương Kinh Cân",
     "pain_pattern": "Đau dọc mào chậu, khớp cùng chậu, mông sau và mặt sau ngoài đùi; đau tăng khi đi bộ hoặc nằm nghiêng bên đau.",
     "causes": "Đứng dồn trọng lượng một chân, đi giày gót cao, chạy bộ đường dốc.",
-    "clinical_tip": "Trùng BL53 (Bào Hoang) & GB29 (Cự Liêu). Châm thẳng 1.5–2.0 thốn rất an toàn.",
+    "clinical_tip": "Trùng BL53 (Bào Hoang) & GB29 (Cự Liêu). Châm thẳng 1.2–1.8 thốn vào bụng cơ; lưu ý tránh vùng bờ trên khuyết ngồi lớn nơi dây thần kinh mông trên đi ra.",
     "free_trial": false
   },
   {

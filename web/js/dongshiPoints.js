@@ -30,7 +30,7 @@ function normStr(s) {
 
 async function ensureDsData() {
   if (dsPoints.length > 0) return;
-  const res = await fetch('/data/dongshi_points.json?v=master_z80');
+  const res = await fetch('/data/dongshi_points.json?v=master_z87');
   if (res.ok) {
     const json = await res.json();
     dsPoints = json.points || [];

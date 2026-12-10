@@ -694,9 +694,9 @@
       "name_vi": "Chính Tông",
       "name_cn": "正宗",
       "position": {
-        "x": 0.09082,
-        "y": 0.14553,
-        "z": -0.08042
+        "x": 0.09022,
+        "y": 0.15335,
+        "z": -0.08229
       },
       "location": "Chính giữa gân gót, trên Chính Cân (77.01) 2 thốn.",
       "indications": "Cứng gáy, đau cột sống, đau thần kinh tọa.",
@@ -799,11 +799,11 @@
       "name_vi": "Thận Quan (Thiên Hoàng Phó)",
       "name_cn": "肾关",
       "position": {
-        "x": 0.0447,
-        "y": 0.31771,
-        "z": -0.02804
+        "x": 0.0448,
+        "y": 0.36651,
+        "z": -0.03092
       },
-      "location": "Mặt trong cẳng chân, dưới Âm Lăng Tuyền (SP9) 1.5 thốn, sát bờ sau xương chày.",
+      "location": "Mặt trong cẳng chân, dưới Thiên Hoàng (vùng Âm Lăng Tuyền SP9) 1.5–2.5 thốn, sát bờ sau xương chày.",
       "indications": "Huyệt Bổ Thận Đệ Nhất của Đổng Thị: đau lưng, tiểu đêm, đái tháo đường, đau khớp vai (châm đối bên!), trào ngược dạ dày, hoa mắt chóng mặt.",
       "puncture_guide": "Châm thẳng 1.0–1.5 thốn sát bờ xương chày; phối Địa Hoàng (77.19) & Nhân Hoàng (77.21) thành bộ Hạ Tam Hoàng!",
       "free_trial": false
@@ -829,9 +829,9 @@
       "name_vi": "Nhân Hoàng",
       "name_cn": "人皇",
       "position": {
-        "x": 0.06512,
-        "y": 0.14008,
-        "z": -0.03592
+        "x": 0.05998,
+        "y": 0.15699,
+        "z": -0.0413
       },
       "location": "Mặt trong cẳng chân, trên mắt cá trong 3 thốn (vị trí Tam Âm Giao SP6).",
       "indications": "Tiểu đêm, di tinh, đau lưng, đái tháo đường, bệnh phụ khoa, mất ngủ.",
@@ -844,9 +844,9 @@
       "name_vi": "Thông Quan",
       "name_cn": "通关",
       "position": {
-        "x": 0.10279,
-        "y": 0.56455,
-        "z": 0.04513
+        "x": 0.09394,
+        "y": 0.61999,
+        "z": 0.06103
       },
       "location": "Chính giữa mặt trước đùi, trên bờ trên xương bánh chè 5 thốn.",
       "indications": "Bệnh tim, đau thắt ngực, hồi hộp, chóng mặt, đau dạ dày, liệt nửa người.",
@@ -859,9 +859,9 @@
       "name_vi": "Thông Sơn",
       "name_cn": "通山",
       "position": {
-        "x": 0.10375,
-        "y": 0.6203,
-        "z": 0.05993
+        "x": 0.096,
+        "y": 0.65986,
+        "z": 0.06206
       },
       "location": "Chính giữa mặt trước đùi, trên Thông Quan (88.01) 2 thốn (trên bánh chè 7 thốn).",
       "indications": "Bệnh mạch vành, hở van tim, đau đầu gối, tê chân.",
@@ -874,9 +874,9 @@
       "name_vi": "Thông Thiên",
       "name_cn": "通天(董)",
       "position": {
-        "x": 0.09232,
-        "y": 0.68513,
-        "z": 0.05876
+        "x": 0.10149,
+        "y": 0.69821,
+        "z": 0.06376
       },
       "location": "Chính giữa mặt trước đùi, trên Thông Sơn (88.02) 2 thốn (trên bánh chè 9 thốn).",
       "indications": "Tăng huyết áp, bệnh tim, phù chi dưới, di chứng tai biến.",

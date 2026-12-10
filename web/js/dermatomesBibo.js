@@ -11,7 +11,7 @@ let savedSkinProps = null;
 
 async function ensureDermData() {
   if (biboList.length > 0) return;
-  const res = await fetch('/data/dermatomes_bibo.json?v=master_z84');
+  const res = await fetch('/data/dermatomes_bibo.json?v=master_z87');
   if (res.ok) {
     const json = await res.json();
     biboList = json.bibo || [];
@@ -288,7 +288,7 @@ export async function renderDermatomeTab() {
       : `
         <div class="vip-feature-gate">
           <div class="vip-gate-icon">👑</div>
-          <div class="vip-gate-title">Bản Đồ 12 Bì Bộ &amp; 14 Tiết Đoạn TK Da 3D</div>
+          <div class="vip-gate-title">Bản Đồ 12 Bì Bộ &amp; 15 Tiết Đoạn TK Da Tiêu Biểu 3D</div>
           <div class="vip-gate-desc">Tô màu trực tiếp vùng da 3D chuẩn Z-Anatomy cho <strong>${subMode === 'bibo' ? item.name_vi : `Rễ ${item.root} (${item.region})`}</strong> dành cho tài khoản VIP.</div>
           <button type="button" class="btn-unlock-feature btn-unlock-derm-vip">⭐ Mở Khóa VIP Ngay (299.000đ/Năm)</button>
         </div>
