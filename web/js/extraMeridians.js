@@ -41,7 +41,7 @@ function getSkinVerts(skinObj) {
   return cachedSkinVerts;
 }
 
-function snapPathToSkin(rawPts, skinObj, offset = 0.0045) {
+function snapPathToSkin(rawPts, skinObj, offset = 0.0055) {
   const sv = getSkinVerts(skinObj);
   if (!sv || sv.length === 0 || rawPts.length < 2) return rawPts;
   const n = sv.length;
@@ -55,24 +55,28 @@ function snapPathToSkin(rawPts, skinObj, offset = 0.0045) {
     return [sv[bi] + sv[bi+3]*offset, sv[bi+1] + sv[bi+4]*offset, sv[bi+2] + sv[bi+5]*offset];
   };
   const out = [];
+  const pushUnique = (pt) => {
+    if (!out.length) { out.push(pt); return; }
+    const prev = out[out.length - 1];
+    if (Math.hypot(pt[0]-prev[0], pt[1]-prev[1], pt[2]-prev[2]) >= 0.006) out.push(pt);
+  };
   for (let i = 0; i < rawPts.length - 1; i++) {
     const a = rawPts[i], b = rawPts[i+1];
     const dist = Math.hypot(b[0]-a[0], b[1]-a[1], b[2]-a[2]);
-    const steps = Math.max(1, Math.min(12, Math.ceil(dist / 0.028)));
+    const steps = Math.max(1, Math.min(24, Math.ceil(dist / 0.012)));
     for (let k = 0; k < steps; k++) {
       const t = k / steps;
-      const sx = a[0] + (b[0]-a[0])*t, sy = a[1] + (b[1]-a[1])*t, sz = a[2] + (b[2]-a[2])*t;
-      out.push(snapOne(sx, sy, sz));
+      pushUnique(snapOne(a[0] + (b[0]-a[0])*t, a[1] + (b[1]-a[1])*t, a[2] + (b[2]-a[2])*t));
     }
   }
   const last = rawPts[rawPts.length - 1];
-  out.push(snapOne(last[0], last[1], last[2]));
-  return out;
+  pushUnique(snapOne(last[0], last[1], last[2]));
+  return out.length >= 2 ? out : rawPts;
 }
 
 async function ensureExtraData() {
   if (evData.length > 0) return;
-  const res = await fetch('/data/extra_meridians.json?v=master_z99');
+  const res = await fetch('/data/extra_meridians.json?v=master_z100');
   if (res.ok) {
     const j = await res.json();
     evData = j.extra_vessels || [];
@@ -152,8 +156,8 @@ function renderExtraVessel3D(api, ev) {
         p.position.z
       ]);
       if (pathPts.length >= 2 && api.createCurveTube) {
-        const snappedPts = snapPathToSkin(pathPts, api.getSkin(), isMain ? 0.005 : 0.0038);
-        const tube = api.createCurveTube(snappedPts, isMain ? 0.0046 : 0.0029, ev.color, isMain ? 0.94 : 0.58);
+        const snappedPts = snapPathToSkin(pathPts, api.getSkin(), isMain ? 0.0058 : 0.0044);
+        const tube = api.createCurveTube(snappedPts, isMain ? 0.0045 : 0.0029, ev.color, isMain ? 0.94 : 0.60);
         scene.add(tube);
         extraMeshes.push(tube);
       }

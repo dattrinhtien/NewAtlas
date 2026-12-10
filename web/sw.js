@@ -3,7 +3,7 @@
  * Cung cấp khả năng Offline & Caching PWA tối ưu cho Mobile & Desktop
  */
 
-const STATIC_CACHE = 'acuatlas3d-static-v68';
+const STATIC_CACHE = 'acuatlas3d-static-v69';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
@@ -12,8 +12,8 @@ const ASSETS_TO_CACHE = [
   '/logo-icon-hd.png',
   '/logo-full.png',
   '/css/style.css',
-  '/assets/index-C5F3MQx3.css?v=master_z99',
-  '/assets/index-CGRTTg94.js?v=master_z99',
+  '/assets/index-C5F3MQx3.css?v=master_z100',
+  '/assets/index-CGRTTg94.js?v=master_z100',
   '/js/vendor/three.module.js',
   '/js/vendor/GLTFLoader.js',
   '/js/utils/BufferGeometryUtils.js',
@@ -22,16 +22,16 @@ const ASSETS_TO_CACHE = [
   '/data/special_groups.json',
   '/data/functional_groups.json',
   '/data/sinew_channels.json',
-  '/js/sinewChannels.js?v=master_z99',
+  '/js/sinewChannels.js?v=master_z100',
   '/data/trigger_points.json',
-  '/js/triggerPoints.js?v=master_z99',
+  '/js/triggerPoints.js?v=master_z100',
   '/data/dongshi_points.json',
-  '/js/dongshiPoints.js?v=master_z99',
+  '/js/dongshiPoints.js?v=master_z100',
   '/data/dermatomes_bibo.json',
-  '/js/dermatomesBibo.js?v=master_z99',
-  '/js/extraMeridians.js?v=master_z99',
-  '/js/visualAndMicroAnatomy.js?v=master_z99',
-  '/data/extra_meridians.json?v=master_z99',
+  '/js/dermatomesBibo.js?v=master_z100',
+  '/js/extraMeridians.js?v=master_z100',
+  '/js/visualAndMicroAnatomy.js?v=master_z100',
+  '/data/extra_meridians.json?v=master_z100',
   '/data/anatomyDictionary.json',
   '/data/osteologyDictionary.json',
   '/data/organDictionary.json',
