@@ -94,6 +94,15 @@ function clearExtra3D(alsoHidePoints = false) {
 export function exitExtraMeridians(alsoHidePoints = false) {
   activeExtraId = null;
   clearExtra3D(alsoHidePoints);
+  const wrap = document.getElementById('extraVesselsMergedSection');
+  if (wrap) {
+    wrap.querySelectorAll('.special-accordion-card').forEach((c) => {
+      c.classList.remove('active-group');
+      c.classList.add('collapsed');
+      const a = c.querySelector('.special-acc-arrow');
+      if (a) a.textContent = '▸';
+    });
+  }
 }
 
 function renderExtraVessel3D(api, ev) {
@@ -129,10 +138,16 @@ function renderExtraVessel3D(api, ev) {
         p.position.z
       ]);
       if (pathPts.length >= 2 && api.createCurveTube) {
-        const snappedPts = snapPathToSkin(pathPts, api.getSkin(), isMain ? 0.0058 : 0.0044);
-        const tube = api.createCurveTube(snappedPts, isMain ? 0.0045 : 0.0029, ev.color, isMain ? 0.94 : 0.60);
+        const snappedPts = snapPathToSkin(pathPts, api.getSkin(), isMain ? 0.0032 : 0.0026);
+        const tube = api.createCurveTube(snappedPts, isMain ? 0.0018 : 0.0012, ev.color, isMain ? 0.90 : 0.58);
         scene.add(tube);
         extraMeshes.push(tube);
+        if (isMain) {
+          const glow = api.createCurveTube(snappedPts, 0.0040, ev.color, 0.16);
+          glow.renderOrder = 10;
+          scene.add(glow);
+          extraMeshes.push(glow);
+        }
       }
     });
   });
