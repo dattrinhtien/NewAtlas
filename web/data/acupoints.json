@@ -895,9 +895,9 @@
     "name_cn": "天鼎",
     "channel_id": "LI",
     "position": {
-      "x": 0.05943,
-      "y": 1.46889,
-      "z": 0.0167
+      "x": 0.05562,
+      "y": 1.46939,
+      "z": 0.00253
     },
     "region": "Cổ gáy",
     "indications": [
@@ -924,9 +924,9 @@
     "name_cn": "扶突",
     "channel_id": "LI",
     "position": {
-      "x": 0.04967,
-      "y": 1.49429,
-      "z": 0.0161
+      "x": 0.04886,
+      "y": 1.49294,
+      "z": 0.01368
     },
     "region": "Cổ gáy",
     "indications": [
@@ -1259,9 +1259,9 @@
     "name_cn": "人迎",
     "channel_id": "ST",
     "position": {
-      "x": 0.03645,
-      "y": 1.48862,
-      "z": 0.03608
+      "x": 0.032,
+      "y": 1.49504,
+      "z": 0.03695
     },
     "region": "Cổ gáy",
     "indications": [
@@ -1290,9 +1290,9 @@
     "name_cn": "水突",
     "channel_id": "ST",
     "position": {
-      "x": 0.0552,
-      "y": 1.46942,
-      "z": 0.02403
+      "x": 0.04234,
+      "y": 1.47245,
+      "z": 0.03115
     },
     "region": "Cổ gáy",
     "indications": [
@@ -3788,9 +3788,9 @@
     "name_cn": "天窗",
     "channel_id": "SI",
     "position": {
-      "x": 0.05825,
-      "y": 1.49635,
-      "z": -0.00564
+      "x": 0.05606,
+      "y": 1.49575,
+      "z": -0.001
     },
     "region": "Cổ gáy",
     "indications": [
@@ -10381,8 +10381,8 @@
     "channel_id": "CV",
     "position": {
       "x": 0.0,
-      "y": 1.50722,
-      "z": 0.04553
+      "y": 1.50553,
+      "z": 0.04704
     },
     "region": "Cổ gáy",
     "indications": [
@@ -11513,7 +11513,8 @@
     "anatomy": "Dưới da là cơ nâng cánh mũi và môi trên, cơ mỉm cười, sụn cánh mũi ngoài; Thần kinh vận động do nhánh dây thần kinh mặt (dây VII) chi phối; Thần kinh cảm giác do dây thần kinh dưới hốc mắt (nhánh dây V2 của thần kinh sinh ba) chi phối; Mạch máu gồm nhánh động tĩnh mạch góc và động tĩnh mạch mũi ngoài.",
     "tcm_actions": "Thông và làm khỏe mũi, tản phong thanh nhiệt, tuyên Phế thông khiếu, giảm sưng đau phù nề niêm mạc mũi xoang, phục hồi khứu giác.",
     "references": "Phùng Văn Chiến (Huyệt Vị Châm Cứu Thường Dùng) ghi: 'Thượng Nghênh Hương / Tị Thông (EX-HN8) ở đầu trên nếp gấp mũi má, thông và làm khỏe mũi, thanh nhiệt, đặc trị các bệnh về mũi (nghẹt mũi, chảy máu cam, polyp, viêm mũi, viêm xoang, viêm mũi dị ứng)'.",
-    "point_combinations": "1. Phối Nghinh Hương (LI20), Ấn Đường (Ex-HN3) và Hợp Cốc (LI4) đặc trị viêm mũi dị ứng, viêm xoang trán, nghẹt mũi mạn tính, polyp mũi, mất khứu giác 2. Phối Hợp Cốc (LI4) và Phong Trì (GB20) trị cảm mạo phong nhiệt, nghẹt mũi, chảy máu cam"
+    "point_combinations": "1. Phối Nghinh Hương (LI20), Ấn Đường (Ex-HN3) và Hợp Cốc (LI4) đặc trị viêm mũi dị ứng, viêm xoang trán, nghẹt mũi mạn tính, polyp mũi, mất khứu giác 2. Phối Hợp Cốc (LI4) và Phong Trì (GB20) trị cảm mạo phong nhiệt, nghẹt mũi, chảy máu cam",
+    "aliases": "Tỵ Thông"
   },
   {
     "code": "EX-HN9",
@@ -11604,32 +11605,34 @@
   },
   {
     "code": "EX-HN12",
-    "name_vi": "Kim Tân",
-    "name_cn": "金津",
+    "name_vi": "Ngoại Kim Tân",
+    "name_cn": "外金津",
     "channel_id": "EXTRA",
     "position": {
-      "x": 0.0042,
-      "y": 1.54646,
-      "z": 0.08077
+      "x": 0.00976,
+      "y": 1.52687,
+      "z": 0.06345
     },
-    "region": "Miệng lưỡi",
+    "region": "Vùng cổ gáy",
     "indications": [
       "Chích nặn máu trị viêm loét miệng, sưng lưỡi, sốt cao co giật",
       "Bệnh lý lưỡi, họng và răng miệng: sưng đau lưỡi, lở loét niêm mạc khoang miệng, viêm họng cấp/mạn, sưng đau hầu hạch (viêm amidan/hạch hầu), lưỡi lệch, liệt cơ lưỡi, teo cơ lưỡi do di chứng trúng phong (đột quỵ)",
       "Bệnh lý tiêu khát và đường ruột: chứng tiêu khát (đái tháo đường, khô miệng khát nước dữ dội), nôn mửa, thắt ruột, nốt đòn nhiệt",
       "Bệnh lý thần kinh và toàn thân: trẻ em co giật, mất tiếng đột ngột"
     ],
-    "puncture_guide": "Dùng kim chích / kim tam lăng châm nhanh nông 0,1 - 0,2 thốn chích nặn máu (thường châm phối hợp cùng huyệt Ngọc Dịch EX-HN13). Cứu ngải: TUYỆT ĐỐI CẤM CỨU MỒI LỬA.",
-    "clinical_pearl": "Tâm đắc lâm sàng: Với công năng thanh nhiệt giải độc, sinh tân chỉ khát, tiêu sưng giảm đau, tư âm hạ hỏa, lợi họng phục hồi vận động lưỡi và vị giác, huyệt phát huy hiệu quả rõ rệt nhất khi xử trí chích nặn máu trị viêm loét miệng, sưng lưỡi, sốt cao co giật, bệnh lý lưỡi, họng và răng miệng: sưng đau lưỡi, lở loét niêm mạc khoang miệng, viêm họng cấp/mạn, sưng đau hầu hạch (viêm amidan/hạch hầu), lưỡi lệch, liệt cơ lưỡi, teo cơ lưỡi do di chứng trúng phong (đột quỵ), bệnh lý tiêu khát và đường ruột: chứng tiêu khát (đái tháo đường, khô miệng khát nước dữ dội), nôn mửa, thắt ruột, nốt đòn nhiệt. Khi châm đạt cảm giác đắc khí (căng, tức, nặng tại chỗ hoặc lan dọc đường kinh), kết hợp ôn châm hoặc cứu ngải ấm đối với thể hàn hư sẽ nâng cao rõ rệt hiệu lực điều trị.",
-    "contraindications": "Chống chỉ định tuyệt đối cứu ngải mồi lửa trực tiếp; chống chỉ định chích máu ở bệnh nhân có rối loạn đông máu hoặc đang dùng thuốc chống đông máu; sát trùng cẩn thận tránh nhiễm trùng tĩnh mạch lưỡi.",
+    "puncture_guide": "Bảo người bệnh ngửa nhẹ đầu, châm thẳng hướng mũi kim lên gốc lưỡi sâu 0,8 - 1,2 thốn (đến khi thấy căng tức nhẹ ở gốc lưỡi thì dừng); rất an toàn cho phục hồi nói ngọng sau đột quỵ.",
+    "clinical_pearl": "Ngoại Kim Tân (bên trái dưới cằm) phối Ngoại Ngọc Dịch (bên phải) và Liêm Tuyền là bộ huyệt chủ lực phục hồi nói ngọng, khó nuốt sau tai biến.",
+    "contraindications": "Không châm quá sâu làm xuyên niêm mạc sàn miệng vào khoang miệng; sát trùng kỹ vùng da dưới cằm.",
     "name_meaning": "\"Kim\" (金) nghĩa là vàng, thứ kim loại quý báu; \"Tân\" (津) nghĩa là tân dịch, nước bọt. Tên huyệt ví nước bọt tân dịch tuôn ra ở dưới lưỡi quý báu như vàng ngọc, có tác dụng thanh nhiệt giải độc, tư âm sinh tân và chỉ khát.",
-    "origin": "Bí Cấp Thiên Kim Yếu Phương / Kỳ Huyệt (Kinh Ngoại Kỳ Huyệt).",
-    "tcm_properties": "Kỳ huyệt (Ngoài kinh huyệt vùng Đầu Mặt Cổ - EX-HN12); Huyệt đặc trị trích nặn máu thanh nhiệt tả hỏa, sinh tân chỉ khát và chữa sưng đau lở loét họng lưỡi.",
-    "location_detail": "Vị trí ở mặt dưới lưỡi, trên tĩnh mạch lưỡi lớn phía bên trái của nếp hãm lưỡi (dây hãm lưỡi). Cách xác định: Bảo bệnh nhân cuộn lưỡi lên trên về phía vòm họng, lộ rõ hai đường tĩnh mạch dưới lưỡi màu tía, huyệt Kim Tân nằm trên đường tĩnh mạch lớn phía bên trái (đối diện với Ngọc Dịch EX-HN13 ở phía bên phải).",
-    "anatomy": "Dưới da là niêm mạc lưỡi, cơ cằm-lưỡi, tĩnh mạch lưỡi sâu (tĩnh mạch dưới lưỡi trái); Thần kinh vận động do dây thần kinh hạ thiệt (dây XII) chi phối; Thần kinh cảm giác do dây thần kinh lưỡi (nhánh dây V3) chi phối; Mạch máu gồm nhánh động tĩnh mạch lưỡi và tĩnh mạch dưới lưỡi lớn bên trái.",
+    "origin": "Kỳ Huyệt Lâm Sàng (EP51 - Ngoại Kim Tân Ngọc Dịch), đối ứng bên ngoài của huyệt Kim Tân (EX-HN12) dưới lưỡi.",
+    "tcm_properties": "Kỳ huyệt vùng dưới cằm (bên trái đường giữa); dùng thay thế an toàn khi châm sâu vào gốc lưỡi thay vì chích máu mặt dưới lưỡi.",
+    "location_detail": "Khi người bệnh ngửa đầu lên: nằm ở mặt dưới cằm, trên cuống hầu (lồi thanh quản) 1 thốn, từ đường giữa đo ngang sang bên TRÁI 0,3 thốn (cạnh Thượng Liêm Tuyền; bên phải là Ngoại Ngọc Dịch).",
+    "anatomy": "Dưới da vùng dưới cằm là cơ hàm móng, cơ cằm móng và gốc cơ lưỡi; nhánh dây thần kinh dưới lưỡi (dây XII) và động mạch dưới lưỡi.",
     "tcm_actions": "Thanh nhiệt giải độc, sinh tân chỉ khát, tiêu sưng giảm đau, tư âm hạ hỏa, lợi họng phục hồi vận động lưỡi và vị giác.",
     "references": "Bí Cấp Thiên Kim Yếu Phương, Thích Tâm Ấn Châm Cứu Toàn Tập & Phùng Văn Chiến (Huyệt Vị Châm Cứu Thường Dùng) ghi: 'Kim Tân ở tĩnh mạch dưới lưỡi bên trái, cấm cứu, chích máu thanh nhiệt tả hỏa, sinh tân, đặc trị lở miệng, sưng lưỡi, sưng hạch hầu, đái tháo đường, tiêu khát, trúng phong lệch lưỡi'.",
-    "point_combinations": "1. Phối Ngọc Dịch (EX-HN13), Tụ Tuyền (EX-HN10) và Thái Khê (KID3) đặc trị chứng tiêu khát (đái tháo đường, khô miệng khát nước), lở loét lưỡi, sưng hầu hạch 2. Phối Á Môn (GV15), Liêm Tuyền (CV23) và Thông Lý (HT5) trị câm ngọng, cứng lưỡi, lệch lưỡi sau trúng phong (đột quỵ)"
+    "point_combinations": "1. Phối Ngọc Dịch (EX-HN13), Tụ Tuyền (EX-HN10) và Thái Khê (KID3) đặc trị chứng tiêu khát (đái tháo đường, khô miệng khát nước), lở loét lưỡi, sưng hầu hạch 2. Phối Á Môn (GV15), Liêm Tuyền (CV23) và Thông Lý (HT5) trị câm ngọng, cứng lưỡi, lệch lưỡi sau trúng phong (đột quỵ)",
+    "aliases": "Kim Tân, Ngoại Kim Tân Ngọc Dịch, EP51",
+    "unilateral_side": "patient_left"
   },
   {
     "code": "EX-HN14",
@@ -12115,7 +12118,8 @@
     "anatomy": "Dưới da là cơ delta, cơ ngực lớn, gân đầu dài cơ nhị đầu cánh tay, bao khớp vai; Thần kinh vận động do dây thần kinh nách và dây thần kinh ngực ngoài chi phối; Thần kinh cảm giác do dây thần kinh nách chi phối; Mạch máu gồm các nhánh động tĩnh mạch mũ cánh tay trước và động tĩnh mạch ngực vai.",
     "tcm_actions": "Bổ khí huyết gân cơ, thông kinh hoạt lạc vùng vai cánh tay, thông lợi khớp vai, thư gân giải co thắt, giảm đau tiêu viêm khớp vai.",
     "references": "Châm Cứu Học ĐHYD TPHCM & Phùng Văn Chiến (Huyệt Vị Châm Cứu Thường Dùng) ghi: 'Kiên Tiền (M-UE48 / EX-UE) ở giữa đường nối nếp nách trước và Kiên Ngung, bổ khí huyết, tăng cường khớp vai, đặc trị viêm quanh khớp vai, đau nhức khớp vai, teo cơ delta, yếu liệt cánh tay'.",
-    "point_combinations": "1. Phối Kiên Ngung (LI15), Kiên Trinh (SI9), Kiên Tỉnh (GB21) và Khúc Trì (LI11) đặc trị viêm quanh khớp vai, đông cứng khớp vai, teo cơ delta, đau nhức vai cánh tay 2. Phối Hợp Cốc (LI4), Ngoại Quan (TE5) và Túc Tam Lý (ST36) trị yếu liệt chi trên, tê dại cánh tay do trúng phong"
+    "point_combinations": "1. Phối Kiên Ngung (LI15), Kiên Trinh (SI9), Kiên Tỉnh (GB21) và Khúc Trì (LI11) đặc trị viêm quanh khớp vai, đông cứng khớp vai, teo cơ delta, đau nhức vai cánh tay 2. Phối Hợp Cốc (LI4), Ngoại Quan (TE5) và Túc Tam Lý (ST36) trị yếu liệt chi trên, tê dại cánh tay do trúng phong",
+    "aliases": "Kiên Nội Lăng"
   },
   {
     "code": "EX-UE1",
@@ -12343,7 +12347,8 @@
     "anatomy": "Dưới da là cơ gian cốt mu tay thứ 2, gân cơ duỗi ngón trỏ và ngón giữa. Thần kinh vận động là nhánh thần kinh trụ và quay.",
     "tcm_actions": "Khu phong tán hàn, hoạt huyết thông lạc, chỉ thống, giải cơ sơ cân vùng cổ gáy.",
     "references": "Tục Danh Lạc Chẩm Huyệt: Ngủ dậy cổ cứng đau nhức không quay được châm ngay huyệt này.",
-    "point_combinations": "1. Phối Hậu Khê (SI3) + Phong Trì (GB20) đặc trị chứng cứng cổ vẹo gáy sau khi ngủ dậy."
+    "point_combinations": "1. Phối Hậu Khê (SI3) + Phong Trì (GB20) đặc trị chứng cứng cổ vẹo gáy sau khi ngủ dậy.",
+    "aliases": "Lạc Chẩm"
   },
   {
     "code": "EX-UE9",
@@ -12757,8 +12762,8 @@
     "channel_id": "EXTRA",
     "position": {
       "x": 0.0,
-      "y": 1.52379,
-      "z": 0.05723
+      "y": 1.52211,
+      "z": 0.06427
     },
     "region": "Dưới cằm",
     "indications": [
@@ -12911,5 +12916,267 @@
     "tcm_actions": "Thông lợi quan tiết, trừ phong thấp, hoạt huyết chỉ thống khớp gối.",
     "references": "Thiên Kim: Tất nhãn trị tất cả các chứng đau mỏi đầu gối người già và vận động viên.",
     "point_combinations": "1. Phối Dương Lăng Tuyền (GB34) + Hạc Đỉnh (EX-LE2) + Âm Lăng Tuyền (SP9)."
+  },
+  {
+    "code": "EXTRA-SHANGEN",
+    "name_vi": "Sơn Căn",
+    "name_cn": "山根",
+    "aliases": "Hạ Cực",
+    "channel_id": "EXTRA",
+    "position": {
+      "x": 0.0,
+      "y": 1.6307,
+      "z": 0.08738
+    },
+    "region": "Vùng mặt",
+    "indications": [
+      "Nghẹt mũi, viêm mũi dị ứng, viêm xoang sàng – xoang trán, chảy nước mũi",
+      "Đau đầu vùng trán, nặng đầu, hoa mắt chóng mặt, mỏi mắt",
+      "Bấm huyệt hỗ trợ cấp cứu ngất nhẹ, suy nhược; nhi khoa trị trẻ hay giật mình, tỳ vị kém"
+    ],
+    "puncture_guide": "Châm luồn ngang dưới da (hướng mũi kim xuống sống mũi hoặc sang ngang) sâu 0,2 - 0,3 thốn; ưu tiên day ấn nhẹ bằng đầu ngón tay 1 - 2 phút (đặc biệt an toàn cho trẻ em và người mới).",
+    "clinical_pearl": "Sơn Căn nằm ở gốc sống mũi giữa hai khóe mắt trong, rất hay dùng trong bấm huyệt trị nghẹt mũi, viêm xoang và thôi nã nhi khoa.",
+    "contraindications": "Vùng da sát xương mũi rất mỏng, tuyệt đối không châm thẳng sâu; hạn chế cứu mồi lửa trực tiếp gây bỏng và sẹo giữa sống mũi.",
+    "name_meaning": "\"Sơn\" (山) nghĩa là ngọn núi (chỉ sống mũi nhô cao ở trung tâm khuôn mặt); \"Căn\" (根) nghĩa là gốc rễ. Tên huyệt chỉ vị trí gốc sống mũi, nơi khí huyết từ trán xuống mũi hội tụ.",
+    "origin": "Tiểu Nhi Thôi Nã cổ truyền (Ấu Khoa Thiết Yếu) / Kỳ Huyệt Tập Thành (Kỳ huyệt ngoài chuẩn WHO).",
+    "tcm_properties": "Kỳ huyệt / Tân huyệt vùng đầu mặt (ngoài chuẩn WHO); rất phổ biến trong bấm huyệt, dưỡng sinh và nhi khoa.",
+    "location_detail": "Nằm trên đường giữa mặt, tại chỗ lõm nhất của gốc sống mũi, ngay điểm giữa đường nối hai khóe mắt trong (ngang mức huyệt Tình Minh BL1, dưới Ấn Đường khoảng 0,5 - 1 thốn).",
+    "anatomy": "Dưới da là cơ mảnh khảnh (m. procerus) và xương chính mũi; thần kinh cảm giác do nhánh dây thần kinh ròng rọc trên (nhánh V1 của dây thần kinh sinh ba); mạch máu là nhánh động tĩnh mạch góc mũi.",
+    "tcm_actions": "Thông tỵ khiếu (thông mũi), định thần khai khiếu, tán phong nhiệt vùng đầu mặt, kiện Tỳ an thần (trong nhi khoa).",
+    "references": "Ấu Khoa Thiết Yếu & Kỳ Huyệt Tập Thành ghi: Sơn Căn nằm giữa hai khóe mắt trong nơi gốc mũi, chủ trị nghẹt mũi, viêm xoang, đau đầu trán và chứng kinh phong, tỳ hư ở trẻ em.",
+    "point_combinations": "1. Phối Nghênh Hương (LI20), Ấn Đường (GV24+), Hợp Cốc (LI4) trị viêm xoang, nghẹt mũi 2. Phối Toản Trúc (BL2), Thái Dương (EX-HN5) trị đau đầu trán, mỏi mắt"
+  },
+  {
+    "code": "EXTRA-EZHONG",
+    "name_vi": "Ngạch Trung",
+    "name_cn": "额中",
+    "aliases": "Thiên Đình, Trung Chính",
+    "channel_id": "EXTRA",
+    "position": {
+      "x": 0.0,
+      "y": 1.67265,
+      "z": 0.08602
+    },
+    "region": "Vùng mặt",
+    "indications": [
+      "Đau đầu vùng trán, nặng đầu, căng thẳng thần kinh, mỏi mắt",
+      "Mất ngủ, khó vào giấc, lo âu, suy nhược thần kinh, hay quên",
+      "Hỗ trợ trị viêm xoang trán, hoa mắt chóng mặt"
+    ],
+    "puncture_guide": "Châm luồn ngang dưới da (hướng mũi kim xuống Ấn Đường hoặc lên Thần Đình) sâu 0,3 - 0,5 thốn; bấm huyệt day tròn nhẹ nhàng 1 - 2 phút giúp thư giãn vùng trán rất tốt.",
+    "clinical_pearl": "Ngạch Trung ở chính giữa trán (giữa Ấn Đường và Thần Đình), chuyên dùng trong dưỡng sinh và bấm huyệt trị đau đầu trán, mất ngủ.",
+    "contraindications": "Da vùng trán mỏng sát xương trán, chỉ châm luồn ngang dưới da, không châm thẳng sâu; tránh cứu trực tiếp gây sẹo vùng trán.",
+    "name_meaning": "\"Ngạch\" (额) là vầng trán; \"Trung\" (中) là chính giữa. Tên huyệt chỉ vị trí trung tâm của vầng trán, nơi hội tụ thanh dương khí vùng đầu mặt.",
+    "origin": "Trung Quốc Châm Cứu Học / Kỳ Huyệt Đại Toàn (Kỳ huyệt ngoài chuẩn WHO).",
+    "tcm_properties": "Kỳ huyệt / Tân huyệt vùng đầu mặt (ngoài chuẩn WHO); thường dùng trong dưỡng sinh đầu mặt và an thần.",
+    "location_detail": "Nằm trên đường giữa trán, tại trung điểm đường nối từ huyệt Ấn Đường (GV24+) lên huyệt Thần Đình (GV24) (trên Ấn Đường khoảng 1 - 1,5 thốn).",
+    "anatomy": "Dưới da là bụng trán cơ chẩm trán, cân trên sọ và xương trán; thần kinh cảm giác do nhánh dây thần kinh trên ổ mắt (V1); mạch máu là nhánh động tĩnh mạch trên ổ mắt.",
+    "tcm_actions": "Tỉnh não an thần, thanh đầu minh mục, sơ phong chỉ thống vùng trán.",
+    "references": "Kỳ Huyệt Đại Toàn & Trung Quốc Châm Cứu Học ghi: Ngạch Trung ở chính giữa trán, giúp thanh tỉnh đầu óc, trị đau đầu trán, mất ngủ, chóng mặt.",
+    "point_combinations": "1. Phối Ấn Đường (GV24+), Thần Môn (HT7), Bách Hội (GV20) trị mất ngủ, lo âu 2. Phối Thái Dương (EX-HN5), Hợp Cốc (LI4) trị đau đầu trán, viêm xoang trán"
+  },
+  {
+    "code": "EXTRA-QIANZHENG",
+    "name_vi": "Khiên Chính",
+    "name_cn": "牵正",
+    "aliases": "Huyệt Liệt Mặt",
+    "channel_id": "EXTRA",
+    "position": {
+      "x": 0.0625,
+      "y": 1.59477,
+      "z": -0.01331
+    },
+    "region": "Vùng mặt",
+    "indications": [
+      "Đặc trị liệt dây thần kinh mặt (dây VII ngoại biên): méo miệng, mắt nhắm không kín, lệch nhân trung",
+      "Co giật cơ mặt, đau dây thần kinh sinh ba",
+      "Loét miệng, đau răng hàm dưới, sưng đau vùng má"
+    ],
+    "puncture_guide": "Châm xiên hướng mũi kim về phía trước (hướng về khóe miệng / huyệt Địa Thương) sâu 0,5 - 0,8 thốn; có thể kết hợp ôn châm hoặc hơ ngải ấm nhẹ.",
+    "clinical_pearl": "Khiên Chính (trước dái tai 0,5 - 1 thốn) là huyệt đặc hiệu hàng đầu trong phác đồ điều trị liệt dây thần kinh VII ngoại biên.",
+    "contraindications": "Không châm vuông góc quá sâu tránh tổn thương tuyến mang tai và nhánh mạch máu lớn dưới da.",
+    "name_meaning": "\"Khiên\" (牵) nghĩa là kéo lại; \"Chính\" (正) nghĩa là ngay ngắn, cân đối. Tên huyệt mang ý nghĩa kéo khuôn mặt bị méo lệch trở về vị trí ngay ngắn.",
+    "origin": "Trung Quốc Châm Cứu Học / Kỳ Huyệt Hiện Đại (Kỳ huyệt ngoài chuẩn WHO).",
+    "tcm_properties": "Kỳ huyệt / Tân huyệt đặc trị vùng mặt (ngoài chuẩn WHO); huyệt chủ lực trên lâm sàng liệt mặt ngoại biên.",
+    "location_detail": "Nằm ở vùng má, từ bờ trước dái tai đo thẳng về phía trước 0,5 - 1 thốn (ngang giữa dái tai, phía trước huyệt Ế Phong TE17).",
+    "anatomy": "Dưới da là tuyến mang tai và cơ cắn; đi qua ngay vùng phân nhánh của dây thần kinh mặt (dây VII) và nhánh động tĩnh mạch ngang mặt.",
+    "tcm_actions": "Khu phong thông lạc, thư cân hoạt huyết vùng cơ mặt.",
+    "references": "Trung Quốc Châm Cứu Học & thực hành lâm sàng YHCT Việt Nam: Khiên Chính là huyệt đặc hiệu số một cho liệt dây VII ngoại biên, co giật cơ mặt.",
+    "point_combinations": "1. Phối Ế Phong (TE17), Địa Thương (ST4), Giáp Xa (ST6), Hợp Cốc (LI4): Phác đồ kinh điển điều trị liệt dây thần kinh VII ngoại biên"
+  },
+  {
+    "code": "EX-HN13",
+    "name_vi": "Ngoại Ngọc Dịch",
+    "name_cn": "外玉液",
+    "aliases": "Ngọc Dịch, Ngoại Kim Tân Ngọc Dịch, EP51",
+    "channel_id": "EXTRA",
+    "position": {
+      "x": 0.00976,
+      "y": 1.52687,
+      "z": 0.06345
+    },
+    "region": "Vùng cổ gáy",
+    "indications": [
+      "Cứng lưỡi, nói ngọng, mất tiếng sau tai biến mạch máu não (đột quỵ)",
+      "Sưng đau lưỡi, loét miệng, viêm họng, viêm amidan cấp",
+      "Khô miệng khát nước (tiêu khát / đái tháo đường), nôn mửa"
+    ],
+    "puncture_guide": "Bảo người bệnh ngửa nhẹ đầu, châm thẳng hướng mũi kim lên gốc lưỡi sâu 0,8 - 1,2 thốn (đến khi thấy căng tức nhẹ ở gốc lưỡi thì dừng); không cần chích máu trong miệng.",
+    "clinical_pearl": "Ngoại Ngọc Dịch (bên phải dưới cằm) luôn phối cùng Ngoại Kim Tân (bên trái) và Thượng Liêm Tuyền để trị cứng lưỡi, nói ngọng, khó nuốt.",
+    "contraindications": "Không châm quá sâu làm xuyên niêm mạc sàn miệng vào khoang miệng; sát trùng kỹ vùng da dưới cằm.",
+    "name_meaning": "\"Ngọc\" (玉) là ngọc quý; \"Dịch\" (液) là tân dịch (nước bọt). Tên huyệt chỉ vị trí tĩnh mạch dưới lưỡi bên phải, nơi sinh tân dịch quý như ngọc giúp nhuận hầu họng và mềm lưỡi.",
+    "origin": "Kỳ Huyệt Lâm Sàng (EP51 - Ngoại Kim Tân Ngọc Dịch), đối ứng bên ngoài của huyệt Ngọc Dịch (EX-HN13) dưới lưỡi.",
+    "tcm_properties": "Kỳ huyệt vùng dưới cằm (bên phải đường giữa); đi đôi với Ngoại Kim Tân (bên trái) tạo thành cặp huyệt đặc hiệu trị thất ngôn, khó nuốt.",
+    "location_detail": "Khi người bệnh ngửa đầu lên: nằm ở mặt dưới cằm, trên cuống hầu (lồi thanh quản) 1 thốn, từ đường giữa đo ngang sang bên PHẢI 0,3 thốn (cạnh Thượng Liêm Tuyền; bên trái là Ngoại Kim Tân).",
+    "anatomy": "Dưới da vùng dưới cằm là cơ hàm móng, cơ cằm móng và gốc cơ lưỡi; nhánh dây thần kinh dưới lưỡi (dây XII) và động mạch dưới lưỡi.",
+    "tcm_actions": "Thanh nhiệt giải độc, sinh tân chỉ khát, lợi thiệt khai âm (làm mềm lưỡi, mở giọng nói).",
+    "references": "Thiên Kim Yếu Phương & Châm Cứu Học ghi: Kim Tân bên trái, Ngọc Dịch bên phải dưới lưỡi, chích xuất huyết trị cứng lưỡi nói ngọng, viêm họng cấp và tiêu khát.",
+    "point_combinations": "1. Phối Kim Tân (EX-HN12), Liêm Tuyền (CV23), Thông Lý (HT5) trị thất ngôn, nói ngọng sau đột quỵ 2. Phối Thiếu Thương (LU11), Hợp Cốc (LI4) trị viêm họng sưng đau cấp",
+    "unilateral_side": "patient_right"
+  },
+  {
+    "code": "EXTRA-CHONGGU",
+    "name_vi": "Sùng Cốt",
+    "name_cn": "崇骨",
+    "aliases": "C6 Giáp Đốc",
+    "channel_id": "EXTRA",
+    "position": {
+      "x": 0.0,
+      "y": 1.49077,
+      "z": -0.09349
+    },
+    "region": "Vùng cổ gáy",
+    "indications": [
+      "Đau mỏi cổ vai gáy, thoái hóa đốt sống cổ, cứng gáy khó quay cổ",
+      "Cảm mạo phong hàn, phát sốt, ho hen, viêm phế quản",
+      "Động kinh, đau đầu vùng chẩm"
+    ],
+    "puncture_guide": "Châm hơi xiên lên trên 0,5 - 0,8 thốn; rất thích hợp cứu ngải ấm, giác hơi hoặc day bấm trị đau mỏi cổ gáy.",
+    "clinical_pearl": "Sùng Cốt nằm ngay dưới mỏm gai C6 (ngay trên Đại Chùy C7), rất hay dùng phối hợp Đại Chùy trị thoái hóa đốt sống cổ và cảm sốt.",
+    "contraindications": "Không châm thẳng sâu vượt quá 1 thốn để tránh chạm ống sống cổ.",
+    "name_meaning": "\"Sùng\" (崇) nghĩa là cao lớn, nhô cao; \"Cốt\" (骨) là xương. Tên huyệt chỉ vị trí chỗ lõm ngay dưới mỏm gai đốt sống cổ 6, liền kề khối xương cổ nhô cao.",
+    "origin": "Kỳ Huyệt Tập Thành / Châm Cứu Kinh Ngoại Kỳ Huyệt Đồ Phổ (ngoài chuẩn WHO).",
+    "tcm_properties": "Kỳ huyệt vùng cổ gáy trên đường Mạch Đốc (ngoài chuẩn WHO).",
+    "location_detail": "Nằm trên đường giữa sau cổ (Mạch Đốc), tại chỗ lõm ngay dưới đầu mỏm gai đốt sống cổ thứ 6 (C6), nằm ngay phía trên huyệt Đại Chùy (GV14).",
+    "anatomy": "Dưới da là dây chằng trên gai, dây chằng gian gai, vùng bám cơ thang và cơ bán gai cổ; nhánh sau dây thần kinh cổ C6-C7.",
+    "tcm_actions": "Giải biểu thanh nhiệt, thông Đốc mạch, thư cân hoạt lạc vùng cổ gáy, định suyễn.",
+    "references": "Kỳ Huyệt Đồ Phổ ghi: Sùng Cốt dưới gai C6, chủ trị cảm mạo phát sốt, đau cứng cổ gáy, ho hen, động kinh.",
+    "point_combinations": "1. Phối Đại Chùy (GV14), Phong Trì (GB20), Kiên Tỉnh (GB21) trị thoái hóa đốt sống cổ, đau mỏi vai gáy 2. Phối Định Suyễn (EX-B1), Phế Du (BL13) trị ho hen"
+  },
+  {
+    "code": "EX-B5",
+    "name_vi": "Hạ Cực Du",
+    "name_cn": "下极俞",
+    "aliases": "Hạ Cực Du L3",
+    "channel_id": "EXTRA",
+    "position": {
+      "x": 0.0,
+      "y": 1.0417,
+      "z": -0.08322
+    },
+    "region": "Vùng lưng",
+    "indications": [
+      "Đau thắt lưng cấp và mạn tính, thoát vị đĩa đệm cột sống thắt lưng",
+      "Đau bụng dưới, tiêu chảy mạn, viêm đại tràng",
+      "Tiểu khó, đái dầm, di tinh, đau yếu chi dưới"
+    ],
+    "puncture_guide": "Châm thẳng hoặc hơi chếch lên trên sâu 0,5 - 1 thốn; cứu ngải ấm 10 - 15 phút rất tốt cho chứng đau lưng lạnh và tỳ thận dương hư.",
+    "clinical_pearl": "Hạ Cực Du (EX-B5) dưới gai L3 bổ khuyết cho khoảng trống giữa Mệnh Môn (L2) và Yêu Dương Quan (L4), rất hay dùng trong đau thắt lưng.",
+    "contraindications": "Không châm quá sâu thẳng góc vào ống tủy sống thắt lưng.",
+    "name_meaning": "\"Hạ Cực\" (下极) chỉ phần thấp nhất của cột sống thắt lưng; \"Du\" (俞) là nơi rót kinh khí. Huyệt nằm dưới gai L3, nơi hội tụ khí huyết điều hòa vùng thắt lưng và hạ tiêu.",
+    "origin": "Bí Cấp Thiên Kim Yếu Phương / Chuẩn Kỳ Huyệt WHO (EX-B5).",
+    "tcm_properties": "Kỳ huyệt vùng lưng – thắt lưng chuẩn WHO (EX-B5), nằm trên đường Mạch Đốc.",
+    "location_detail": "Nằm trên đường giữa lưng (Mạch Đốc), tại chỗ lõm ngay dưới đầu mỏm gai đốt sống thắt lưng thứ 3 (L3), chính giữa khoảng nối từ Mệnh Môn (GV4 - L2) xuống Yêu Dương Quan (GV3 - L4).",
+    "anatomy": "Dưới da là dây chằng trên gai, dây chằng gian gai L3-L4, cơ dựng sống hai bên; nhánh sau dây thần kinh thắt lưng L3.",
+    "tcm_actions": "Cường yêu ích thận (làm khỏe thắt lưng, bổ thận), ôn trung chỉ tả, thông điều hạ tiêu.",
+    "references": "Thiên Kim Yếu Phương & Chuẩn Huyệt Vị WHO (EX-B5): Hạ Cực Du dưới mỏm gai L3, chủ trị đau thắt lưng, đau bụng tiêu chảy, rối loạn tiểu tiện.",
+    "point_combinations": "1. Phối Thận Du (BL23), Đại Trường Du (BL25), Ủy Trung (BL40) trị đau thắt lưng, thoát vị đĩa đệm 2. Phối Quan Nguyên (CV4), Tam Âm Giao (SP6) trị tiểu khó, đái dầm"
+  },
+  {
+    "code": "EXTRA-JIANGYAGOU",
+    "name_vi": "Giáng Áp Câu",
+    "name_cn": "降压沟",
+    "aliases": "Nhĩ Bối Câu, Rãnh Hạ Áp",
+    "channel_id": "EXTRA",
+    "position": {
+      "x": 0.06916,
+      "y": 1.62245,
+      "z": -0.0406
+    },
+    "region": "Vùng đầu",
+    "indications": [
+      "Tăng huyết áp (hỗ trợ hạ áp nhanh và ổn định huyết áp)",
+      "Đau đầu, hoa mắt chóng mặt, ù tai do Can dương thượng cang",
+      "Căng thẳng thần kinh, bốc hỏa, mất ngủ"
+    ],
+    "puncture_guide": "Ưu tiên dùng ngón tay cái và ngón trỏ vuốt dọc rãnh sau tai từ trên xuống dưới 30 - 50 lần mỗi bên (hoặc dán hạt vương bất lưu hành / chích nặn 1 - 2 giọt máu khi huyết áp tăng đột ngột).",
+    "clinical_pearl": "Giáng Áp Câu (rãnh hạ áp sau vành tai) là điểm bấm huyệt dưỡng sinh nổi tiếng nhất để hỗ trợ hạ huyết áp và giảm chóng mặt tại nhà.",
+    "contraindications": "Người huyết áp thấp không vuốt mạnh kéo dài; sát trùng kỹ nếu có chích máu vùng sau vành tai.",
+    "name_meaning": "\"Giáng Áp\" (降压) là hạ huyết áp; \"Câu\" (沟) là đường rãnh. Tên huyệt gọi trực tiếp theo hình thể giải phẫu (rãnh lõm sau sụn vành tai) và công năng đặc hiệu hạ huyết áp.",
+    "origin": "Nhĩ Châm Học hiện đại / Kỳ Huyệt Lâm Sàng (ngoài chuẩn WHO).",
+    "tcm_properties": "Huyệt Nhĩ châm / Kỳ huyệt đặc hiệu vùng sau tai (ngoài chuẩn WHO).",
+    "location_detail": "Nằm ở mặt sau vành tai, là một đường rãnh lõm chạy chếch từ trên ngoài xuống dưới trong tương ứng với mặt sau gờ đối luân tai.",
+    "anatomy": "Dưới da mỏng sau vành tai là sụn vành tai, mạng lưới nhánh dây thần kinh tai lớn, dây thần kinh chẩm nhỏ và nhánh động tĩnh mạch tai sau.",
+    "tcm_actions": "Bình Can tiềm dương, thanh nhiệt giáng áp, định huyễn (chống chóng mặt), an thần.",
+    "references": "Nhĩ Châm Học & Châm Cứu Thực Hành ghi: Giáng Áp Câu sau vành tai có tác dụng điều hòa thần kinh giao cảm, hỗ trợ hạ huyết áp, giảm đau đầu chóng mặt rõ rệt.",
+    "point_combinations": "1. Phối Thái Xung (LR3), Khúc Trì (LI11), Phong Trì (GB20) hỗ trợ điều trị tăng huyết áp, đau đầu hoa mắt"
+  },
+  {
+    "code": "EXTRA-SHIMIAN",
+    "name_vi": "Thất Miên",
+    "name_cn": "失眠",
+    "aliases": "Huyệt Mất Ngủ Gót Chân",
+    "channel_id": "EXTRA",
+    "position": {
+      "x": 0.09208,
+      "y": -0.00322,
+      "z": -0.04216
+    },
+    "region": "Vùng bàn chân",
+    "indications": [
+      "Đặc trị mất ngủ kinh niên, khó vào giấc, ngủ chập chờn hay tỉnh giấc",
+      "Suy nhược thần kinh, căng thẳng lo âu, hay mơ",
+      "Đau gót chân, gai xương gót, co rút cơ bắp chân"
+    ],
+    "puncture_guide": "Ưu tiên bấm day mạnh bằng đầu ngón tay cái (hoặc dụng cụ diện chẩn / ngâm chân nước ấm rồi day ấn 3 - 5 phút trước khi ngủ). Nếu châm cứu: châm thẳng sâu 0,3 - 0,5 thốn (vùng da gót dày, dễ gây đau buốt).",
+    "clinical_pearl": "Thất Miên nằm chính giữa gan gót chân, bấm huyệt trước khi ngủ kết hợp ngâm chân ấm mang lại hiệu quả cải thiện giấc ngủ cực kỳ rõ rệt.",
+    "contraindications": "Vùng da lòng gót chân dày dễ nhiễm khuẩn, cần sát trùng kỹ trước khi châm; thận trọng với người bệnh tiểu đường có biến chứng bàn chân.",
+    "name_meaning": "\"Thất\" (失) là mất; \"Miên\" (眠) là giấc ngủ. Tên huyệt đặt thẳng theo công năng đặc trị chứng mất ngủ.",
+    "origin": "Kỳ Huyệt Tập Thành / Trung Quốc Châm Cứu Học (Kỳ huyệt ngoài chuẩn WHO).",
+    "tcm_properties": "Kỳ huyệt đặc hiệu vùng gan bàn chân (ngoài chuẩn WHO), nổi tiếng trong bấm huyệt và dưỡng sinh trị mất ngủ.",
+    "location_detail": "Nằm ở mặt dưới lòng bàn chân, tại điểm chính giữa vùng gót chân (giao điểm đường giữa dọc bàn chân và đường nối hai đỉnh mắt cá trong – ngoài chiếu xuống gót).",
+    "anatomy": "Dưới lớp da và mô mỡ dày gót chân là cân gan chân và xương gót; thần kinh cảm giác do nhánh gót trong của dây thần kinh chày chi phối.",
+    "tcm_actions": "An thần định chí, giao thông Tâm Thận, thư cân chỉ thống vùng gót chân.",
+    "references": "Kỳ Huyệt Tập Thành ghi: Thất Miên ở chính giữa gan gót chân, đặc trị chứng mất ngủ kéo dài, đau gót chân.",
+    "point_combinations": "1. Phối Thần Môn (HT7), Tam Âm Giao (SP6), Dũng Tuyền (KI1), Ấn Đường (GV24+) trị mất ngủ kinh niên, suy nhược thần kinh"
+  },
+  {
+    "code": "EXTRA-LINGHOU",
+    "name_vi": "Lăng Hậu",
+    "name_cn": "陵后",
+    "aliases": "Hậu Dương Lăng",
+    "channel_id": "EXTRA",
+    "position": {
+      "x": 0.1369,
+      "y": 0.40608,
+      "z": -0.058
+    },
+    "region": "Vùng cẳng chân",
+    "indications": [
+      "Đau khớp gối, thoái hóa khớp gối, sưng đau mặt ngoài gối",
+      "Đau thần kinh tọa, tê bì mặt ngoài cẳng chân, yếu cơ bàn chân rũ",
+      "Di chứng liệt chi dưới sau tai biến mạch máu não"
+    ],
+    "puncture_guide": "Châm thẳng sâu 0,8 - 1,2 thốn (đắc khí thường có cảm giác căng tức lan dọc mặt ngoài cẳng chân xuống bàn chân); tránh đâm thô bạo trúng dây thần kinh mác chung.",
+    "clinical_pearl": "Lăng Hậu (sau đầu nhỏ xương mác, sau Dương Lăng Tuyền 1 thốn) phối hợp Dương Lăng Tuyền rất hiệu quả cho đau khớp gối và phục hồi vận động chân.",
+    "contraindications": "Nằm sát đường đi của dây thần kinh mác chung vòng quanh cổ xương mác — không vê kim mạnh khi thấy tê giật kiểu điện giật xuống bàn chân.",
+    "name_meaning": "\"Lăng\" (陵) chỉ gò xương (đầu trên xương mác, tức Dương Lăng Tuyền); \"Hậu\" (后) là phía sau. Tên huyệt chỉ vị trí ngay phía sau đầu nhỏ xương mác.",
+    "origin": "Châm Cứu Kinh Ngoại Kỳ Huyệt Đồ Phổ (Kỳ huyệt ngoài chuẩn WHO).",
+    "tcm_properties": "Kỳ huyệt vùng khớp gối – cẳng chân ngoài (ngoài chuẩn WHO).",
+    "location_detail": "Nằm ở mặt ngoài đầu trên cẳng chân, tại chỗ lõm ngay phía sau bờ sau đầu nhỏ xương mác (ngang mức và phía sau huyệt Dương Lăng Tuyền GB34 khoảng 1 thốn).",
+    "anatomy": "Dưới da là gân cơ nhị đầu đùi bám vào chỏm xương mác và cơ bụng chân ngoài; gần đường đi của dây thần kinh mác chung.",
+    "tcm_actions": "Thư cân hoạt lạc, thông kinh chỉ thống, lợi khớp gối.",
+    "references": "Kỳ Huyệt Đồ Phổ ghi: Lăng Hậu sau chỏm xương mác, trị đau khớp gối, đau thần kinh tọa, tê liệt chi dưới.",
+    "point_combinations": "1. Phối Dương Lăng Tuyền (GB34), Độc Tỵ (ST35), Nội Tất Nhãn (EX-LE4) trị thoái hóa khớp gối 2. Phối Hoàn Khiêu (GB30), Huyền Chung (GB39) trị đau thần kinh tọa"
   }
 ]

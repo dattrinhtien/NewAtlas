@@ -100,7 +100,7 @@ export default async function handler(req, res) {
                 </h3>
                 <ul style="margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.8; color: #94a3b8;">
                   <li><strong style="color: #e2e8f0;">Bóc tách 8 tầng giải phẫu Z-Anatomy:</strong> Da, Cơ Nông, Cơ Sâu, Xương, Mạch Máu, Thần Kinh, Tạng Phủ & Bạch Huyết.</li>
-                  <li><strong style="color: #e2e8f0;">Tra cứu 419 huyệt vị WHO:</strong> Góc châm, độ sâu an toàn, cấu trúc giải phẫu dưới huyệt & cảnh báo tai biến.</li>
+                  <li><strong style="color: #e2e8f0;">Tra cứu 428 huyệt vị (361 chính kinh WHO + 67 kỳ huyệt):</strong> Góc châm, độ sâu an toàn, cấu trúc giải phẫu dưới huyệt & cảnh báo tai biến.</li>
                   <li><strong style="color: #e2e8f0;">Lâm sàng YHCT:</strong> 50 Phác đồ bệnh học, Huyệt Đặc Hiệu, Tý Ngọ Lưu Chú, Nạp Giáp, Nạp Tử & Linh Quy Bát Pháp.</li>
                   <li><strong style="color: #e2e8f0;">Hỗ trợ 03 thiết bị:</strong> Tự động đồng bộ trên Máy tính, iPad và Điện thoại.</li>
                 </ul>

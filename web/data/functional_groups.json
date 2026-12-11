@@ -9,20 +9,36 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["LI4", "GB20", "GV14", "LU7"],
+        "points": [
+          "LI4",
+          "GB20",
+          "GV14",
+          "LU7"
+        ],
         "note": "Hợp Cốc phát hãn giải biểu; Phong Trì khu phong đầu mặt; Đại Chùy giải biểu hạ sốt; Liệt Khuyết tuyên Phế trị cứng gáy."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["TE5", "BL12", "BL13", "GV16"],
+        "points": [
+          "TE5",
+          "BL12",
+          "BL13",
+          "GV16"
+        ],
         "note": "Ngoại Quan giải biểu thiếu dương; Phong Môn & Phế Du trừ phong hàn ở lưng; Phong Phủ đuổi tà khí vùng chẩm."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["LI20", "GV24+", "EX-HN5", "LI11"],
-        "note": "Nghênh Hương & Ấn Đường thông nghẹt mũi; Thái Dương giảm đau đầu thái dương; Khúc Trì thanh nhiệt khi cảm phong nhiệt."
+        "points": [
+          "LI20",
+          "GV24+",
+          "EXTRA-SHANGEN",
+          "EX-HN5",
+          "LI11"
+        ],
+        "note": "Nghênh Hương, Ấn Đường & Sơn Căn thông nghẹt mũi; Thái Dương giảm đau đầu thái dương; Khúc Trì thanh nhiệt khi cảm phong nhiệt."
       }
     ]
   },
@@ -36,19 +52,34 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["GV14", "LI11", "LI4", "LU11"],
+        "points": [
+          "GV14",
+          "LI11",
+          "LI4",
+          "LU11"
+        ],
         "note": "Đại Chùy & Khúc Trì bộ đôi hạ sốt kinh điển; Hợp Cốc thanh nhiệt đầu mặt; Thiếu Thương trích máu đặc trị viêm họng sốt cao."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["ST44", "LR2", "LU10", "PC8"],
+        "points": [
+          "ST44",
+          "LR2",
+          "LU10",
+          "PC8"
+        ],
         "note": "Nội Đình tả Vị hỏa (nhiệt miệng, đau răng); Hành Gian tả Can hỏa (mắt đỏ); Ngư Tế thanh Phế nhiệt; Lao Cung thanh Tâm hỏa."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["BL40", "SP10", "EX-HN6", "LI1"],
+        "points": [
+          "BL40",
+          "SP10",
+          "EX-HN6",
+          "LI1"
+        ],
         "note": "Ủy Trung & Huyết Hải thanh huyết nhiệt (mụn nhọt, mẩn ngứa); Nhĩ Tiêm trích máu hạ sốt, đau mắt đỏ; Thương Dương giải độc họng."
       }
     ]
@@ -63,19 +94,33 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["ST40", "SP9", "ST36"],
+        "points": [
+          "ST40",
+          "SP9",
+          "ST36"
+        ],
         "note": "Phong Long là đệ nhất huyệt hóa đàm toàn thân; Âm Lăng Tuyền đệ nhất huyệt trừ thấp; Túc Tam Lý kiện Tỳ diệt nguồn sinh đàm."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["CV12", "BL20", "SP6", "CV9"],
+        "points": [
+          "CV12",
+          "BL20",
+          "SP6",
+          "CV9"
+        ],
         "note": "Trung Quản & Tỳ Du nâng cao vận hóa thủy cốc; Tam Âm Giao kiện Tỳ lợi thấp; Thủy Phân phân thanh giáng trọc trừ phù."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["LU5", "CV17", "PC6", "SP4"],
+        "points": [
+          "LU5",
+          "CV17",
+          "PC6",
+          "SP4"
+        ],
         "note": "Xích Trạch hóa đàm nhiệt ở Phế; Đản Trung & Nội Quan giải đàm khí uất ngực; Công Tôn tiêu thấp trệ trung tiêu."
       }
     ]
@@ -90,19 +135,34 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["LR3", "CV17", "PC6", "LI4"],
+        "points": [
+          "LR3",
+          "CV17",
+          "PC6",
+          "LI4"
+        ],
         "note": "Thái Xung sơ Can giải uất mạnh nhất; Đản Trung (Khí hội) giải uất lồng ngực; Nội Quan khoan hung lý khí; Hợp Cốc phối Thái Xung khai Tứ Quan."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["LR14", "GB34", "TE6", "CV6"],
+        "points": [
+          "LR14",
+          "GB34",
+          "TE6",
+          "CV6"
+        ],
         "note": "Kỳ Môn (Can Mộ) & Dương Lăng Tuyền sơ Can lợi Đởm, trị đau sườn; Chi Câu thông khí tam tiêu; Khí Hải điều khí hạ tiêu."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["LR13", "BL18", "ST25", "SP4"],
+        "points": [
+          "LR13",
+          "BL18",
+          "ST25",
+          "SP4"
+        ],
         "note": "Chương Môn hòa Can Tỳ; Can Du điều Can khí; Thiên Xu lý khí đại tràng; Công Tôn trị khí nghịch dạ dày."
       }
     ]
@@ -117,19 +177,33 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["BL17", "SP10", "SP6"],
+        "points": [
+          "BL17",
+          "SP10",
+          "SP6"
+        ],
         "note": "Cách Du (Huyết hội) sinh huyết – hoạt huyết – chỉ huyết; Huyết Hải là biển của huyết; Tam Âm Giao điều huyết phụ khoa cực mạnh."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["LI4", "LR3", "SP8", "LU6"],
+        "points": [
+          "LI4",
+          "LR3",
+          "SP8",
+          "LU6"
+        ],
         "note": "Hợp Cốc & Thái Xung hành khí để hoạt huyết; Địa Cơ (Khích kinh Tỳ) đặc trị thống kinh, rong huyết; Khổng Tối (Khích kinh Phế) cầm ho ra máu."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["SP1", "PC4", "BL40", "CV6"],
+        "points": [
+          "SP1",
+          "PC4",
+          "BL40",
+          "CV6"
+        ],
         "note": "Ẩn Bạch cứu ngải đặc trị rong kinh băng huyết; Khích Môn trị huyết ứ vùng tim; Ủy Trung chích máu hóa ứ vùng lưng."
       }
     ]
@@ -144,19 +218,35 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["ST36", "CV12", "PC6", "ST25"],
+        "points": [
+          "ST36",
+          "CV12",
+          "PC6",
+          "ST25"
+        ],
         "note": "Túc Tam Lý & Trung Quản bộ đôi vàng kiện Tỳ hòa Vị; Nội Quan chống nôn trào ngược; Thiên Xu điều hòa cả tiêu chảy lẫn táo bón."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["SP4", "ST34", "ST37", "BL20", "BL21"],
+        "points": [
+          "SP4",
+          "ST34",
+          "ST37",
+          "BL20",
+          "BL21"
+        ],
         "note": "Công Tôn hòa Vị giáng nghịch; Lương Khâu cắt đau dạ dày cấp; Thượng Cự Hư trị đại tràng; Tỳ Du & Vị Du bồi bổ gốc tiêu hóa."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["SP3", "CV10", "CV11", "ST21"],
+        "points": [
+          "SP3",
+          "CV10",
+          "CV11",
+          "ST21"
+        ],
         "note": "Thái Bạch (Nguyên kinh Tỳ) tăng hấp thu; Hạ Quản & Kiến Lý tiêu thực tích; Lương Môn giảm đầy tức thượng vị."
       }
     ]
@@ -171,20 +261,37 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["HT7", "PC6", "SP6", "GV20"],
+        "points": [
+          "HT7",
+          "PC6",
+          "SP6",
+          "GV20"
+        ],
         "note": "Thần Môn (Nguyên kinh Tâm) đệ nhất huyệt an thần; Nội Quan định tâm giảm hồi hộp; Tam Âm Giao dưỡng âm ngủ sâu; Bách Hội điều hòa thần chí."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["EX-HN1", "GV24+", "KI1", "BL15"],
+        "points": [
+          "EX-HN1",
+          "GV24+",
+          "KI1",
+          "BL15"
+        ],
         "note": "Tứ Thần Thông & Ấn Đường thư giãn não bộ; Dũng Tuyền giao thông Tâm Thận trị mất ngủ khó ngủ; Tâm Du dưỡng tâm khí."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["BL62", "KI6", "PC7", "EX-HN14"],
-        "note": "Thân Mạch & Chiếu Hải điều hòa chu kỳ thức - ngủ; Đại Lăng thanh tâm khi mất ngủ do bồn chồn; Ế Minh (An Miên vùng gáy) hỗ trợ ngủ ngon."
+        "points": [
+          "BL62",
+          "KI6",
+          "PC7",
+          "EX-HN14",
+          "EXTRA-SHIMIAN",
+          "EXTRA-EZHONG"
+        ],
+        "note": "Thân Mạch & Chiếu Hải điều hòa chu kỳ thức - ngủ; Đại Lăng thanh tâm; Ế Minh, Thất Miên (gót chân) & Ngạch Trung hỗ trợ ngủ sâu."
       }
     ]
   },
@@ -198,19 +305,34 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["GV26", "KI1", "GV20", "PC8"],
+        "points": [
+          "GV26",
+          "KI1",
+          "GV20",
+          "PC8"
+        ],
         "note": "Nhân Trung (Thủy Câu) đệ nhất huyệt cấp cứu ngất xỉu; Dũng Tuyền giáng hỏa tỉnh thần; Bách Hội nâng thanh dương; Lao Cung khai tâm khiếu."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["PC6", "LU11", "LI1", "HT9"],
+        "points": [
+          "PC6",
+          "LU11",
+          "LI1",
+          "HT9"
+        ],
         "note": "Nội Quan bảo vệ tim não; Thiếu Thương, Thương Dương, Thiếu Xung (nhóm Tỉnh huyệt) trích máu khai khiếu cấp cứu."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["GV25", "GV16", "ST36", "LI4"],
+        "points": [
+          "GV25",
+          "GV16",
+          "ST36",
+          "LI4"
+        ],
         "note": "Tố Liêu nâng huyết áp khi trụy mạch; Phong Phủ thông não; Hợp Cốc & Túc Tam Lý hỗ trợ hồi phục sau cấp cứu."
       }
     ]
@@ -225,20 +347,37 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["LR3", "GB20", "GV20", "LI11"],
+        "points": [
+          "LR3",
+          "GB20",
+          "GV20",
+          "LI11"
+        ],
         "note": "Thái Xung bình Can tiềm dương; Phong Trì dập tắt cả nội phong lẫn ngoại phong; Bách Hội ổn định não mạch; Khúc Trì hạ áp nhanh."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["KI3", "GB34", "LR2", "KI1"],
+        "points": [
+          "KI3",
+          "GB34",
+          "LR2",
+          "KI1"
+        ],
         "note": "Thái Khê tư thủy hàm mộc (bổ Thận để dịu Can); Dương Lăng Tuyền thư cân giảm co giật; Hành Gian tả Can hỏa; Dũng Tuyền dẫn huyết đi xuống."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["GB8", "EX-HN5", "ST4", "ST6"],
-        "note": "Suất Cốc & Thái Dương trị đau nửa đầu; Địa Thương & Giáp Xa trị liệt mặt (dây VII) do phong trúng kinh lạc."
+        "points": [
+          "GB8",
+          "EX-HN5",
+          "EXTRA-JIANGYAGOU",
+          "EXTRA-QIANZHENG",
+          "ST4",
+          "ST6"
+        ],
+        "note": "Suất Cốc & Thái Dương trị đau nửa đầu; Giáng Áp Câu hỗ trợ hạ huyết áp; Khiên Chính, Địa Thương & Giáp Xa đặc trị liệt mặt (dây VII)."
       }
     ]
   },
@@ -252,19 +391,34 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["CV6", "CV4", "ST36", "GV20"],
+        "points": [
+          "CV6",
+          "CV4",
+          "ST36",
+          "GV20"
+        ],
         "note": "Khí Hải (biển của khí) & Quan Nguyên đại bổ nguyên khí; Túc Tam Lý bổ hậu thiên; Bách Hội thăng đề dương khí trị sa tạng phủ."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["CV17", "LU9", "BL13", "BL20"],
+        "points": [
+          "CV17",
+          "LU9",
+          "BL13",
+          "BL20"
+        ],
         "note": "Đản Trung bổ Tông khí; Thái Uyên & Phế Du bổ Phế khí trị hụt hơi; Tỳ Du củng cố nguồn sinh khí."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["CV8", "CV12", "KI7", "BL43"],
+        "points": [
+          "CV8",
+          "CV12",
+          "KI7",
+          "BL43"
+        ],
         "note": "Thần Khuyết cứu ngải cố thoát; Trung Quản kiện trung; Phục Lưu cầm tự ra mồ hôi; Cao Hoang Du bồi bổ hư lao lâu ngày."
       }
     ]
@@ -279,19 +433,34 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["KI3", "SP6", "BL23", "CV4"],
+        "points": [
+          "KI3",
+          "SP6",
+          "BL23",
+          "CV4"
+        ],
         "note": "Thái Khê (Nguyên kinh Thận) & Tam Âm Giao tư âm bổ Thận mạnh nhất; Thận Du & Quan Nguyên bồi đắp tinh huyết tiên thiên."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["KI6", "KI7", "BL17", "LR8"],
+        "points": [
+          "KI6",
+          "KI7",
+          "BL17",
+          "LR8"
+        ],
         "note": "Chiếu Hải dưỡng âm thanh hư nhiệt (khô họng, mất ngủ); Phục Lưu trị đạo hãn; Cách Du bổ huyết; Khúc Tuyền dưỡng Can âm."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["BL52", "GB39", "SP10", "BL18"],
+        "points": [
+          "BL52",
+          "GB39",
+          "SP10",
+          "BL18"
+        ],
         "note": "Chí Thất cố tinh ích thận; Huyền Chung (Tủy hội) sinh tủy dưỡng cốt; Huyết Hải & Can Du bồi bổ huyết dịch."
       }
     ]
@@ -306,19 +475,34 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["GV4", "CV4", "CV8", "BL23"],
+        "points": [
+          "GV4",
+          "CV4",
+          "CV8",
+          "BL23"
+        ],
         "note": "Mệnh Môn là gốc của chân dương; Quan Nguyên & Thần Khuyết (cứu cách gừng/muối) đại ôn hạ tiêu; Thận Du ôn bổ thận dương."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["CV6", "CV12", "ST36", "GV14"],
+        "points": [
+          "CV6",
+          "CV12",
+          "ST36",
+          "GV14"
+        ],
         "note": "Khí Hải ôn nguyên dương; Trung Quản & Túc Tam Lý ôn trung tán hàn trị đau bụng lạnh; Đại Chùy chấn dương khí toàn thân."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["KI1", "BL20", "CV3", "SP9"],
+        "points": [
+          "KI1",
+          "BL20",
+          "CV3",
+          "SP9"
+        ],
         "note": "Dũng Tuyền ấm bàn chân lạnh; Tỳ Du ôn Tỳ dương trị tiêu chảy sáng sớm; Trung Cực ôn Bàng quang trị tiểu đêm nhiều."
       }
     ]
@@ -333,20 +517,39 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["LI4", "BL40", "GB34", "SI3"],
+        "points": [
+          "LI4",
+          "BL40",
+          "GB34",
+          "SI3"
+        ],
         "note": "Hợp Cốc chỉ thống toàn thân; Ủy Trung đặc trị đau lưng; Dương Lăng Tuyền (Cân hội) trị co cứng gân cơ; Hậu Khê thông Đốc mạch trị cứng cổ lưng."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["GB30", "BL60", "GB21", "LI15", "GB39"],
+        "points": [
+          "GB30",
+          "BL60",
+          "GB21",
+          "LI15",
+          "GB39"
+        ],
         "note": "Hoàn Khiêu & Côn Lôn đặc trị đau thần kinh tọa; Kiên Tỉnh & Kiên Ngung trị đau vai gáy; Huyền Chung trị vẹo cổ, đau xương."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["SI11", "BL25", "EX-LE4", "EX-LE5", "LI11"],
-        "note": "Thiên Tông trị đau bả vai; Đại Trường Du trị thoát vị thắt lưng; Nội & Ngoại Tất Nhãn trị thoái hóa khớp gối; Khúc Trì trị đau khuỷu tay."
+        "points": [
+          "SI11",
+          "BL25",
+          "EX-B5",
+          "EX-LE4",
+          "EX-LE5",
+          "EXTRA-LINGHOU",
+          "LI11"
+        ],
+        "note": "Thiên Tông trị đau bả vai; Đại Trường Du & Hạ Cực Du trị đau thắt lưng; Nội/Ngoại Tất Nhãn & Lăng Hậu trị thoái hóa khớp gối; Khúc Trì trị đau khuỷu."
       }
     ]
   },
@@ -360,19 +563,34 @@
       {
         "level": "primary",
         "label": "Chủ lực / Đặc hiệu mạnh",
-        "points": ["CV3", "SP9", "SP6", "BL28"],
+        "points": [
+          "CV3",
+          "SP9",
+          "SP6",
+          "BL28"
+        ],
         "note": "Trung Cực (Bàng Quang Mộ) & Bàng Quang Du phối Du-Mộ trị mọi chứng tiểu tiện; Âm Lăng Tuyền & Tam Âm Giao lợi thủy thông lâm mạnh."
       },
       {
         "level": "secondary",
         "label": "Hỗ trợ chính / Tác dụng rõ",
-        "points": ["BL39", "CV9", "BL22", "KI7"],
+        "points": [
+          "BL39",
+          "CV9",
+          "BL22",
+          "KI7"
+        ],
         "note": "Ủy Dương (Hạ hợp Tam Tiêu) & Tam Tiêu Du thông điều thủy đạo; Thủy Phân tiêu phù bụng; Phục Lưu lợi thủy giảm phù chân."
       },
       {
         "level": "support",
         "label": "Phối hợp bổ trợ / Tùy chứng",
-        "points": ["LR2", "BL32", "CV4", "ST28"],
+        "points": [
+          "LR2",
+          "BL32",
+          "CV4",
+          "ST28"
+        ],
         "note": "Hành Gian thanh thấp nhiệt hạ tiêu khi tiểu buốt rắt; Thứ Liêu kích thích phản xạ tiểu; Thủy Đạo & Quan Nguyên thông lợi hạ tiêu."
       }
     ]
