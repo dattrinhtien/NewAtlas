@@ -6,8 +6,6 @@
 let evData = [];
 let activeExtraId = null;
 let extraMeshes = [];
-let extraLabelEls = [];
-let extraRaf = null;
 let cachedSkinVerts = null;
 
 function getSkinVerts(skinObj) {
@@ -83,45 +81,19 @@ async function ensureExtraData() {
   }
 }
 
-function clearExtra3D() {
+function clearExtra3D(alsoHidePoints = false) {
   const api = window.__newAtlasApi;
   const scene = api?.getScene();
   if (scene) extraMeshes.forEach((m) => scene.remove(m));
   extraMeshes = [];
-  extraLabelEls.forEach((o) => o.el.remove());
-  extraLabelEls = [];
-  if (extraRaf) {
-    cancelAnimationFrame(extraRaf);
-    extraRaf = null;
+  if (alsoHidePoints && typeof api?.clearExtraVesselPoints === 'function') {
+    api.clearExtraVesselPoints();
   }
 }
 
-export function exitExtraMeridians() {
+export function exitExtraMeridians(alsoHidePoints = false) {
   activeExtraId = null;
-  clearExtra3D();
-}
-
-function startExtraLabelLoop() {
-  if (extraRaf) cancelAnimationFrame(extraRaf);
-  const tick = () => {
-    const api = window.__newAtlasApi;
-    if (!api || !api.projectToScreen || extraLabelEls.length === 0) {
-      extraRaf = null;
-      return;
-    }
-    extraLabelEls.forEach((o) => {
-      const p = api.projectToScreen(o.x, o.y, o.z);
-      if (p) {
-        o.el.style.display = 'inline-flex';
-        o.el.style.left = `${Math.round(p.x + 11)}px`;
-        o.el.style.top = `${Math.round(p.y - 11)}px`;
-      } else {
-        o.el.style.display = 'none';
-      }
-    });
-    extraRaf = requestAnimationFrame(tick);
-  };
-  extraRaf = requestAnimationFrame(tick);
+  clearExtra3D(alsoHidePoints);
 }
 
 function renderExtraVessel3D(api, ev) {
@@ -129,17 +101,18 @@ function renderExtraVessel3D(api, ev) {
   if (typeof window.__exitTriggerMode === 'function') window.__exitTriggerMode();
   if (typeof window.__exitDongshiMode === 'function') window.__exitDongshiMode();
   if (typeof window.__exitDermMode === 'function') window.__exitDermMode();
-  clearExtra3D();
+  clearExtra3D(false);
+  activeExtraId = ev.id;
 
   const scene = api.getScene();
   const ptMap = new Map((api.getAcupoints() || []).map((p) => [p.code, p]));
-  const vp = document.getElementById('canvasContainer');
   const branches = ev.branches || [{ type: 'main', points: ev.points || [] }];
   const labelCodes = ev.label_points || [ev.master_point];
   if (!scene) return;
 
-  const addedLabels = new Set();
-  const addedKnots = new Set();
+  if (typeof api.showExtraVesselPoints === 'function') {
+    api.showExtraVesselPoints(labelCodes, ev.color);
+  }
 
   branches.forEach((br) => {
     const isMain = br.type !== 'sub';
@@ -161,40 +134,8 @@ function renderExtraVessel3D(api, ev) {
         scene.add(tube);
         extraMeshes.push(tube);
       }
-
-      validPts.forEach((p, idx) => {
-        const px = pathPts[idx][0], py = pathPts[idx][1], pz = pathPts[idx][2];
-        const knotKey = `${p.code}_${px >= 0 ? 1 : -1}`;
-        const isKey = labelCodes.includes(p.code);
-        if (!addedKnots.has(knotKey) && isKey) {
-          addedKnots.add(knotKey);
-          const km = api.createKnotMesh(px, py, pz, '#facc15');
-          km.scale.set(1.05, 1.05, 1.05);
-          scene.add(km);
-          extraMeshes.push(km);
-        }
-
-        if (s === 1 && isKey && vp && !addedLabels.has(p.code)) {
-          addedLabels.add(p.code);
-          const el = document.createElement('div');
-          el.className = 'ds-3d-label';
-          el.style.pointerEvents = 'auto';
-          el.style.cursor = 'pointer';
-          el.style.borderColor = ev.color;
-          el.innerHTML = `<span class="ds-3d-code" style="background:${ev.color};color:#0f172a;">${p.code}</span><span>${p.name_vi || p.code}</span>`;
-          el.addEventListener('click', (evClick) => {
-            evClick.stopPropagation();
-            evClick.preventDefault();
-            api.focusPoint(p.code);
-          });
-          vp.appendChild(el);
-          extraLabelEls.push({ el, x: px, y: py, z: pz });
-        }
-      });
     });
   });
-
-  if (extraLabelEls.length > 0) startExtraLabelLoop();
 
   // Camera framing: bao quát toàn thân cho Mạch Xung / Kiều / Duy, cận eo cho Đới Mạch
   if (ev.id === 'ev_dai') {
@@ -284,7 +225,7 @@ async function renderExtraVesselsSection() {
       if (open) {
         card.classList.replace('active-group', 'collapsed');
         card.querySelector('.special-acc-arrow').textContent = '▸';
-        if (activeExtraId === ev.id) exitExtraMeridians();
+        if (activeExtraId === ev.id) exitExtraMeridians(true);
         return;
       }
       wrap.querySelectorAll('.special-accordion-card').forEach((c) => {
